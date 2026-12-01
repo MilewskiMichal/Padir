@@ -1,0 +1,78 @@
+{
+ "slug": "grawerowanie-owocow",
+ "rodzic": "materialy-do-grawerowania",
+ "okruszek": "Owoce",
+ "tytul": "Grawerowanie owoców",
+ "yoast": {
+  "focuskw": "grawerowanie owoców",
+  "title": "Grawerowanie owoców laserem: napis na skórce | Padir",
+  "metadesc": "Grawerowanie owoców laserem: napis albo rysunek na skórce, bez tuszu i naklejek. Owoce z hasłem na eventy, akcje promocyjne i do lokali."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie owoców",
+  "lead": "Hasło albo rysunek w skórce owocu.",
+  "opis": "Grawerujemy laserem napisy i proste rysunki na skórce owoców. Nie używamy tuszu ani naklejek, znak powstaje w samej skórce. Owoce z grawerem sprawdzają się na eventach, w akcjach promocyjnych i w gastronomii.",
+  "zdjecia": [
+   {"id": 2331, "alt": "Napis WOW! z uśmiechniętą buźką wygrawerowany laserem na skórkach jabłek i gruszki", "proporcje": "16 / 9"}
+  ]
+ },
+ "co": {
+  "nad": "Zastosowania",
+  "h2": "Gdzie sprawdzą się owoce z grawerem",
+  "wstep": "Owoc z napisem można wyłożyć na stół, rozdać gościom albo podać w lokalu.",
+  "karty": [
+   {"h3": "Eventy", "p": "Owoce z hasłem wydarzenia, wyłożone przy rejestracji gości albo w strefie odpoczynku."},
+   {"h3": "Akcje promocyjne", "p": "Nazwa marki albo hasło kampanii na owocu, który rozdajesz zamiast ulotki czy gadżetu."},
+   {"h3": "Gastronomia", "p": "Owoce na bufecie, w barze albo w koszu na recepcji, z nazwą lokalu albo krótkim powitaniem dla gości."},
+   {"h3": "Dekoracje stołu", "p": "Krótki napis albo rysunek, jak nasze „WOW!” z uśmiechniętą buźką. Owoce z takim znakiem ozdobią stół na przyjęciu albo paterę w firmowej kuchni."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Owoce z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"miejsce": "zbliżenie graweru na skórce jabłka, tak żeby było widać kolor i krawędź znaku", "podpis": "Zbliżenie graweru na skórce jabłka."},
+   {"miejsce": "owoce z wygrawerowanym napisem albo logo, przygotowane na wydarzenie (na tacy albo w skrzynce)", "podpis": "Owoce z napisem przygotowane na wydarzenie."},
+   {"miejsce": "inny gatunek owocu z wygrawerowanym napisem albo rysunkiem", "podpis": "Grawer na skórce innego owocu."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Kolor znaku zależy od skórki",
+  "akapity": [
+   "Laser zdejmuje z wierzchu skórki cienką warstwę i w tym miejscu zostaje rysunek. Na naszym zdjęciu znak na czerwonych jabłkach jest prawie kremowy, a na zielonej gruszce jasny i dużo słabiej widoczny.",
+   "Laser pracuje bezdotykowo, nic nie naciska na skórkę. Owoc jest jednak okrągły, więc wielkość i układ napisu dobieramy do jego kształtu. Na jabłkach z naszego zdjęcia hasło z buźką zajęło jeden bok.",
+   "Kontrast zależy od gatunku, odmiany i koloru skórki, a owoce z jednej skrzynki też trochę się od siebie różnią. Dlatego nowy rodzaj owocu najpierw sprawdzamy na jednej sztuce."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na owocach",
+  "lista": [
+   {"h3": "Napis i liczba sztuk", "p": "Przyślij hasło, proste logo albo odręczny szkic i napisz, ile owoców potrzebujesz i na jaki dzień. Gdy nie masz pliku, przygotujemy go sami."},
+   {"h3": "Owoce i próbka", "p": "Owoce możesz przywieźć do pracowni na Matuszewskiej 14. Przy serii najpierw znakujemy jedną sztukę, a resztę po Twojej akceptacji."},
+   {"h3": "Odbiór", "p": "Gotowe owoce odbierzesz u nas w pracowni w dniu ustalonym przy wycenie."}
+  ]
+ },
+ "faq_o": "grawerowanie owoców",
+ "faq": [
+  {"q": "Jakie owoce można grawerować?", "a": "Na zdjęciu u góry strony widać grawer na jabłkach i gruszce. Jeśli myślisz o innym owocu, napisz, o jaki chodzi. Taki owoc najpierw wygrawerujemy na próbę i pokażemy Ci efekt."},
+  {"q": "Ile czeka się na owoce z grawerem?", "a": "Termin podajemy razem z wyceną. Gdy się spieszysz, za dopłatą zrobimy grawer w 2 dni albo nawet od ręki. W listopadzie i grudniu, przed świętami, kolejka jest dłuższa."},
+  {"q": "Czy wygrawerujecie kilka owoców, a nie całą skrzynkę?", "a": "Tak, małe zamówienia przyjmujemy na co dzień. Za całe zlecenie płacisz co najmniej 100 zł."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Inne pomysły na wydarzenia i do lokali",
+  "lista": [
+   {"h3": "Grawer dla gastronomii", "p": "Znak lokalu na kieliszkach, sztućcach i innym wyposażeniu sali.", "href": "/uslugi-dla-horeca/", "link": "Hotele i restauracje"},
+   {"h3": "Papier i karton", "p": "Kartki, zaproszenia i opakowania z tym samym hasłem co na owocach.", "href": "/materialy-do-grawerowania/grawerowanie-papieru-i-kartonu/", "link": "Grawerowanie papieru"},
+   {"h3": "Galeria realizacji", "p": "Zestaw owoców z napisem „WOW!” i inne nasze prace.", "href": "/przykladkowe-realizacje/", "link": "Zobacz realizacje"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Chcesz owoce z napisem na wydarzenie?",
+  "p": "Napisz, co ma się znaleźć na skórce, ile owoców potrzebujesz i na kiedy. Cenę i termin dostaniesz od nas w ciągu 24 godzin."
+ }
+}

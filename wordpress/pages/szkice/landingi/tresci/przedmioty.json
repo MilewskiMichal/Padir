@@ -7,13 +7,13 @@
  "yoast": {
   "focuskw": "grawerowane przedmioty",
   "title": "Grawerowane przedmioty: kieliszki, noże, tabliczki | Padir",
-  "metadesc": "Co grawerujemy najczęściej: kieliszki, noże, tabliczki znamionowe, kubki termiczne, pendrive'y i kody QR. Zobacz zdjęcia realizacji i wybierz przedmiot."
+  "metadesc": "Grawerowane przedmioty z pracowni Padir: kieliszki, noże, tabliczki znamionowe, kubki termiczne, pendrive'y i kody QR. Wybierz przedmiot i zobacz zdjęcia."
  },
  "hero": {
   "nadtytul": "Grawerowanie laserowe",
   "h1": "Grawerowane przedmioty",
   "lead": "Wybierz przedmiot i zobacz, jak wygląda na nim grawer.",
-  "opis": "Każda z tych rzeczy ma u nas osobną stronę ze zdjęciami realizacji, opisem i odpowiedziami na pytania. Grawerujemy pojedyncze sztuki i serie w pracowni na Matuszewskiej 14 w Warszawie.",
+  "opis": "Kieliszki, noże, tabliczki, kubki, pendrive'y i kody QR mają u nas osobne strony ze zdjęciami realizacji, opisem i odpowiedziami na pytania. Grawerujemy pojedyncze sztuki i serie w pracowni na Matuszewskiej 14 w Warszawie.",
   "cta": "Zapytaj o grawer",
   "cta2": "Wybierz przedmiot",
   "zdjecia": [
@@ -29,7 +29,7 @@
  },
  "lista": {
   "nad": "Przedmioty",
-  "h2": "Co grawerujemy najczęściej",
+  "h2": "Przedmioty, które grawerujemy",
   "wstep": "Kliknij przedmiot, żeby zobaczyć zdjęcia i dowiedzieć się, jak zamówić grawer.",
   "karty": [
    {
@@ -56,7 +56,7 @@
    },
    {
     "h3": "Tabliczki znamionowe",
-    "p": "Tabliczki maszyn z parametrami, numerem i znakiem CE.",
+    "p": "Tabliczki maszyn i urządzeń z parametrami, numerem seryjnym i znakiem CE.",
     "href": "/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/",
     "link": "Tabliczki znamionowe",
     "zdjecie": {
@@ -66,7 +66,7 @@
    },
    {
     "h3": "Kubki i butelki termiczne",
-    "p": "Imię albo logo na stalowych kubkach i butelkach, z powłoką i bez.",
+    "p": "Stalowe kubki i butelki z imieniem albo logo, z powłoką i bez.",
     "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kubki-i-butelki-termiczne/",
     "link": "Kubki i butelki z grawerem",
     "zdjecie": {
@@ -76,7 +76,7 @@
    },
    {
     "h3": "Pendrive'y i powerbanki",
-    "p": "Firmowe gadżety z logo na obudowie, na targi i dla klientów.",
+    "p": "Imię na prezent albo logo firmy na upominki dla klientów i na targi.",
     "href": "/grawerowanie-laserowe/przedmioty/grawerowane-pendrive-i-powerbanki/",
     "link": "Pendrive'y z grawerem",
     "zdjecie": {
@@ -86,7 +86,7 @@
    },
    {
     "h3": "Kody QR i Data Matrix",
-    "p": "Kody i numery seryjne na częściach, obudowach i tabliczkach.",
+    "p": "Numer seryjny, oznaczenie albo kod wprost na części, obudowie czy tabliczce.",
     "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/",
     "link": "Kody QR i Data Matrix",
     "zdjecie": {
@@ -96,7 +96,7 @@
    },
    {
     "h3": "Prezenty",
-    "p": "Dedykacje na zegarkach, biżuterii, łyżeczkach i ramkach na zdjęcia.",
+    "p": "Dedykacja albo data na prezencie, od łyżeczki po ramkę na zdjęcie.",
     "href": "/grawerowanie-laserowe/prezenty/",
     "link": "Prezenty z grawerem",
     "zdjecie": {
@@ -106,7 +106,7 @@
    },
    {
     "h3": "Inne przedmioty",
-    "p": "Grawerowaliśmy już laptopy, obrączki, kapelusze, a nawet skórki owoców. Twojej rzeczy nie ma na liście? Napisz.",
+    "p": "Grawerowaliśmy już laptopy, obrączki, kapelusze, a nawet <a href=\"/materialy-do-grawerowania/grawerowanie-owocow/\">skórki owoców</a>. Twojej rzeczy nie ma na liście? Napisz.",
     "href": "#kontakt",
     "link": "Zapytaj o grawer",
     "zdjecie": {
@@ -115,15 +115,15 @@
     }
    }
   ],
-  "dopisek": "Interesuje Cię konkretny materiał, a nie przedmiot? Zobacz, <a href=\"/grawerowanie-laserowe/materialy/\">na czym grawerujemy</a>."
+  "dopisek": "Interesuje Cię konkretny materiał, a nie przedmiot? Zobacz <a href=\"/materialy-do-grawerowania/\">materiały do grawerowania</a>, od szkła i metalu po skórę i kamień."
  },
  "tekst": {
   "nad": "Jak pracujemy",
-  "h2": "Jedna pracownia do każdego przedmiotu",
+  "h2": "Jak zamówić grawer na przedmiocie",
   "akapity": [
-   "Przedmioty z tej listy różnią się materiałem i kształtem, ale zamówienie wygląda podobnie. Przysyłasz zdjęcie albo opis przedmiotu, znak i liczbę sztuk, a my dobieramy laser i jego ustawienia. Szkło, drewno, skórę i tworzywa grawerujemy laserami CO₂, metal laserem fiber.",
-   "Przy serii pierwszą sztukę grawerujemy do akceptacji. Przy powtarzalnych zamówieniach robimy przyrząd, w którym każdy przedmiot leży tak samo, a plik i ustawienia zostają u nas na następny raz.",
-   "Grawer zostaje w materiale. Nie ma tu kleju, który puści, ani farby, która odpadnie, więc oznaczenie jest na przedmiocie tak długo, jak go używasz."
+   "Przedmioty z tej listy różnią się materiałem i kształtem, ale zamówienie wygląda podobnie. Przysyłasz zdjęcie albo opis przedmiotu, znak i liczbę sztuk, a my dobieramy laser i jego ustawienia. Do szkła, drewna, skóry i tworzyw używamy laserów CO₂, do metalu lasera fiber.",
+   "Przy serii pierwszą sztukę grawerujemy do akceptacji, a pod resztę robimy przyrząd, w którym każdy przedmiot leży tak samo. Plik i ustawienia zostają u nas na następny raz, także przy pojedynczej sztuce.",
+   "Znak powstaje w samym materiale, więc nie zmyje się i nie odpadnie jak naklejka. Zetrze się dopiero razem z powierzchnią, jeśli coś stale o nią trze."
   ]
  },
  "faq_o": "grawerowane przedmioty",
@@ -133,16 +133,16 @@
    "a": "Tak, nawet jedną rzecz z imieniem czy logo. Zlecenie kosztuje co najmniej 100 zł."
   },
   {
-   "q": "Czy mogę przywieźć własny przedmiot?",
-   "a": "Tak. Możesz go przywieźć albo nadać kurierem, a przy nietypowym materiale najpierw zrobimy próbę."
+   "q": "Jak dostarczyć przedmiot do graweru?",
+   "a": "Możesz go przywieźć na Matuszewską 14 albo nadać kurierem. Gotowy odbierzesz u nas albo odeślemy go pod Twój adres. Przy nietypowym materiale najpierw zrobimy próbę."
   },
   {
    "q": "Jak szybko zrobicie grawer?",
-   "a": "Konkretny termin dostaniesz razem z wyceną. W pilnej sprawie zrobimy grawer w dwa dni albo od razu, za dopłatą."
+   "a": "Konkretny termin dostaniesz razem z wyceną. W pilnej sprawie zrobimy grawer w dwa dni albo od ręki, za dopłatą. Przed świętami, w listopadzie i grudniu, termin się wydłuża."
   }
  ],
  "kontakt": {
   "h2": "Masz przedmiot do grawerowania?",
-  "p": "Napisz, co chcesz wygrawerować i na czym, i dołącz zdjęcie albo plik. Odpowiemy z ceną i terminem w ciągu 24 godzin."
+  "p": "Napisz, co i na czym chcesz wygrawerować, i dołącz zdjęcie albo plik. W ciągu 24 godzin dostaniesz od nas cenę i termin."
  }
 }

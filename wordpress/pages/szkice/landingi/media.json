@@ -534,5 +534,113 @@
    "w": 768,
    "h": 1024
   }
+ },
+ "2535": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/09/hero-laser-ciecie-tkaniny.jpg",
+  "w": 1536,
+  "h": 864,
+  "alt": "Operator Padir przy wielkoformatowym laserze, na stole maszyny złota tkanina w trakcie cięcia",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/09/hero-laser-ciecie-tkaniny-768x432.jpg",
+   "w": 768,
+   "h": 432
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/09/hero-laser-ciecie-tkaniny-1024x576.jpg",
+   "w": 1024,
+   "h": 576
+  }
+ },
+ "2509": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/08/zamek-tkaniny.jpg",
+  "w": 950,
+  "h": 1188,
+  "alt": "Cięcie laserowe tkaniny na elewację Zamku Sułkowskich",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/08/zamek-tkaniny-768x960.jpg",
+   "w": 768,
+   "h": 960
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/08/zamek-tkaniny-819x1024.jpg",
+   "w": 819,
+   "h": 1024
+  }
+ },
+ "2359": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/08/padir-realizacja-wycinane-wzory-z-tkaniny.jpg",
+  "w": 750,
+  "h": 1000,
+  "alt": "Wycinane wzory z tkaniny - Tkanina",
+  "srednie": null,
+  "duze": null
+ },
+ "2358": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/08/padir-realizacja-organizery-z-filcu.jpg",
+  "w": 900,
+  "h": 600,
+  "alt": "Organizery z filcu - Filc",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/08/padir-realizacja-organizery-z-filcu-768x512.jpg",
+   "w": 768,
+   "h": 512
+  },
+  "duze": null
+ },
+ "2355": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/08/padir-realizacja-papierowa-bombka-wesolych-swiat.jpg",
+  "w": 750,
+  "h": 1000,
+  "alt": "Papierowa bombka „Wesołych Świąt” - Papier ozdobny",
+  "srednie": null,
+  "duze": null
+ },
+ "2257": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/04/filc-perforowany-scaled.jpg",
+  "w": 1920,
+  "h": 2560,
+  "alt": "",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/04/filc-perforowany-768x1024.jpg",
+   "w": 768,
+   "h": 1024
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/04/filc-perforowany-768x1024.jpg",
+   "w": 768,
+   "h": 1024
+  }
+ },
+ "1450": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2024/11/4-scaled.jpg",
+  "w": 2560,
+  "h": 1920,
+  "alt": "",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2024/11/4-768x576.jpg",
+   "w": 768,
+   "h": 576
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2024/11/4-1024x768.jpg",
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "1380": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2024/10/IMG_1710-scaled.jpg",
+  "w": 2560,
+  "h": 1437,
+  "alt": "",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2024/10/IMG_1710-768x431.jpg",
+   "w": 768,
+   "h": 431
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2024/10/IMG_1710-1024x575.jpg",
+   "w": 1024,
+   "h": 575
+  }
  }
 }

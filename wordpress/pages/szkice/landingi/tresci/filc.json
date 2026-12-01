@@ -1,0 +1,81 @@
+{
+ "slug": "grawerowanie-filcu-i-tkanin",
+ "rodzic": "materialy-do-grawerowania",
+ "okruszek": "Filc i tkaniny",
+ "tytul": "Grawerowanie filcu i tkanin",
+ "yoast": {
+  "focuskw": "grawerowanie filcu",
+  "title": "Grawerowanie filcu i tkanin, cięcie laserem | Padir",
+  "metadesc": "Grawerowanie filcu i cięcie tkanin laserem: podkładki i etui z logo, organizery, panele akustyczne, ażurowe wzory. Krawędź syntetyku nie strzępi się."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie filcu i tkanin",
+  "lead": "Tniemy bez noża i wykrojnika, grawerujemy bez farby.",
+  "opis": "Filc i tkaniny tniemy laserem CO₂ i grawerujemy na nich logo albo napis. Wiązka nie dociska materiału, więc miękki filc się nie zgniata, a kontur wychodzi równy.",
+  "zdjecia": [
+   {"id": 2257, "alt": "Perforowany filc z otworami wyciętymi laserem"},
+   {"id": 2359, "alt": "Wzory wycięte laserem z tkaniny, rozłożone na stole w hali"}
+  ]
+ },
+ "co": {
+  "nad": "Co robimy",
+  "h2": "Co powstaje z filcu i tkanin",
+  "wstep": "Z filcu i tkanin wycinamy elementy na kształt. Jeśli mają mieć logo albo napis, grawerujemy je w tej samej operacji.",
+  "karty": [
+   {"h3": "Podkładki i etui z logo", "p": "Podkładki pod kieliszki i talerze, etui na rachunek, wkłady do pudełek prezentowych. Więcej przykładów dla lokali znajdziesz w <a href=\"/uslugi-dla-horeca/\">usługach dla HoReCa</a>."},
+   {"h3": "Organizery i wkłady", "p": "Wkłady do skrzyń narzędziowych, przegrody, organizery na kable. Kolejne sztuki w serii mają ten sam kontur, bo laser się nie tępi."},
+   {"h3": "Panele i perforacja", "p": "Panele akustyczne, uszczelki i filc z setkami otworów. Laser tnie prosto z pliku, bez wykrojnika, więc nowy wzór to tylko poprawka w projekcie."},
+   {"h3": "Ażur w tkaninie", "p": "Ażurowe wzory w tkaninie do wnętrz, na elewacje i do scenografii. Długi pas wycinamy w jednym kawałku, bez łączeń."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Filc i tkaniny z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"id": 2358, "alt": "Organizery z fioletowego i szarego filcu wycięte laserem", "podpis": "Organizery z filcu w dwóch kolorach, wycięte laserem."},
+   {"id": 2509, "alt": "Pasy tkaniny w czterech kolorach przygotowane na elewację Zamku Sułkowskich", "podpis": "Pasy tkaniny w czterech kolorach, wycięte na elewację Zamku Sułkowskich."},
+   {"miejsce": "logo wygrawerowane na filcowej podkładce albo etui", "podpis": "Grawer na filcu: logo na podkładce."},
+   {"miejsce": "napis albo logo wygrawerowane na tkaninie (np. torba albo okładka z płótna)", "podpis": "Grawer na tkaninie."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Krawędź i znak zależą od składu",
+  "akapity": [
+   "Filc może być poliestrowy, wełniany albo z mieszanki. Na poliestrowym laser CO₂ stapia włókna na brzegu, a po ostygnięciu krawędź jest twarda i gładka, bez meszku, który zostaje po nożu. Tak samo zachowują się tkaniny syntetyczne, więc ich brzegu nie trzeba obrębiać.",
+   "Filc wełniany i tkaniny naturalne mają po cięciu czysty brzeg, ale nie jest on zgrzany i bywa trochę ciemniejszy. Jeśli element będzie mocno pracował, krawędź trzeba zabezpieczyć.",
+   "Grawer na filcu nie dodaje koloru. Laser topi albo przyciemnia wierzchnie włókna, więc znak jest lekko wgłębiony i różni się od tła fakturą i odcieniem. Proste logo i krótki napis są dobrze czytelne, a cienkie linie giną w strukturze filcu."
+  ],
+  "zdjecie": {"id": 2535, "alt": "Operator przy wielkoformatowym laserze tnie złotą tkaninę rozłożoną na stole", "podpis": "Cięcie tkaniny na wielkoformatowym laserze w naszej pracowni.", "proporcje": "16 / 9"}
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić cięcie albo grawer",
+  "lista": [
+   {"h3": "Materiał", "p": "Napisz, czy to poliester, wełna czy mieszanka i czy materiał ma powłokę. Podaj grubość, szerokość beli i liczbę sztuk."},
+   {"h3": "Projekt i próba", "p": "Przyślij plik wektorowy z zamkniętymi konturami. Jeśli masz tylko szkic albo zdjęcie, ocenimy, czy da się z niego przygotować plik. Przy serii najpierw tniemy jedną sztukę do akceptacji."},
+   {"h3": "Wykonanie", "p": "Gdy zaakceptujesz próbkę albo projekt, robimy całe zamówienie. Gotowe elementy odbierzesz w pracowni albo nadamy je kurierem."}
+  ]
+ },
+ "faq_o": "filc i tkaniny",
+ "faq": [
+  {"q": "Jak długi pas tkaniny możecie wyciąć?", "a": "Dłuższy niż stół lasera, bo tkanina przesuwa się w trakcie pracy. Na elewację Zamku Sułkowskich cięliśmy elementy po 15 metrów, każdy w jednym kawałku. Samo przygotowanie stołu pod to zlecenie zajęło dzień. Ograniczeniem jest szerokość, więc w zapytaniu podaj szerokość beli."},
+  {"q": "Czy mogę przysłać gotowe podkładki albo etui z filcu?", "a": "Tak, przywieź je albo wyślij kurierem i napisz, z czego są. Każda partia filcu może zareagować trochę inaczej, więc przy serii zaczynamy od jednej sztuki do Twojej akceptacji."},
+  {"q": "Czy zrobicie jedną sztukę?", "a": "Tak, jedna podkładka albo jedno etui z logo to zwykłe zlecenie. Minimalna wartość zamówienia to 100 zł."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Więcej o filcu i tkaninach",
+  "lista": [
+   {"h3": "Ubranko dla Zamku Sułkowskich", "p": "Jak z 800 metrów tkaniny wycięliśmy arkady na elewację zamku w Bielsku-Białej.", "href": "/case-study/zamek-sulkowskich/", "link": "Przeczytaj historię"},
+   {"h3": "Cięcie materiałów miękkich", "p": "Wpis o tym, czym laser różni się od noża przy filcu, tkaninach i skórze.", "href": "/blog/ciecie-laserowe-materialow-miekkich-filc-tkaniny-skora/", "link": "Przeczytaj wpis"},
+   {"h3": "Wycinanie laserowe", "p": "Cięcie filcu, tkanin, sklejki, plexi i papieru na kształt z Twojego pliku.", "href": "/wycinanie-laserowe/", "link": "Wycinanie laserowe"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Masz filc albo tkaninę do cięcia lub graweru?",
+  "p": "Napisz, z czego jest materiał i ile sztuk potrzebujesz. Dołącz plik albo zdjęcie. Wycenę i termin dostaniesz w ciągu 24 godzin."
+ }
+}

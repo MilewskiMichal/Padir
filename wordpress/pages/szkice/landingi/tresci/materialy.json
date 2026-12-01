@@ -1,41 +1,43 @@
 {
- "slug": "materialy",
- "rodzic": "456",
+ "slug": "materialy-do-grawerowania",
+ "rodzic": "0",
  "hub": true,
+ "strona": 1212,
+ "szkic_slug": "materialy-do-grawerowania-szkic",
  "okruszek": "Materiały",
- "tytul": "Materiały do grawerowania",
+ "tytul": "Materiały do grawerowania laserowego",
  "yoast": {
-  "focuskw": "grawerowanie laserowe materiały",
-  "title": "Na czym grawerujemy: szkło, metal, drewno, skóra | Padir",
-  "metadesc": "Szkło, stal, aluminium, mosiądz, drewno, plexi, laminat grawerski i skóra. Zobacz, jak grawer laserowy wygląda na każdym materiale i co z niego robimy."
+  "focuskw": "materiały do grawerowania laserowego",
+  "title": "Materiały do grawerowania laserowego | Padir Warszawa",
+  "metadesc": "Materiały do grawerowania laserowego: szkło, metal, drewno, plexi, laminat, skóra, filc, papier, kamień i owoce. Sprawdź, co na nich zrobimy."
  },
  "hero": {
   "nadtytul": "Grawerowanie laserowe",
-  "h1": "Na czym grawerujemy",
-  "lead": "Każdy materiał zachowuje się pod laserem inaczej.",
-  "opis": "Szkło robi się matowe, drewno ciemnieje, a z laminatu i powlekanego metalu laser zdejmuje wierzchnią warstwę. Na stronach materiałów pokazujemy, jak wygląda grawer, co robimy najczęściej i o co zapytać przed zamówieniem.",
+  "h1": "Materiały do grawerowania laserowego",
+  "lead": "Ten sam znak na szkle, metalu i drewnie wygląda zupełnie inaczej.",
+  "opis": "Grawerujemy szkło, metal, drewno, plexi, laminat i skórę, ale też filc, tkaniny, papier, kamień, a nawet owoce. Zrobimy jedną sztukę albo całą serię.",
   "cta": "Zapytaj o grawer",
   "cta2": "Wybierz materiał",
   "zdjecia": [
    {
     "id": 2354,
-    "alt": "Mosiężna plakieta myśliwska Skalisko z grawerowaną datą i wizerunkiem dzika"
+    "alt": "Mosiężna plakieta myśliwska z dzikiem, z wygrawerowaną datą i napisem Skalisko"
    },
    {
-    "id": 1616,
-    "alt": "Drewniane choinki ze sklejki z grawerowanym logo padir"
+    "id": 2340,
+    "alt": "Statuetka jubileuszowa INSOFT: wycięta podstawa z plexi i złota tabliczka z logo"
    }
   ]
  },
  "lista": {
   "nad": "Materiały",
-  "h2": "Wybierz materiał",
-  "wstep": "Przy każdym materiale piszemy, jak wygląda na nim grawer i jakie przedmioty z niego robimy.",
+  "h2": "Na czym grawerujemy",
+  "wstep": "Pod każdym materiałem jest link do jego strony. Znajdziesz tam opis efektu, przykłady zastosowań i odpowiedzi na częste pytania.",
   "karty": [
    {
     "h3": "Szkło",
-    "p": "Kieliszki, karafki, szklanki i butelki. Grawer wychodzi matowy i mlecznobiały.",
-    "href": "/grawerowanie-laserowe/materialy/grawerowanie-szkla/",
+    "p": "Kieliszki, karafki, szklanki i butelki z logo lokalu albo z dedykacją. Znak na szkle jest matowy.",
+    "href": "/materialy-do-grawerowania/grawerowanie-szkla/",
     "link": "Grawerowanie szkła",
     "zdjecie": {
      "id": 2347,
@@ -44,8 +46,8 @@
    },
    {
     "h3": "Metal",
-    "p": "Stal, aluminium i mosiądz: noże, tabliczki, panele, biżuteria i kubki.",
-    "href": "/grawerowanie-laserowe/materialy/grawerowanie-metalu/",
+    "p": "Noże, obrączki, tabliczki, panele i kubki termiczne. Stal, aluminium i mosiądz znakujemy laserem fiber.",
+    "href": "/materialy-do-grawerowania/grawerowanie-metalu/",
     "link": "Grawerowanie metalu",
     "zdjecie": {
      "id": 2348,
@@ -54,73 +56,120 @@
    },
    {
     "h3": "Drewno i sklejka",
-    "p": "Dąb, orzech, bambus, sklejka i MDF. Grawer jest ciemniejszy od tła.",
-    "href": "/grawerowanie-laserowe/materialy/grawerowanie-drewna/",
+    "p": "Deski, pokrywki, ramki i ozdoby. Laser przyciemnia drewno, każdy gatunek trochę inaczej.",
+    "href": "/materialy-do-grawerowania/grawerowanie-drewna/",
     "link": "Grawerowanie drewna",
     "zdjecie": {
      "id": 1622,
-     "alt": "Świeca z drewnianą pokrywką z grawerem Wesołych Świąt od Padir"
+     "alt": "Drewniana pokrywka świecy z wygrawerowanymi życzeniami świątecznymi od Padiru"
     }
    },
    {
     "h3": "Plexi i tworzywa",
-    "p": "Statuetki, obudowy i panele. Na przezroczystej plexi grawer jest mlecznobiały.",
-    "href": "/grawerowanie-laserowe/materialy/grawerowanie-plexi-i-tworzyw/",
+    "p": "Statuetki, ozdoby, obudowy i panele. W tym samym zamówieniu możemy też wyciąć plexi na kształt.",
+    "href": "/materialy-do-grawerowania/grawerowanie-plexi-i-tworzyw/",
     "link": "Grawerowanie plexi",
     "zdjecie": {
      "id": 2332,
-     "alt": "Statuetka z plexi z wyciętymi sylwetkami tancerzy"
+     "alt": "Statuetka z plexi z wyciętymi postaciami tancerzy"
     }
    },
    {
     "h3": "Laminat grawerski",
-    "p": "Dwuwarstwowy materiał na tabliczki i opisy, z napisem w kolorze spodniej warstwy.",
-    "href": "/grawerowanie-laserowe/materialy/grawerowanie-laminatu/",
+    "p": "Tabliczki znamionowe i opisy na panelach. Napis ma kolor spodniej warstwy, którą odsłania laser.",
+    "href": "/materialy-do-grawerowania/grawerowanie-laminatu/",
     "link": "Grawerowanie laminatu",
     "zdjecie": {
      "id": 2350,
-     "alt": "Tabliczka znamionowa z danymi kotła, numerem seryjnym i znakiem CE"
+     "alt": "Tabliczka znamionowa kotła z laminatu grawerskiego, z numerem seryjnym i znakiem CE"
     }
    },
    {
     "h3": "Skóra",
-    "p": "Etui, okładki, kapelusze i podkładki. Grawer jest ciemniejszy od lica.",
-    "href": "/grawerowanie-laserowe/materialy/grawerowanie-skory/",
+    "p": "Etui, okładki notesów i podkładki. Laser zostawia na skórze ciemniejszy, lekko wgłębiony ślad.",
+    "href": "/materialy-do-grawerowania/grawerowanie-skory/",
     "link": "Grawerowanie skóry",
     "zdjecie": {
      "id": 2323,
-     "alt": "Wnętrze skórzanego kapelusza z wygrawerowanymi inicjałami HH"
+     "alt": "Inicjały HH wygrawerowane laserem na rondzie kapelusza"
     }
    }
   ],
-  "dopisek": "Grawerujemy też kamień, papier, karton, filc, tkaniny i owoce. Pełna lista jest na stronie <a href=\"/materialy-do-grawerowania/\">materiały do grawerowania</a>, a najczęstsze przedmioty zebraliśmy w dziale <a href=\"/grawerowanie-laserowe/przedmioty/\">grawerowane przedmioty</a>."
+  "dopisek": "Nie szukasz materiału, tylko konkretnej rzeczy? Zobacz <a href=\"/grawerowanie-laserowe/przedmioty/\">najczęściej grawerowane przedmioty</a>."
+ },
+ "lista2": {
+  "nad": "Więcej materiałów",
+  "h2": "Filc, papier, kamień i owoce",
+  "wstep": "Filc, tkaniny i papier możemy też <a href=\"/wycinanie-laserowe/\">wyciąć laserem</a> na kształt, nie tylko grawerować.",
+  "karty": [
+   {
+    "h3": "Filc i tkaniny",
+    "p": "Logo na filcowych podkładkach i etui. Laserem cięliśmy też tkaninę na elewację Zamku Sułkowskich.",
+    "href": "/materialy-do-grawerowania/grawerowanie-filcu-i-tkanin/",
+    "link": "Grawerowanie filcu",
+    "zdjecie": {
+     "id": 2358,
+     "alt": "Fioletowe i szare organizery z filcu wycięte laserem"
+    }
+   },
+   {
+    "h3": "Papier i karton",
+    "p": "Zaproszenia, kartki, ozdoby choinkowe i pudełka z logo.",
+    "href": "/materialy-do-grawerowania/grawerowanie-papieru-i-kartonu/",
+    "link": "Grawerowanie papieru",
+    "zdjecie": {
+     "id": 2355,
+     "alt": "Granatowa papierowa bombka z dzwonkiem i napisem Wesołych Świąt wycięta laserem"
+    }
+   },
+   {
+    "h3": "Kamień",
+    "p": "Pamiątki i dekoracje z napisem, datą albo rysunkiem. Przyślij zdjęcie kamienia, a ocenimy, czy się nada.",
+    "href": "/materialy-do-grawerowania/grawerowanie-kamienia/",
+    "link": "Grawerowanie kamienia",
+    "zdjecie": {
+     "id": 1380,
+     "alt": "Jasna nakrapiana płyta z reliefem przedstawiającym zamek i kościół"
+    }
+   },
+   {
+    "h3": "Owoce",
+    "p": "Hasło albo prosty rysunek w samej skórce, bez naklejki. Na eventy, akcje promocyjne i bufety.",
+    "href": "/materialy-do-grawerowania/grawerowanie-owocow/",
+    "link": "Grawerowanie owoców",
+    "zdjecie": {
+     "id": 2331,
+     "alt": "Napis WOW! i uśmiechnięte buźki wygrawerowane laserem na skórce jabłek i innych owoców"
+    }
+   }
+  ]
  },
  "tekst": {
-  "nad": "Dobór lasera",
-  "h2": "Dlaczego materiał ma znaczenie",
+  "nad": "Materiał i laser",
+  "h2": "Materiał decyduje, jak wygląda grawer",
   "akapity": [
-   "Grawer laserowy nie dodaje farby. Wiązka zmienia samą powierzchnię: odparowuje cienką warstwę, przypala ją albo przebarwia. Jak to wygląda, zależy od materiału, jego koloru i wykończenia.",
-   "Dlatego w pracowni mamy dwa rodzaje laserów. Lasery CO₂ grawerują szkło, drewno, plexi, laminat i skórę, a laser fiber metal. Przy nowym materiale albo nietypowym przedmiocie robimy próbę, zanim zgrawerujemy całą serię.",
-   "Technikę od środka opisujemy we wpisie <a href=\"/blog/jak-dziala-grawerowanie-laserowe/\">o tym, jak działa grawerowanie laserowe</a>."
+   "Grawer laserowy nie nakłada na przedmiot farby ani folii. Wiązka zmienia samą powierzchnię, więc wygląd znaku zależy od materiału. Szkło matowieje, drewno i skóra ciemnieją. Z laminatu i kubków z powłoką laser zdejmuje cienką warstwę wierzchnią, a spod niej wychodzi drugi kolor.",
+   "Od materiału zależy też wybór lasera. Szkło, drewno, skórę, plexi, papier i filc obrabiamy laserami CO₂. Te materiały dobrze pochłaniają wiązkę lasera CO₂, a metal w dużej części ją odbija, dlatego do metalu używamy lasera fiber. Różnice opisujemy w poradniku <a href=\"/blog/jak-dziala-grawerowanie-laserowe/\">o tym, jak działa grawerowanie laserowe</a>.",
+   "Różnice widać nawet w obrębie jednego materiału: orzech ciemnieje inaczej niż bambus, a dwa tworzywa w tym samym kolorze potrafią dać całkiem inny efekt. Dlatego nowy materiał i każdą serię zaczynamy od jednej sztuki na próbę, a resztę grawerujemy po Twojej akceptacji."
   ]
  },
  "faq_o": "materiały do grawerowania",
  "faq": [
   {
-   "q": "Mojego materiału nie ma na liście. Co zrobić?",
-   "a": "Opisz materiał i przyślij zdjęcie przedmiotu. Ocenimy, czy nadaje się pod laser, a gdy nie będziemy pewni, zrobimy próbę."
+   "q": "Mojego materiału nie ma na liście. Co wtedy?",
+   "a": "Napisz, z czego jest przedmiot, i dołącz zdjęcie z bliska. Odpowiemy, czy da się go grawerować laserem, a gdy efekt będzie trudny do przewidzenia, zaczniemy od próby."
   },
   {
    "q": "Czy grawer może mieć kolor?",
-   "a": "Grawer laserowy pokazuje kolor samego materiału: matową biel na szkle, brąz na drewnie, kolor spodniej warstwy na laminacie, jasny metal spod powłoki. Kolorowy znak uzyskasz, wybierając laminat albo przedmiot z powłoką w odpowiednim kolorze."
+   "a": "Laser nie dodaje barwnika, więc znak ma kolor samego materiału: biały mat na szkle, brąz na drewnie, jasny metal na kubku z powłoką. Jeśli napis ma być kolorowy, wybierz <a href=\"/materialy-do-grawerowania/grawerowanie-laminatu/\">laminat grawerski</a>."
   },
   {
-   "q": "Czy możecie zamówić materiał?",
-   "a": "Materiał w arkuszach, na przykład laminat, sklejkę albo plexi, zwykle zamówimy za Ciebie. O gotowe przedmioty, jak kieliszki czy kubki, zapytaj przy wycenie."
+   "q": "Czy możecie zamówić materiał za mnie?",
+   "a": "Materiał w arkuszach, na przykład sklejkę, plexi albo laminat, zwykle kupimy za Ciebie. O gotowe przedmioty, jak kieliszki czy kubki, zapytaj przy wycenie."
   }
  ],
  "kontakt": {
-  "h2": "Nie wiesz, czy Twój materiał się nada?",
-  "p": "Napisz, z czego jest przedmiot, i dołącz zdjęcie. Sprawdzimy to i odpowiemy z ceną i terminem."
+  "h2": "Wiesz już, na czym ma być grawer?",
+  "p": "Opisz przedmiot i napisz, jaki znak ma się na nim pojawić. Dołącz zdjęcie, a w ciągu 24 godzin odpowiemy, ile to kosztuje i kiedy będzie gotowe."
  }
 }

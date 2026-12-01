@@ -5,14 +5,14 @@
  "tytul": "Grawerowane pendrive'y i powerbanki",
  "yoast": {
   "focuskw": "pendrive z grawerem",
-  "title": "Pendrive i powerbank z grawerem logo | Padir",
-  "metadesc": "Logo firmy albo imię na metalowej obudowie pendrive'a i powerbanka. Grawer laserowy na upominki firmowe i konferencje, od jednej sztuki po serię."
+  "title": "Pendrive z grawerem i powerbank z logo | Padir",
+  "metadesc": "Pendrive z grawerem imienia albo logo i powerbank ze znakiem firmy. Grawer laserowy na upominki, targi i konferencje, od jednej sztuki do serii."
  },
  "hero": {
   "nadtytul": "Gadżety firmowe",
   "h1": "Grawerowane pendrive'y i powerbanki",
-  "lead": "Logo w metalu obudowy, a nie na naklejce.",
-  "opis": "Grawerujemy obudowy pendrive'ów i powerbanków. Robimy pojedyncze sztuki z imieniem i serie z logo na konferencje, targi albo jako upominki dla klientów.",
+  "lead": "Imię albo logo wygrawerowane na samej obudowie.",
+  "opis": "Grawerujemy obudowy pendrive'ów i powerbanków. Może to być jeden pendrive z grawerem imienia albo seria z logo na konferencję, na targi lub na upominki dla klientów.",
   "zdjecia": [
    {"id": 1614, "alt": "Metalowy pendrive z wygrawerowanym imieniem Ewa"}
   ]
@@ -20,11 +20,11 @@
  "co": {
   "nad": "Co grawerujemy",
   "h2": "Logo na małej obudowie",
-  "wstep": "Na pendrivie zmieści się logo i jedna linijka tekstu. Na powerbanku jest więcej miejsca, ale znak dobieramy do kształtu obudowy.",
+  "wstep": "Na pendrivie miejsca jest mało, więc najlepiej wychodzi samo logo albo krótki napis, jak imię na zdjęciu wyżej. Na powerbanku jest więcej miejsca, a znak dopasowujemy do kształtu obudowy.",
   "karty": [
    {"h3": "Pendrive'y", "p": "Metalowe obudowy z logo firmy, imieniem albo nazwą wydarzenia."},
-   {"h3": "Powerbanki", "p": "Logo na obudowie z metalu albo z tworzywa. Tworzywo sprawdzamy najpierw na jednej sztuce, bo różne rodzaje plastiku reagują na wiązkę inaczej."},
-   {"h3": "Inna elektronika", "p": "Laptopy, ładowarki i akcesoria. Grawer na klapie laptopa jest w naszej galerii realizacji."}
+   {"h3": "Powerbanki", "p": "Logo firmy i krótki napis na obudowie z metalu albo z tworzywa. Przy obudowach gumowanych i z powłoką soft touch zwykle odradzamy grawer, bo wychodzi na nich słabo."},
+   {"h3": "Inna elektronika", "p": "Laptopy, ładowarki i akcesoria. Grawer na klapie laptopa znajdziesz też w <a href=\"/przykladkowe-realizacje/\">galerii realizacji</a>."}
   ]
  },
  "zdjecia": {
@@ -33,7 +33,7 @@
   "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
   "lista": [
    {"id": 2339, "alt": "MacBook z grafiką The Last Dance wygrawerowaną na klapie", "podpis": "Grafika „The Last Dance” na klapie laptopa."},
-   {"id": 2357, "alt": "Wtyczka ładowarki z tworzywa z wygrawerowanym logo enel X", "podpis": "Logo „enel X” na wtyczce ładowarki z tworzywa."},
+   {"id": 2357, "alt": "Ładowarka enel X z logo wygrawerowanym w tworzywie wtyczki", "podpis": "Logo „enel X” na wtyczce ładowarki z tworzywa."},
    {"miejsce": "powerbank z logo firmy", "podpis": "Powerbank z logo firmy."}
   ]
  },
@@ -41,25 +41,25 @@
   "nad": "Jak to wygląda",
   "h2": "Grawer na metalu i na tworzywie",
   "akapity": [
-   "Metalowe obudowy znakujemy laserem fiber. Na anodowanym aluminium laser zdejmuje kolorową warstwę i zostawia jasny znak. Na polerowanym metalu, jak na pendrivie ze zdjęcia na górze, znak jest matowy na błyszczącym tle.",
+   "Metalowe obudowy znakujemy laserem fiber. Na anodowanym aluminium laser zdejmuje kolorową warstwę i zostawia jasny znak. Na polerowanym pendrivie z imieniem Ewa napis wyszedł jasny i matowy na błyszczącym tle. Na gołym metalu efekt zależy od wykończenia.",
    "Obudowy z tworzywa zachowują się różnie: jedne pod wiązką ciemnieją, inne jaśnieją. Dlatego przy serii zaczynamy od jednej sztuki.",
-   "Grawerujemy gotowe urządzenia, tak jak laptop ze zdjęcia. Nie trzeba ich rozkręcać."
+   "Grawerujemy samą obudowę i nie ruszamy tego, co jest w środku, tak jak przy laptopie z galerii powyżej. Jeśli urządzenie ma certyfikat wodoodporności, napisz o tym w zapytaniu."
   ]
  },
  "kroki": {
   "nad": "Zamówienie",
   "h2": "Jak zamówić gadżety z grawerem",
   "lista": [
-   {"h3": "Urządzenia i logo", "p": "Napisz, jakie masz pendrive'y lub powerbanki i ile sztuk, i dołącz logo. Jeśli możesz, dodaj zdjęcie albo link do modelu."},
-   {"h3": "Próbna sztuka", "p": "Grawerujemy jedną sztukę i pokazujemy ją przed serią."},
-   {"h3": "Seria i odbiór", "p": "Po akceptacji grawerujemy resztę. Gotowe gadżety wyślemy kurierem albo odbierzesz je u nas."}
+   {"h3": "Urządzenia i logo", "p": "Napisz, jakie to pendrive'y lub powerbanki i ile ich jest. Dołącz logo, a jeśli możesz, także zdjęcie albo link do modelu."},
+   {"h3": "Dostawa i próba", "p": "Urządzenia dowieź do pracowni na Matuszewskiej 14 albo nadaj kurierem. Przy serii najpierw grawerujemy jedną sztukę do akceptacji."},
+   {"h3": "Wykonanie i odbiór", "p": "Grawerujemy całe zamówienie. Gotowe gadżety wyślemy kurierem albo odbierzesz je u nas."}
   ]
  },
  "faq_o": "grawer na pendrive'ach i powerbankach",
  "faq": [
   {"q": "Czy zrobicie grawer na jednym pendrivie?", "a": "Tak, pojedyncze sztuki też grawerujemy. Minimalna wartość zlecenia to 100 zł."},
-  {"q": "Czy logo może mieć kolor firmowy?", "a": "Grawer laserowy nie dodaje koloru. Znak ma barwę odsłoniętego materiału: jasną na anodowanym aluminium, ciemniejszą albo jaśniejszą na tworzywie."},
-  {"q": "Ile trwa seria na konferencję?", "a": "Zależy od liczby sztuk, a termin podajemy przy wycenie. Gdy czasu jest bardzo mało, zrobimy grawer w 2 dni albo od ręki za dopłatą."}
+  {"q": "Czy logo może mieć kolor firmowy?", "a": "Sam grawer nie dodaje koloru, tylko zmienia powierzchnię obudowy: anodowane aluminium daje jasny znak, a tworzywo pod wiązką ciemnieje albo jaśnieje. Jeśli zależy Ci na firmowym kolorze, wybierz obudowy właśnie w nim."},
+  {"q": "Jak szybko zrobicie serię na konferencję?", "a": "Termin zależy od liczby sztuk. Podamy go razem z ceną w ciągu 24 godzin i liczymy go od dnia, w którym urządzenia są u nas. Jeśli czasu jest mało, grawer w 2 dni albo od ręki zrobimy za dopłatą, a przy dużej serii od razu napiszemy, czy zdążymy. Przed świętami czeka się dłużej."}
  ],
  "powiazane": {
   "nad": "Zobacz też",
@@ -67,11 +67,11 @@
   "lista": [
    {"h3": "Kubki i butelki termiczne", "p": "Imię albo logo na stalowych kubkach i butelkach.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kubki-i-butelki-termiczne/", "link": "Kubki z grawerem"},
    {"h3": "Firmowe prezenty z grawerem", "p": "Wpis o upominkach dla klientów i pracowników.", "href": "/blog/firmowe-prezenty-z-grawerem/", "link": "Przeczytaj wpis"},
-   {"h3": "Grawerowanie metalu", "p": "Jak laser fiber znakuje stal, aluminium i mosiądz.", "href": "/grawerowanie-laserowe/materialy/grawerowanie-metalu/", "link": "Grawer na metalu"}
+   {"h3": "Grawerowanie metalu", "p": "Jak laser fiber znakuje stal, aluminium i mosiądz.", "href": "/materialy-do-grawerowania/grawerowanie-metalu/", "link": "Grawer na metalu"}
   ]
  },
  "kontakt": {
   "h2": "Gadżety z logo na konferencję albo dla klientów?",
-  "p": "Napisz, ile sztuk potrzebujesz i na kiedy, i dołącz logo. Odpowiemy z ceną i terminem."
+  "p": "Przyślij logo, liczbę sztuk i datę, do której mają być gotowe. Odpowiemy z ceną i terminem."
  }
 }

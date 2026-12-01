@@ -78,16 +78,52 @@ Podgląd: https://grawerowanie-laserowe.pl/?p=2644&preview=true. Zdjęcia zestaw
 2. Którym laserem robiliście dzbanek (stal) i którym szklankę? Tekst mówi ogólnie: metal laserem fiber, szkło laserem CO₂, tak jak strony Grawerowanie i HoReCa.
 3. Czy filiżanki do espresso z porcelany i drewniane podkładki pod filiżanki to rzeczy, które realnie grawerujecie dla kawiarni? Lista „Co jeszcze z kawowego zestawu” bierze je ze strony HoReCa.
 
-## Landingi przedmiotów i materiałów (szkice 2651-2664)
+## Landingi przedmiotów i materiałów (szkice z 01.12)
 
-Proste strony pod /grawerowanie-laserowe/przedmioty/ i /grawerowanie-laserowe/materialy/, opis w `szkice/landingi/README.md`. Podgląd: https://grawerowanie-laserowe.pl/?page_id=2652&preview=true (przedmioty) i https://grawerowanie-laserowe.pl/?page_id=2651&preview=true (materiały).
+Przedmioty pod /grawerowanie-laserowe/przedmioty/ (hub 2652), materiały pod /materialy-do-grawerowania/: strona 1212 zostaje hubem, a jej nowa treść czeka w szkicu 2651. Opis i kolejność publikacji: `szkice/landingi/README.md`. Podgląd po zalogowaniu: https://grawerowanie-laserowe.pl/?page_id=2651&preview=true (materiały) i https://grawerowanie-laserowe.pl/?page_id=2652&preview=true (przedmioty).
 
-1. Zdjęcia do szarych pól: powerbank z logo, kod QR albo Data Matrix wygrawerowany na detalu, seria kubków z logo firmy, tabliczki z laminatu w różnych kolorach, opisy na panelu z laminatu, etui albo okładka ze skóry, skórzane podkładki. Każde zdjęcie z waszej pracowni się przyda, im więcej, tym lepiej.
-2. Czy kupujecie przedmioty za klienta (kieliszki, kubki, pendrive'y, powerbanki), czy klient zawsze przywozi własne? Strony mówią tylko, że materiał w arkuszach (laminat, sklejka, plexi) zwykle zamawiacie, a o gotowe przedmioty trzeba zapytać przy wycenie.
-3. Kody: czy nanosicie zmienne dane z pliku, czyli inny numer albo kod na każdej sztuce? Czy sprawdzacie kody skanerem albo weryfikatorem przed wysyłką? Strona „Usługi dla przemysłu” obiecuje raport czytelności; landing tego nie powtarza, dopóki nie potwierdzicie.
-4. Laminat: jakie kolory i grubości macie na co dzień? Czy robicie tabliczki z laminatu na zewnątrz albo z taśmą klejącą?
-5. Tabliczki z metalu: z jakiego metalu je robicie (stal, aluminium anodowane, mosiądz) i czy wycinacie je u siebie, czy grawerujecie gotowe płytki?
-6. Szkło i skóra w kolorze: czy wypełniacie grawer farbą albo złocicie skórę? Landingi mówią teraz, że grawer na szkle jest tylko matowo biały, a złocenie to inna technika.
-7. Zdjęcie torebki „Lago di Garda” stoi na stronie o skórze. To samo pytanie co przy stronie Grawerowanie: skóra naturalna czy sklejka?
-8. Po publikacji: przekierowanie 301 ze starej strony /grawerowanie-laserowe/grawerowanie-na-nozu/ na nowy landing noży (zdjęcia i treść przechodzą na landing). Proponujemy też przekierować /materialy-do-grawerowania/ na nowy hub materiałów, bo obie strony odpowiadają na to samo pytanie. Hub wymienia też kamień, papier, filc, tkaniny i owoce, więc lista z tamtej strony nie zginie.
+Najpierw to, od czego zależy, czy strona w ogóle pójdzie:
 
+1. **Kamień.** Czy grawerujecie kamień laserem? Jakie gatunki (granit, marmur, łupek, otoczaki), którym laserem, jaki największy wymiar i waga, czy grawer wytrzyma na dworze? Kamień jest dziś tylko na starej treści 1212, więc po zmianie zostałby tylko na nowym landingu. Zdjęcie 1380 (jasna płyta z widokiem zamku i kościoła, dziś na 1212): czy to wasza praca, z czego jest płyta i czy obraz zrobił laser, czy frezarka? Jeśli kamienia nie robicie, landing kamienia nie idzie, a karta znika z huba.
+2. **Zdjęcia do szarych pól.** Każde zdjęcie z pracowni się przyda:
+   - przedmioty: powerbank z logo, kod QR albo Data Matrix na detalu lub tabliczce, seria kubków albo butelek z logo firmy;
+   - laminat: tabliczka na drzwi albo z numerem pokoju, tabliczki w kilku kolorach, opis na szafie albo panelu;
+   - skóra: etui, okładka notesu, podkładki, wizytownik;
+   - filc i tkaniny: logo wygrawerowane na filcowej podkładce albo etui, grawer na tkaninie (np. torba);
+   - papier i karton: kartka albo zaproszenie z ażurem, kartonowe pudełko z logo, element z tektury;
+   - kamień: ciemna płyta z jasnym napisem, kamień z imieniem i datą, kamień pod laserem;
+   - owoce: zbliżenie znaku na skórce, owoce przygotowane na wydarzenie, inny gatunek owocu;
+   - plexi: grawer na przezroczystej plexi, najlepiej podświetlonej od krawędzi.
+   Gdzie zdjęć nie będzie, galerię usuniemy przed publikacją.
+3. **Filc i tkaniny.** Czy filc grawerujecie, czy głównie tniecie? Na stronie są tylko zdjęcia cięcia. Jakie tkaniny grawerujecie (stara 1212 podaje dżins i odzież) i czy gotową odzież też?
+4. **Owoce.** Jakie owoce grawerujecie, a których nie polecacie? Co to za duży czerwonopomarańczowy owoc na zdjęciu „WOW!” (2331): dynia hokkaido czy granat? Czy owoc po grawerze nadaje się do jedzenia i ile dni dobrze wygląda? Czy przyjmujecie i odsyłacie owoce kurierem? Stara 1212 mówi o „owocach i żywności”: czy grawerujecie inną żywność?
+
+Pozostałe pytania:
+
+5. **Kupowanie za klienta.** Strony mówią tylko, że materiał w arkuszach (laminat, sklejka, plexi) zwykle zamawiacie. Czy kupujecie też gotowe przedmioty (kieliszki, kubki, pendrive'y, powerbanki), papier ozdobny, filc, kamień, owoce? Strona Produkty wymienia noże wśród wyrobów własnych: czy sprzedajecie noże z grawerem?
+6. **Zmywarka.** Czy możemy pisać, że grawer na szkle, kubku termicznym albo nożu wytrzymuje zmywarkę (także gastronomiczną)? Strona HoReCa i wpis 2550 piszą o 2000 cyklach i teście 50 cykli z protokołem; landingi tego nie powtarzają.
+7. **Tryb pilny.** Czy grawer w 2 dni albo od ręki za dopłatą dotyczy też serii (np. 50 pendrive'ów, komplet kieliszków), a nie tylko pojedynczych sztuk? Czy w listopadzie i grudniu też?
+8. **Kolor.** Czy wypełniacie grawer farbą (szkło, pendrive, kamień) albo złocicie skórę? Landingi mówią teraz, że grawer nie dodaje koloru, a kolorowy napis daje laminat.
+9. **Z czego jest to, co widać na zdjęciach** (od tego zależy podpis i strona, na której zdjęcie stoi):
+   - tabliczka kotła „Kocioł C.O. NSV-50” (2350): laminat (galeria i Usługi dla przemysłu) czy stal (strona Produkty)? Na hubie jest kartą Laminat;
+   - „Skrzynka Fachowca” (2035): napis wygrawerowany w powłoce skrzynki czy na naklejonej tabliczce? Teraz podpisane jako grawer w powłoce, tylko na stronie tabliczek;
+   - kapelusz z inicjałami HH (2323): skóra (tak podaje galeria) czy filc wełniany? Na hubie jest kartą Skóra;
+   - plakieta „Skalisko” (2354): czy laser zrobił tylko datę i napis, a dzik to odlew plakiety?
+   - złota tabliczka na statuetce INSOFT (2340) i okrągła na statuetce z tancerzami (2332): metal czy laminat, i czy tekst grawerował Padir? Na tabliczce tancerzy są imiona osób prywatnych: czy można pokazać zdjęcie w dużym formacie?
+   - aniołek „Maja” (2321): plexi lustrzana (galeria) czy biała? Jak powstał złoty napis?
+   - obrączka „Stal, czerń” (2348): stal z czarną powłoką, z której laser zdjął napis?
+   - litery „Tylko dla personelu” (2352): sklejka malowana czy z okleiną?
+   - notes albo kalendarz „2024” z imieniem Aldona (1602): okładka z tkaniny, ekoskóry czy tworzywa? Zdjęliśmy go ze strony filcu do czasu odpowiedzi;
+   - nóż „Whiskey in the Jar” (1450, dziś na 1212): wasza realizacja? Stoi w galerii noży.
+10. **Ramki dla WOŚP.** Na zdjęciach są z przezroczystej plexi. Zdjęliśmy je ze strony o drewnie; czy pokazać je na stronie o plexi?
+11. **Kody QR i Data Matrix.** Czy nanosicie zmienne dane z pliku (inny numer albo kod na każdej sztuce, lista w Excelu albo CSV)? Czy sprawdzacie kody skanerem przed wysyłką? Strona Usługi dla przemysłu obiecuje raport czytelności i zgodność z GS1 oraz ISO/IEC 16022; landing tego nie powtarza. Jaki najmniejszy kod da się czytelnie nanieść? Czy laser fiber robi ciemne oznaczenie na stali nierdzewnej bez zdejmowania materiału i głęboki grawer na części, które się ścierają?
+12. **Laser fiber.** Czy ma głowicę obrotową (napis dookoła kubka; wpis 2177 tak pisze)? Jak duży i ciężki przedmiot się pod nim zmieści?
+13. **Laminat.** Czy grawerujecie go laserem CO₂ (456 nie wymienia laminatu przy CO₂)? Jakie zestawienia kolorów macie na co dzień? Czy tabliczki oddajecie z taśmą montażową i czy robicie je na zewnątrz? Czy robicie opisy paneli sterujących i szaf elektrycznych?
+14. **Tabliczki znamionowe.** Czy robicie zamienniki zniszczonych tabliczek na podstawie zdjęcia (landing tego nie obiecuje)? Z jakiego metalu robicie tabliczki i czy tniecie blachę na wymiar z otworami u siebie? Czy przygotowanie projektu tabliczki jest w cenie?
+15. **Skóra.** Strony Produkty, wpisy 2545 i 2293 mówią, że obrabiacie też ekoskórę i skórę syntetyczną; czy dopisać ją do landingu? Czy grawerujecie gotowe, uszyte przedmioty (portfele, torby, paski)? Torebka „Lago di Garda” (2327): skóra naturalna (galeria) czy sklejka (strona Produkty mówi, że torebki Padir są ze sklejki)? Zdjęcia nie ma na stronie o skórze do czasu odpowiedzi.
+16. **Papier i karton.** Co znaczą „wykrojniki” na stronie Produkty: płyty wykrojnikowe dla drukarń czy kształty wycinane laserem zamiast wykrojnika? Bombka „Wesołych Świąt” (2355): napis wycięty czy wygrawerowany, dla klienta czy wasza? Jaką najgrubszą tekturę tniecie?
+17. **Plexi.** Czy do podświetlanych statuetek i napisów dostarczacie też podstawkę LED? Wylewana czy ekstrudowana plexi (od tego zależy, jak mleczny wychodzi grawer)?
+18. **Szkło.** Czy grawerujecie kryształ, pełne butelki (wino, szampan) i serie butelek dla producentów? Czy macie laser UV (strona HoReCa o nim wspomina)? Próg 12 sztuk: pytanie 5 w sekcji „Sprzeczności”.
+19. **Po publikacji** przekierujemy 301 starą stronę noży /grawerowanie-laserowe/grawerowanie-na-nozu/ na nowy landing noży (skrypt `szkice/landingi/przekierowanie_noze.py` jest gotowy), a stara strona przejdzie w szkic.
+
+Do Michała (nie do klienta): czy w Senuto fraza „grawerowane przedmioty” ma wolumen, czy hub 2652 lepiej ustawić na „grawerowanie przedmiotów” albo „przedmioty z grawerem”?

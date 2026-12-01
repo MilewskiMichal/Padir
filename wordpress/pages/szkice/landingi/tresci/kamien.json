@@ -1,0 +1,77 @@
+{
+ "slug": "grawerowanie-kamienia",
+ "rodzic": "materialy-do-grawerowania",
+ "okruszek": "Kamień",
+ "tytul": "Grawerowanie kamienia",
+ "yoast": {
+  "focuskw": "grawerowanie kamienia",
+  "title": "Grawerowanie kamienia laserem | Padir",
+  "metadesc": "Grawerowanie kamienia laserem: imię, data, logo albo rysunek na pamiątce i dekoracji. Przyślij zdjęcie i wymiary, a odpiszemy, czy go wygrawerujemy."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie kamienia",
+  "lead": "Napis i rysunek w kamieniu, bez dłuta i farby.",
+  "opis": "Na kamiennych pamiątkach i dekoracjach grawerujemy imiona, daty, krótkie dedykacje, logo i rysunki. Przed wyceną poprosimy o zdjęcie kamienia i jego wymiary.",
+  "zdjecia": [
+   {"id": 1380, "alt": "Jasna, nakrapiana płyta z widokiem zamku i kościoła", "podpis": "Płyta z widokiem zamku i kościoła.", "proporcje": "16 / 10"}
+  ]
+ },
+ "co": {
+  "nad": "Co grawerujemy",
+  "h2": "Kamień na pamiątkę, na ścianę i do ogrodu",
+  "wstep": "Kamień jest ciężki i stoi stabilnie, więc trafia na półkę, biurko albo do ogrodu, a płaska płyta także na ścianę.",
+  "karty": [
+   {"h3": "Pamiątki", "p": "Kamień albo płytka z imieniem, datą i krótką dedykacją, na rocznicę, ślub czy narodziny dziecka."},
+   {"h3": "Dekoracje", "p": "Płyty z rysunkiem, widokiem miasta albo ornamentem, do postawienia na półce lub powieszenia na ścianie."},
+   {"h3": "Ozdoby do ogrodu", "p": "Płytka albo płaski kamień przy wejściu czy na rabacie, z nazwą domu, numerem albo krótkim napisem."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Kamień z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"miejsce": "ciemna, polerowana płyta kamienna z jasnym napisem albo logo", "podpis": "Jasny napis na ciemnym, polerowanym kamieniu."},
+   {"miejsce": "kamień albo kamienna płytka z wygrawerowanym imieniem i datą", "podpis": "Kamień z imieniem i datą."},
+   {"miejsce": "kamień pod laserem w pracowni", "podpis": "Kamienna płyta na stole lasera."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Matowy ślad, zwykle jaśniejszy od kamienia",
+  "akapity": [
+   "Wiązka nagrzewa wierzchnią warstwę kamienia i zmienia jej strukturę. Ślad wychodzi zwykle jaśniejszy od tła i matowy, więc na polerowanej płycie odróżnia się też brakiem połysku.",
+   "Ślad najwyraźniej widać na ciemnym, gładkim kamieniu. Na jasnym i nakrapianym kontrast jest słabszy, a rysunek lepiej wychodzi w świetle padającym z boku. Drobny tekst może się tam zgubić, dlatego lepiej sprawdzają się większe litery.",
+   "Laser pracuje bez dotyku i nacisku narzędzia. Kontrast zależy za to od koloru i ziarna kamienia, więc ten sam napis na dwóch różnych kamieniach może wyglądać inaczej."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na kamieniu",
+  "lista": [
+   {"h3": "Zdjęcie i wymiary", "p": "Przyślij zdjęcie kamienia, podaj wymiary i wagę, dołącz tekst albo grafikę. Pliki przyjmujemy w formatach CDR, AI, EPS, SVG i PDF. Jeśli masz tylko zdjęcie znaku, plik przygotujemy sami."},
+   {"h3": "Kamień i próba", "p": "Kamień przywieź na Matuszewską 14 albo nadaj kurierem. Przy serii pierwszy kamień grawerujemy jako próbkę do Twojej akceptacji."},
+   {"h3": "Grawer i odbiór", "p": "Potem grawerujemy Twój kamień albo resztę serii. Gotowy kamień odbierzesz w pracowni albo wyślemy go kurierem."}
+  ]
+ },
+ "faq_o": "grawerowanie kamienia",
+ "faq": [
+  {"q": "Jaki kamień można grawerować laserem?", "a": "Odpowiemy, gdy zobaczymy konkretny kamień, bo gatunki reagują na wiązkę różnie. Przyślij zdjęcie i napisz, jaki to gatunek, o ile go znasz. Gdy nie będziemy pewni efektu, zaczniemy od próbki."},
+  {"q": "Jak duży kamień zmieści się pod laserem?", "a": "Podaj w zapytaniu wymiary, grubość i wagę kamienia. Sprawdzimy, czy zmieści się w którymś z naszych laserów."},
+  {"q": "Czy wygrawerujecie dedykację na jednym kamieniu?", "a": "Tak, jedna sztuka to u nas normalne zamówienie. Najniższa kwota zlecenia wynosi 100 zł."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Więcej o grawerze laserowym",
+  "lista": [
+   {"h3": "Prezenty z grawerem", "p": "Grawerowane upominki z dedykacją, na przykład na komunię.", "href": "/grawerowanie-laserowe/prezenty/", "link": "Pomysły na prezent"},
+   {"h3": "Grawerowanie szkła", "p": "Szkło też matowieje pod laserem. Kieliszki, karafki i szklanki z logo.", "href": "/materialy-do-grawerowania/grawerowanie-szkla/", "link": "Grawerowanie szkła"},
+   {"h3": "Jak działa laser", "p": "Poradnik: czym różni się laser CO₂ od fiber i co wiązka robi z powierzchnią materiału.", "href": "/blog/jak-dziala-grawerowanie-laserowe/", "link": "Przeczytaj poradnik"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Masz kamień do grawerowania?",
+  "p": "Wyślij zdjęcie kamienia, jego wymiary i treść napisu albo rysunek. W ciągu 24 godzin odpiszemy z ceną i terminem albo z pytaniami o kamień."
+ }
+}

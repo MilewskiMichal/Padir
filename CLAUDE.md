@@ -48,7 +48,9 @@ Repozytorium do obsługi serwisu pracowni Padir (WordPress) i materiałów marke
 | 2487 | /case-study/ | lista case study (szablon `.pdl`); 2470 Zamek Sułkowskich i 12 WOŚP to opublikowane historie |
 | 2644 | /blog/grawer-dzbanek-do-mleka-szklanka-do-latte/ | **szkic wpisu** o graweru na sprzęcie do kawy (25.11.2026), źródło `wordpress/wpisy/grawer-sprzet-do-kawy/` |
 | 2626 | /case-study/sruba-zablokowana-klejem/ | **szkic** case study w układzie `.pdz`, z szarymi miejscami na zdjęcia |
-| 2652, 2651 | /grawerowanie-laserowe/przedmioty/, …/materialy/ | **szkice** hubów; pod nimi 12 szkiców landingów (2653-2664), lista w `pages/szkice/landingi/README.md` |
+| 1212 | /materialy-do-grawerowania/ | stary układ; zostaje hubem materiałów, nowa treść `.pdw` czeka w szkicu 2651, przenosi ją `pages/materialy/materialy_publikacja.py` |
+| 2652 | /grawerowanie-laserowe/przedmioty/ | **szkic** huba przedmiotów |
+| landingi | …/przedmioty/<slug>/, /materialy-do-grawerowania/<slug>/ | **szkice**: 6 przedmiotów pod 2652, 10 materiałów pod 1212 (2653-2664, 2682, 2683, 2690, 2691), lista w `pages/szkice/landingi/README.md` |
 | 8 | /produkty/ | |
 | 1812, 2228 | podstrony 456 | prezenty, grawerowanie na nożu |
 | 1631, 2293, 2078, 2550 | blog | plik do graweru; plexi, sklejka, laminat; cięcie przemysłowe (akryl, sklejka, MDF); grawer w HoReCa |
@@ -132,7 +134,12 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
   - Zasady: jasne slajdy białe albo #F5F5F5, ciemne tylko w bardzo ciemnym granacie #16264D (nie czarne, nie #12388C, nie cała prezentacja na niebiesko), bez elementów udających przyciski.
   - Ostatni slajd: kontakt do Kariny (e-mail i telefon wpisał zleceniodawca).
 - **Case study 2626** „Urwana śrubka w broni za kilkadziesiąt tysięcy” (szkic z 18.11; źródło: `szkice/case-sruba/rozmowa.md`; trzy śrubki 2 mm zalane Loctite, podstawka co do 0,01 mm, właściciel przy broni, grawer broni dla KGP). Zdjęcia i film są na stronie (media 2628-2633), kontrola produkcyjna `--pdz` przechodzi z 0 błędów. Do publikacji brakuje odpowiedzi klienta: `PYTANIA-DO-KLIENTA.md`, sekcja case study.
-- **Landingi przedmiotów i materiałów** (szkice z 01.12): huby 2652 (przedmioty) i 2651 (materiały), pod nimi 6 landingów produktów (kieliszki, noże, tabliczki znamionowe, kubki i butelki termiczne, pendrive'y i powerbanki, kody QR i Data Matrix) i 6 materiałów (szkło, metal, drewno, plexi, laminat, skóra). Pola Yoast dla stron trzeba wpisać ręcznie (REST przyjmuje je tylko dla wpisów). Zmiana na 456 (karta QR i linki) czeka w `pages/grawerowanie/przedmioty_materialy_linki.py`. Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja o landingach.
+- **Landingi przedmiotów i materiałów** (szkice z 01.12):
+  - Przedmioty: hub 2652 i 6 landingów (kieliszki, noże, tabliczki znamionowe, kubki i butelki termiczne, pendrive'y i powerbanki, kody QR i Data Matrix).
+  - Materiały: hubem jest opublikowana strona 1212 /materialy-do-grawerowania/ (decyzja Michała z 01.12, żeby nie dublować listy materiałów). Nowa treść czeka w szkicu 2651, pod 1212 wisi 10 szkiców landingów (szkło, metal, drewno, plexi, laminat, skóra, filc i tkaniny, papier i karton, kamień, owoce). Karty na hubie są klikalne razem ze zdjęciem.
+  - Kolejność publikacji (landingi materiałów, `materialy_publikacja.py`, przedmioty, linki na 456, przekierowanie noży) w `pages/szkice/landingi/README.md`.
+  - Pola Yoast dla stron trzeba wpisać ręcznie (REST przyjmuje je tylko dla wpisów).
+  - Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja o landingach. Kamień jest tylko na starej treści 1212, więc przed publikacją trzeba potwierdzić, że Padir go graweruje.
 - **Wpis 2644** „Logo na dzbanku do mleka i szklance do latte” (szkic z 25.11; luka na blogu: nic o sprzęcie do kawy). Na zdjęciach logo LOT; zgoda na pokazywanie zdjęć jest (25.11), zestaw jest też pierwszą kartą w galerii 1397. W tekście nadal „logo klienta”. Czeka na decyzję o publikacji.
 - **Szkice** 2585 (frezowanie) i 2602 (marketing) czekają na akceptację. Przy publikacji 2602 trzeba:
   1. Skrócić tytuł, czyli usunąć „(szkic do akceptacji)”.

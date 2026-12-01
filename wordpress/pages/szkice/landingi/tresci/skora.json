@@ -1,18 +1,18 @@
 {
  "slug": "grawerowanie-skory",
- "rodzic": "materialy",
+ "rodzic": "materialy-do-grawerowania",
  "okruszek": "Skóra",
  "tytul": "Grawerowanie skóry",
  "yoast": {
   "focuskw": "grawerowanie skóry",
   "title": "Grawerowanie skóry laserem | Padir",
-  "metadesc": "Grawer laserowy na skórze naturalnej: etui, okładki notesów, podkładki, kapelusze i torebki. Ciemniejszy znak bez farby. Pojedyncze sztuki i serie z logo."
+  "metadesc": "Grawer laserowy na skórze naturalnej: etui, okładki notesów, podkładki i kapelusze. Ciemniejszy znak bez farby, od jednej sztuki do serii z logo."
  },
  "hero": {
   "nadtytul": "Materiały",
   "h1": "Grawerowanie skóry",
-  "lead": "Ciemniejszy odcisk na licu skóry, bez farby.",
-  "opis": "Grawerujemy skórę naturalną: etui, okładki, podkładki, kapelusze i torebki. Robimy inicjały na prezent i logo na serii skórzanych gadżetów firmowych.",
+  "lead": "Ciemniejszy znak na licu skóry, bez farby.",
+  "opis": "Grawerujemy skórę naturalną: etui, okładki, podkładki i kapelusze. Robimy inicjały na prezent i logo na serii skórzanych gadżetów firmowych.",
   "zdjecia": [
    {"id": 2323, "alt": "Wnętrze skórzanego kapelusza z wygrawerowanymi inicjałami HH"}
   ]
@@ -23,8 +23,8 @@
   "wstep": "Laser nie dotyka skóry, więc znakujemy też gotowe, uszyte przedmioty.",
   "karty": [
    {"h3": "Etui i okładki", "p": "Etui na karty, dokumenty i telefony, okładki notesów z imieniem albo logo."},
-   {"h3": "Podkładki", "p": "Podkładki pod kubki i kieliszki z logo lokalu albo firmy."},
-   {"h3": "Odzież i dodatki", "p": "Inicjały w kapeluszu albo logo na torebce."}
+   {"h3": "Podkładki", "p": "Podkładki pod kieliszki i talerze z logo lokalu albo firmy."},
+   {"h3": "Kapelusze i dodatki", "p": "Inicjały we wnętrzu kapelusza, logo na wizytowniku albo breloku."}
   ]
  },
  "zdjecia": {
@@ -32,18 +32,17 @@
   "h2": "Skóra z naszej pracowni",
   "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
   "lista": [
-   {"id": 2327, "alt": "Torebka z wygrawerowanym logo Lago di Garda", "podpis": "Torebka z logo „Lago di Garda”."},
-   {"miejsce": "etui albo okładka notesu z grawerem", "podpis": "Etui z wygrawerowanym logo."},
-   {"miejsce": "podkładki ze skóry z logo", "podpis": "Skórzane podkładki z logo lokalu."}
+   {"miejsce": "skórzany wizytownik z wygrawerowanym logo", "podpis": "Wizytownik ze skóry z logo."},
+   {"miejsce": "skórzane etui z wygrawerowanym logo", "podpis": "Etui ze skóry z logo."},
+   {"miejsce": "podkładki ze skóry z logo", "podpis": "Skórzane podkładki z logo."}
   ]
  },
  "jak": {
   "nad": "Jak to wygląda",
   "h2": "Co laser robi ze skórą",
   "akapity": [
-   "Laser CO₂ przypala wierzchnią warstwę skóry. Grawer jest ciemniejszy od lica i lekko wgłębiony, a jego odcień zależy od koloru i wyprawienia skóry.",
-   "Na jasnej skórze znak jest wyraźnie ciemny. Na ciemnej wychodzi subtelniej i najlepiej widać go pod światło.",
-   "Jeśli nie wiesz, czy przedmiot jest ze skóry naturalnej, napisz o tym w zapytaniu."
+   "Wiązka lasera CO₂ odparowuje cienką warstwę lica i przyciemnia skórę w tym miejscu. Grawer jest lekko wgłębiony, a kontrast zależy od koloru skóry i jej wykończenia.",
+   "Na jasnej skórze znak zwykle wychodzi wyraźnie ciemny. Na ciemnej jest subtelniejszy i najlepiej go widać, gdy światło pada z boku."
   ]
  },
  "kroki": {
@@ -51,27 +50,27 @@
   "h2": "Jak zamówić grawer na skórze",
   "lista": [
    {"h3": "Przedmiot i znak", "p": "Napisz, co chcesz wygrawerować i na jakim przedmiocie. Dołącz zdjęcie i logo albo tekst."},
-   {"h3": "Próba", "p": "Przy serii albo skórze, której jeszcze nie znamy, grawerujemy jedną sztukę."},
-   {"h3": "Grawer i odbiór", "p": "Po akceptacji grawerujemy resztę. Odbiór na Matuszewskiej 14 albo wysyłka kurierem."}
+   {"h3": "Próba", "p": "Przy serii albo skórze, której jeszcze nie znamy, najpierw grawerujemy jedną sztukę do akceptacji."},
+   {"h3": "Grawer i odbiór", "p": "Po akceptacji grawerujemy całe zamówienie. Odbiór na Matuszewskiej 14 albo wysyłka kurierem."}
   ]
  },
  "faq_o": "grawerowanie skóry",
  "faq": [
-  {"q": "Czy grawer na skórze się zetrze?", "a": "Nie zejdzie jak nadruk, bo jest w samej skórze. W miejscach, które mocno się wycierają, z czasem złagodnieje razem z licem."},
-  {"q": "Czy grawer może być złoty albo kolorowy?", "a": "Nie. Laser daje na skórze ciemniejszy odcień tego samego koloru. Złocenie to inna technika."},
+  {"q": "Czy grawer na skórze się zetrze?", "a": "Nie zejdzie jak nadruk, bo jest w samej skórze. Tam, gdzie skóra stale się wyciera, z czasem zblednie razem z jej powierzchnią."},
+  {"q": "Czy grawer może być złoty albo kolorowy?", "a": "Nie. Laser nie dodaje koloru, więc znak ma odcień samej skóry, zwykle ciemniejszy od lica. Złocenie to inna technika."},
   {"q": "Czy grawerujecie pojedyncze przedmioty?", "a": "Tak, na przykład jedno etui z inicjałami na prezent. Minimalna wartość zlecenia to 100 zł."}
  ],
  "powiazane": {
   "nad": "Zobacz też",
-  "h2": "Powiązane strony",
+  "h2": "Więcej o skórze i upominkach",
   "lista": [
    {"h3": "Cięcie skóry i filcu", "p": "Wpis o cięciu laserem materiałów miękkich: filcu, tkanin i skóry.", "href": "/blog/ciecie-laserowe-materialow-miekkich-filc-tkaniny-skora/", "link": "Przeczytaj wpis"},
-   {"h3": "Prezenty z grawerem", "p": "Pomysły na prezent z dedykacją na różne okazje.", "href": "/grawerowanie-laserowe/prezenty/", "link": "Pomysły na prezent"},
+   {"h3": "Prezenty z grawerem", "p": "Upominki z imieniem albo datą na komunię, ślub i walentynki.", "href": "/grawerowanie-laserowe/prezenty/", "link": "Pomysły na prezent"},
    {"h3": "Usługi dla HoReCa", "p": "Podkładki, etui na rachunek i inne detale dla lokali.", "href": "/uslugi-dla-horeca/", "link": "Zobacz zakres"}
   ]
  },
  "kontakt": {
-  "h2": "Masz skórę do grawerowania?",
-  "p": "Napisz, co to za przedmiot i ile sztuk, i dołącz zdjęcie oraz znak albo tekst. Odpowiemy z ceną i terminem."
+  "h2": "Masz skórzany przedmiot do grawerowania?",
+  "p": "Przyślij zdjęcie przedmiotu i znak, który ma się na nim znaleźć. Napisz też, ile sztuk potrzebujesz, a odpowiemy z ceną i terminem."
  }
 }

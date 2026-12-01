@@ -6,26 +6,26 @@
  "yoast": {
   "focuskw": "grawerowanie noży",
   "title": "Grawerowanie noży laserem: logo, imię, monogram | Padir",
-  "metadesc": "Grawer na nożu kuchennym albo składanym: imię, logo marki, monogram. Jeden nóż na prezent albo seria z logo. Pracownia laserowa w Warszawie."
+  "metadesc": "Grawerowanie noży laserem: imię, monogram albo logo marki na głowni lub rękojeści. Pojedynczy nóż z dedykacją albo cała seria. Pracownia w Warszawie."
  },
  "hero": {
   "nadtytul": "Grawer na metalu",
   "h1": "Grawerowane noże",
-  "lead": "Imię na prezent albo logo na całej serii noży.",
-  "opis": "Znakujemy głownie i rękojeści noży kuchennych i składanych. Robimy pojedyncze noże z dedykacją i serie z logo restauracji, sklepu albo producenta.",
+  "lead": "Dedykacja na jednym nożu albo logo na całym komplecie.",
+  "opis": "Grawerujemy głownie i rękojeści noży kuchennych i składanych: pojedyncze sztuki z dedykacją i całe serie z logo restauracji, sklepu albo producenta.",
   "zdjecia": [
-   {"id": 2330, "alt": "Noże ze stali nierdzewnej z grawerowanym logo JBB Bałdyga na głowni", "proporcje": "4 / 5"}
+   {"id": 2330, "alt": "Noże ze stali nierdzewnej z logo JBB Bałdyga wygrawerowanym na głowniach", "proporcje": "4 / 5"}
   ]
  },
  "co": {
   "nad": "Co grawerujemy",
-  "h2": "Gdzie zmieści się grawer",
-  "wstep": "Miejsce na znak zależy od kształtu noża i materiału rękojeści. Podpowiemy, gdzie grawer będzie najlepiej widoczny.",
+  "h2": "Co i gdzie grawerujemy na nożu",
+  "wstep": "Znak może być na głowni albo na rękojeści. Miejsce i wielkość dobieramy do kształtu noża i do tego, czy to prezent, czy seria.",
   "karty": [
-   {"h3": "Głownia", "p": "Logo albo nazwa marki przy nasadzie ostrza, tam gdzie nie przeszkadza w krojeniu. Odcień znaku zależy od wykończenia stali."},
-   {"h3": "Rękojeść", "p": "Inicjały albo krótki napis na rękojeści z drewna, metalu lub tworzywa. Każdy z tych materiałów reaguje inaczej, więc ustawienia dobieramy do konkretnego noża."},
-   {"h3": "Dedykacja na prezent", "p": "Imię, data albo kilka słów dla kogoś, kto lubi gotować. Przy dłuższym tekście podpowiemy, jak go skrócić, żeby był czytelny na wąskiej głowni."},
-   {"h3": "Seria z logo", "p": "Komplet noży dla kuchni restauracji albo noże z logo producenta na sprzedaż. Znak trafia w to samo miejsce na każdej sztuce."}
+   {"h3": "Głownia", "p": "Logo albo nazwa marki przy nasadzie ostrza, z dala od krawędzi tnącej. Odcień znaku zależy od wykończenia stali."},
+   {"h3": "Rękojeść", "p": "Inicjały albo krótki napis na rękojeści. Ustawienia lasera dobieramy do materiału, z którego jest zrobiona."},
+   {"h3": "Dedykacja na prezent", "p": "Imię, data albo kilka słów dla kogoś, kto lubi gotować. Głownia jest wąska, więc im krótszy tekst, tym większe i czytelniejsze litery."},
+   {"h3": "Seria z logo", "p": "Komplet noży do kuchni restauracji albo noże producenta, które trafiają do sprzedaży z jego logo."}
   ]
  },
  "zdjecia": {
@@ -33,20 +33,20 @@
   "h2": "Noże z naszej pracowni",
   "wstep": "Kliknij zdjęcie, żeby obejrzeć grawer z bliska.",
   "lista": [
-   {"id": 2233, "alt": "Seria noży kuchennych z grawerowanym logo JBB na głowniach", "podpis": "Seria noży kuchennych z logo JBB Bałdyga na głowni.", "pozycja": "50% 70%"},
-   {"id": 2230, "alt": "Nóż składany z czarną głownią i jasnym wygrawerowanym napisem", "podpis": "Nóż składany z czarną głownią. Laser odsłonił jasny metal spod powłoki."},
-   {"id": 2345, "alt": "Laser znakuje stalową łyżkę ułożoną w przyrządzie z plexi", "podpis": "Sztućce do kompletu z nożami znakujemy w przyrządzie z plexi."}
+   {"id": 2233, "alt": "Kuchenne noże z serii JBB z logo wygrawerowanym laserem przy nasadzie ostrza", "podpis": "Seria noży kuchennych z logo JBB Bałdyga na głowniach.", "pozycja": "50% 70%"},
+   {"id": 2230, "alt": "Nóż składany z czarną głownią i jasnym wygrawerowanym napisem", "podpis": "Jasny napis na czarnej głowni noża składanego."},
+   {"id": 1450, "alt": "Nóż z drewnianą rękojeścią i ząbkowanym ostrzem, na głowni ciemny wygrawerowany napis", "podpis": "Ciemny napis na polerowanej głowni noża z drewnianą rękojeścią."}
   ]
  },
  "jak": {
   "nad": "Jak to robimy",
   "h2": "Laser fiber i przyrząd pod nóż",
   "akapity": [
-   "Ostrza znakujemy laserem fiber. Wiązka nie dotyka noża, więc nie ma żadnego nacisku na cienką głownię, a znak powstaje w samej stali.",
+   "Ostrza znakujemy laserem fiber, który pracuje bez kontaktu z nożem. Cienka głownia nie dostaje więc żadnego nacisku.",
    "Na polerowanej stali grawer jest matowy albo przyciemniony. Najwyraźniej wychodzi na nożach z czarną powłoką, spod której laser odsłania jasny metal.",
-   "Przy serii robimy przyrząd dopasowany do kształtu noża. Każda sztuka leży w nim tak samo, więc logo stoi w tym samym miejscu na całym komplecie. Plik i ustawienia zachowujemy, żeby kolejna partia wyglądała jak pierwsza."
+   "Przy serii robimy przyrząd dopasowany do kształtu noża. Każda sztuka leży w nim tak samo, więc logo wypada w tym samym miejscu na każdym nożu. Plik i ustawienia zachowujemy, dlatego przy kolejnej partii nie zaczynamy od zera."
   ],
-  "zdjecie": {"id": 2229, "alt": "Nóż kuchenny z wygrawerowanym logo ułożony w przyrządzie pod laserem", "podpis": "Nóż w przyrządzie pod laserem. W serii każda sztuka leży tak samo.", "proporcje": "4 / 5"}
+  "zdjecie": {"id": 2229, "alt": "Nóż kuchenny z wygrawerowanym logo ułożony w przyrządzie pod laserem", "podpis": "Nóż z logo ułożony w przyrządzie pod laserem.", "proporcje": "4 / 5"}
  },
  "kroki": {
   "nad": "Zamówienie",
@@ -54,26 +54,26 @@
   "lista": [
    {"h3": "Zdjęcie noża i treść", "p": "Przyślij zdjęcie noża albo nazwę modelu i napisz, co ma się znaleźć na głowni lub rękojeści. Logo może być w pliku wektorowym albo na zdjęciu."},
    {"h3": "Projekt i próba", "p": "Ustalamy wielkość i miejsce znaku. Przy serii grawerujemy najpierw jeden nóż do akceptacji."},
-   {"h3": "Grawer i odbiór", "p": "Gotowe noże odbierzesz u nas w Warszawie albo wyślemy je kurierem."}
+   {"h3": "Grawer i odbiór", "p": "Po akceptacji grawerujemy całość. Gotowe noże odbierzesz u nas w Warszawie albo wyślemy je kurierem."}
   ]
  },
  "faq_o": "grawer na nożach",
  "faq": [
-  {"q": "Czy grawerujecie pojedynczy nóż na prezent?", "a": "Tak, nóż z imieniem albo dedykacją na prezent robimy często. Za takie zlecenie płacisz co najmniej 100 zł."},
-  {"q": "Czy grawer zejdzie przy myciu?", "a": "Nie. Znak jest w samej stali, a nie na niej, więc nie ma czego zmyć. Stawiamy go z dala od krawędzi tnącej, żeby nie przeszkadzał przy ostrzeniu."},
-  {"q": "Czy mogę przysłać noże kurierem?", "a": "Tak. Zapakuj je tak, żeby ostrza nie przecięły opakowania, i dołącz kartkę z danymi do kontaktu. Gotowe noże odeślemy tą samą drogą."}
+  {"q": "Czy grawerujecie pojedynczy nóż na prezent?", "a": "Tak, grawerujemy też pojedyncze noże z imieniem albo dedykacją. Minimalna wartość zlecenia to 100 zł."},
+  {"q": "Czy grawer zejdzie przy myciu?", "a": "Nie. Laser niczego na nóż nie nakłada, tylko zmienia jego powierzchnię, więc nie ma czego zmyć. Znak ściera się dopiero razem z nią, w miejscach, które stale się trą. Ostrzenie zbiera stal przy krawędzi, dlatego znak lepiej umieścić bliżej nasady albo grzbietu głowni."},
+  {"q": "Czy mogę przysłać noże kurierem?", "a": "Tak. Zapakuj je tak, żeby ostrza nie przecięły opakowania. Gotowe noże odeślemy kurierem na Twój adres."}
  ],
  "powiazane": {
   "nad": "Zobacz też",
-  "h2": "Podobne realizacje",
+  "h2": "Więcej o grawerze",
   "lista": [
-   {"h3": "Grawerowanie metalu", "p": "Jak laser fiber znakuje stal, aluminium i mosiądz.", "href": "/grawerowanie-laserowe/materialy/grawerowanie-metalu/", "link": "Grawer na metalu"},
-   {"h3": "Prezenty z grawerem", "p": "Pomysły na prezent z dedykacją na różne okazje.", "href": "/grawerowanie-laserowe/prezenty/", "link": "Pomysły na prezent"},
+   {"h3": "Grawerowanie metalu", "p": "Jak wygląda grawer na stali, aluminium i mosiądzu.", "href": "/materialy-do-grawerowania/grawerowanie-metalu/", "link": "Grawer na metalu"},
+   {"h3": "Prezenty z grawerem", "p": "Zegarki, biżuteria, łyżeczki i inne upominki z dedykacją.", "href": "/grawerowanie-laserowe/prezenty/", "link": "Pomysły na prezent"},
    {"h3": "Usługi dla HoReCa", "p": "Grawer dla restauracji: noże, sztućce, deski do serwisu i szkło.", "href": "/uslugi-dla-horeca/", "link": "Zobacz zakres"}
   ]
  },
  "kontakt": {
   "h2": "Chcesz wygrawerować nóż?",
-  "p": "Przyślij zdjęcie noża i napisz, co ma się na nim znaleźć. Jeśli to seria, podaj liczbę sztuk i termin."
+  "p": "Napisz, jaki to nóż i co ma na nim być: imię, dedykacja czy logo. Przy serii podaj liczbę sztuk i termin."
  }
 }

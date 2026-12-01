@@ -1,0 +1,78 @@
+{
+ "slug": "grawerowanie-papieru-i-kartonu",
+ "rodzic": "materialy-do-grawerowania",
+ "okruszek": "Papier i karton",
+ "tytul": "Grawerowanie papieru i kartonu",
+ "yoast": {
+  "focuskw": "grawerowanie papieru",
+  "title": "Grawerowanie papieru i kartonu, cięcie laserem | Padir",
+  "metadesc": "Grawerowanie papieru, kartonu i tektury oraz cięcie laserem: zaproszenia, kartki, bombki, opakowania i makiety. Od jednej sztuki po serię z logo firmy."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie papieru i kartonu",
+  "lead": "Ażur w kartce i logo na pudełku, bez noża i farby.",
+  "opis": "Grawerujemy i wycinamy papier, karton i tekturę, od jednej kartki z dedykacją po serię zaproszeń czy opakowań z logo firmy.",
+  "zdjecia": [
+   {"id": 2355, "alt": "Granatowa papierowa bombka wycięta laserem, z ażurowym dzwonkiem i napisem Wesołych Świąt", "proporcje": "4 / 5", "pozycja": "50% 45%"}
+  ]
+ },
+ "co": {
+  "nad": "Co robimy",
+  "h2": "Co powstaje z papieru i kartonu",
+  "wstep": "Laser CO₂ wycina papier na kształt i graweruje na nim napis albo logo.",
+  "karty": [
+   {"h3": "Zaproszenia i kartki", "p": "Kartki okolicznościowe i zaproszenia z ażurowym wzorem, imieniem albo logo."},
+   {"h3": "Bombki i zawieszki", "p": "Papierowe ozdoby na choinkę i zawieszki do prezentów. Z logo firmy nadają się na upominek dla klientów."},
+   {"h3": "Opakowania", "p": "Pudełka i wkłady z kartonu albo tektury, z logo wygrawerowanym na wieczku."},
+   {"h3": "Makiety i POS", "p": "Makiety, prototypy opakowań i elementy na punkt sprzedaży z kartonu i tektury falistej."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Papier i karton z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"miejsce": "kartka albo zaproszenie z ażurowym wzorem wyciętym laserem", "podpis": "Kartka z ażurowym wzorem wyciętym laserem."},
+   {"miejsce": "pudełko z kartonu z wygrawerowanym logo na wieczku", "podpis": "Kartonowe pudełko z grawerem na wieczku."},
+   {"miejsce": "makieta albo element POS z tektury falistej", "podpis": "Makieta z tektury falistej wycięta laserem."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Wycięcie albo grawer, zależnie od ustawień",
+  "akapity": [
+   "Papier i karton dobrze pochłaniają wiązkę lasera CO₂. Przy mocniejszych ustawieniach laser przecina kartkę na wylot, przy słabszych przypala tylko wierzch. Na jasnym papierze zostaje wtedy brązowawy ślad. Na jednym arkuszu możemy więc wyciąć kształt i od razu wygrawerować na nim napis.",
+   "Na kolorowym papierze efekt zależy od barwienia. Gdy kolor leży tylko na wierzchu, laser go zdejmuje i odsłania warstwę pod spodem w innym odcieniu. Krawędź cięcia na białym papierze może wyjść lekko przyciemniona. Nowy papier najpierw sprawdzamy na próbce.",
+   "Wykrojnik trzeba zrobić osobno dla każdego kształtu i opłaca się dopiero przy dużym nakładzie. Laser tnie prosto z pliku, więc krótka seria kartek czy prototyp pudełka nie wymaga narzędzia. Więcej o tym we <a href=\"/blog/wycinanie-laserowe-precyzyjne-ciecie-plexi-sklejki-i-laminatu-na-zamowienie/\">wpisie o wycinaniu laserowym</a>."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić cięcie albo grawer w papierze",
+  "lista": [
+   {"h3": "Wzór", "p": "Przyślij plik AI, EPS, SVG, PDF albo CDR. Wystarczy też zdjęcie albo odręczny szkic, a plik przygotujemy sami. Podaj liczbę sztuk i termin."},
+   {"h3": "Papier i próba", "p": "Możesz przywieźć własny papier albo karton, a jeśli go nie masz, zwykle możemy go dla Ciebie zamówić. Przy serii albo nowym papierze najpierw robimy jedną sztukę do akceptacji."},
+   {"h3": "Wykonanie", "p": "Po akceptacji wycinamy i grawerujemy resztę. Gotowe zamówienie wyślemy kurierem albo odbierzesz je w pracowni na Matuszewskiej 14."}
+  ]
+ },
+ "faq_o": "grawerowanie papieru",
+ "faq": [
+  {"q": "Czy zrobicie jedno zaproszenie albo jedną kartkę?", "a": "Tak, pojedyncza sztuka to u nas zwykłe zlecenie. Cena za całe zamówienie zaczyna się od 100 zł."},
+  {"q": "Jak drobny wzór da się wyciąć w papierze?", "a": "Plamka lasera ma około 120 µm, więc drobne kontury wychodzą dokładnie. Przy wycinaniu liter na wylot środek „o”, „a” czy „e” wypada, dlatego napis do wycięcia lepiej złożyć krojem z mostkami. Przy gęstym ażurze też zostaw mostki między wycięciami, żeby kartka się nie rozpadła."},
+  {"q": "Kiedy zamówić ozdoby na święta?", "a": "Jak najwcześniej. W listopadzie i grudniu na realizację czeka się dłużej niż zwykle. Konkretny termin podamy razem z ceną."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Więcej o cięciu i materiałach",
+  "lista": [
+   {"h3": "Wycinanie laserowe", "p": "Pełna oferta cięcia: tektura, sklejka, plexi, filc i skóra.", "href": "/wycinanie-laserowe/", "link": "Wycinanie laserowe"},
+   {"h3": "Drewno i sklejka", "p": "Choinki, ozdoby i pokrywki z logo, gdy ozdoba ma być trwalsza niż papierowa.", "href": "/materialy-do-grawerowania/grawerowanie-drewna/", "link": "Grawerowanie drewna"},
+   {"h3": "Galeria realizacji", "p": "Papierowa bombka i inne prace z naszej pracowni.", "href": "/przykladkowe-realizacje/", "link": "Zobacz realizacje"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Masz projekt z papieru albo kartonu?",
+  "p": "Przyślij wzór albo zdjęcie szkicu i napisz, ile sztuk potrzebujesz. W ciągu 24 godzin dostaniesz cenę i termin."
+ }
+}

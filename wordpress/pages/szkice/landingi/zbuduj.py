@@ -79,8 +79,11 @@ def link_ze_strzalka(href, tekst):
             f'<span style="white-space:nowrap">{slowa[-1]}{CHEVRON}</span></a>')
 
 
-def obraz(z, rozmiar="srednie", hero=False, pozycja=None, dopasuj="cover"):
-    """<img> z biblioteki mediów albo szare pole na brakujące zdjęcie."""
+ZOOM = " data-pdw-zoom"
+
+
+def obraz(z, rozmiar="srednie", hero=False, pozycja=None, dopasuj="cover", zoom=True):
+    """<img> z biblioteki mediów albo szare pole na brakujące zdjęcie (zoom=False: bez powiększenia po kliknięciu)."""
     if "miejsce" in z:
         return (f'<div class="ramka miejsce" style="position:absolute;inset:0;background:#E4E5EA;display:flex;'
                 f'align-items:center;justify-content:center;text-align:center;padding:24px;'
@@ -91,7 +94,7 @@ def obraz(z, rozmiar="srednie", hero=False, pozycja=None, dopasuj="cover"):
     if pozycja or z.get("pozycja"):
         styl += f";object-position:{pozycja or z['pozycja']}"
     lad = ('loading="eager" fetchpriority="high" data-no-lazy="1"' if hero else 'loading="lazy"')
-    return (f'<img src="{src}" alt="{e(z["alt"])}" style="{styl}" {lad} decoding="async" data-pdw-zoom>')
+    return (f'<img src="{src}" alt="{e(z["alt"])}" style="{styl}" {lad} decoding="async"{ZOOM if zoom else ""}>')
 
 
 def hub_po_slugu(slug):
@@ -230,8 +233,10 @@ def karta_linku(k, tlo=JASNE):
     zd = ""
     if k.get("zdjecie"):
         z = k["zdjecie"]
-        zd = (f'<div style="position:relative;aspect-ratio:16 / 10;overflow:hidden;background:{z.get("tlo", "#EEF1F7")}">'
-              f'{obraz(z, dopasuj=z.get("dopasuj", "cover"))}</div>')
+        # zdjęcie karty prowadzi tam, gdzie link pod tekstem (bez powiększenia), żeby cała karta była klikalna
+        zd = (f'<a href="{k["href"]}" tabindex="-1" aria-hidden="true" style="display:block;position:relative;'
+              f'aspect-ratio:16 / 10;overflow:hidden;background:{z.get("tlo", "#EEF1F7")}">'
+              f'{obraz(z, dopasuj=z.get("dopasuj", "cover"), zoom=False)}</a>')
     return (f'<div class="pdw-karta" style="background:{tlo};border-radius:36px 10px 36px 36px;overflow:hidden;display:flex;flex-direction:column">'
             f'{zd}<div style="padding:24px 26px 26px;flex:1 1 auto;display:flex;flex-direction:column">'
             f'<h3 style="{H3}">{k["h3"]}</h3><p style="{KARTA_P};margin-bottom:16px">{k["p"]}</p>'
@@ -341,8 +346,12 @@ def widoczny_tekst(t):
 
 
 def akapity_tresci(d):
-    """Teksty z JSON-a, które są treścią strony (bez podpisów zdjęć, kart z linkami i kontaktu)."""
-    out = [d["hero"]["lead"], d["hero"]["opis"]]
+    """Widoczne teksty z JSON-a: treść, podpisy zdjęć, karty z linkami, kontakt i opis Yoast."""
+    out = [d["hero"]["lead"], d["hero"]["opis"], (d.get("yoast") or {}).get("metadesc", "")]
+    out += [z.get("podpis", "") for z in d["hero"].get("zdjecia", [])]
+    out += [z.get("podpis", "") for z in (d.get("zdjecia") or {}).get("lista", [])]
+    out += [k.get("p", "") for k in (d.get("powiazane") or {}).get("lista", [])]
+    out += [(d.get("kontakt") or {}).get("p", "")]
     for sek in ("co", "jak", "tekst"):
         s = d.get(sek) or {}
         out += [s.get("wstep", "")] + s.get("akapity", []) + s.get("punkty", [])

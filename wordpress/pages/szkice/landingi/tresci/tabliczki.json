@@ -6,26 +6,26 @@
  "yoast": {
   "focuskw": "tabliczki znamionowe",
   "title": "Tabliczki znamionowe grawerowane laserem | Padir",
-  "metadesc": "Grawerowane tabliczki znamionowe z laminatu i metalu: dane techniczne, numer seryjny, znak CE, kod QR. Wycięte na wymiar, od jednej sztuki po serię."
+  "metadesc": "Grawerowane tabliczki znamionowe z laminatu i metalu: dane techniczne, numer seryjny, znak CE, kod QR. Laminat tniemy na wymiar. Jedna sztuka albo seria."
  },
  "hero": {
   "nadtytul": "Oznaczenia techniczne",
   "h1": "Grawerowane tabliczki znamionowe",
-  "lead": "Dane maszyny, które nie zetrą się po roku pracy.",
-  "opis": "Robimy tabliczki z laminatu grawerskiego i ze stali, z danymi technicznymi, numerem seryjnym i znakiem CE. Laminat wycinamy na wymiar razem z otworami pod nity albo śruby.",
+  "lead": "Dane maszyny w materiale, a nie na naklejce.",
+  "opis": "Tabliczki z laminatu grawerskiego i z metalu znakujemy laserem: dane techniczne, numer seryjny, znak CE. Laminat wycinamy na wymiar razem z otworami pod nity albo śruby.",
   "zdjecia": [
-   {"id": 2350, "alt": "Tabliczka znamionowa z danymi kotła, numerem seryjnym i znakiem CE", "proporcje": "16 / 10"}
+   {"id": 2350, "alt": "Przykładowa tabliczka znamionowa Padiru z tabelą: nazwa, typ, S/N, zasilanie i moc, obok znak CE", "proporcje": "16 / 10"}
   ]
  },
  "co": {
   "nad": "Treść",
   "h2": "Co trafia na tabliczkę",
-  "wstep": "Treść zależy od wyrobu i przepisów, które go dotyczą. My dbamy o to, żeby każdy znak był czytelny i został na swoim miejscu.",
+  "wstep": "Treść zależy od wyrobu i przepisów, które go dotyczą. Naszym zadaniem jest, żeby każdy znak, także najdrobniejszy, dało się odczytać.",
   "karty": [
-   {"h3": "Dane producenta i wyrobu", "p": "Nazwa i adres producenta, typ, model, rok budowy. Dyrektywa maszynowa 2006/42/WE wymaga takich danych na każdej maszynie."},
-   {"h3": "Parametry techniczne", "p": "Zasilanie, moc, ciśnienie, masa. Wartości układamy w tabelce, tak jak na tabliczce kotła na zdjęciu."},
-   {"h3": "Numer seryjny i kod", "p": "Numer seryjny oraz kod QR albo Data Matrix z odnośnikiem do instrukcji czy karty produktu."},
-   {"h3": "Znaki i piktogramy", "p": "Znak CE, symbole ostrzegawcze i logo producenta grawerujemy razem z resztą treści."}
+   {"h3": "Dane producenta i wyrobu", "p": "Nazwa i adres producenta, oznaczenie maszyny, typ i rok budowy. Przy maszynach wymaga ich dyrektywa 2006/42/WE, a od 20 stycznia 2027 rozporządzenie (UE) 2023/1230."},
+   {"h3": "Parametry techniczne", "p": "Zasilanie, moc, ciśnienie, masa. Wartości układamy w tabeli, jak na przykładowej tabliczce ze zdjęcia u góry strony."},
+   {"h3": "Numer seryjny i kod", "p": "Numer seryjny oraz kod 2D: QR z adresem instrukcji albo karty produktu, Data Matrix z numerem do odczytu skanerem."},
+   {"h3": "Znaki i piktogramy", "p": "Znak CE, piktogramy i logo producenta grawerujemy razem z resztą treści."}
   ]
  },
  "zdjecia": {
@@ -33,49 +33,45 @@
   "h2": "Tabliczki i oznaczenia z naszej pracowni",
   "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
   "lista": [
-   {"id": 2035, "alt": "Czarna skrzynka narzędziowa z grawerowaną tabliczką Skrzynka Fachowca", "podpis": "Tabliczka z napisem „Skrzynka Fachowca” na metalowej skrzynce narzędziowej."},
-   {"id": 2338, "alt": "Panel sterujący ze stali nierdzewnej z grawerowanymi opisami PUMP, OUTLET i I/O oraz logo anko", "podpis": "Opisy przycisków i gniazd na panelu ze stali nierdzewnej.", "pozycja": "50% 40%"},
-   {"id": 2262, "alt": "Toczony detal z metalu z wygrawerowanym oznaczeniem WBET-DS-18", "podpis": "Oznaczenie wygrawerowane bezpośrednio na toczonym detalu."}
+   {"id": 2035, "alt": "Czarna skrzynka narzędziowa z napisem Skrzynka Fachowca i rysunkiem twarzy wygrawerowanymi w powłoce", "podpis": "Napis „Skrzynka Fachowca” wygrawerowany w czarnej powłoce skrzynki narzędziowej."},
+   {"id": 2338, "alt": "Panel ze stali nierdzewnej z logo anko i wygrawerowanymi opisami PUMP, OUTLET, I/O", "podpis": "Opisy przycisków i gniazd na panelu ze stali nierdzewnej.", "pozycja": "50% 40%"},
+   {"id": 2262, "alt": "Oznaczenie WBET-DS-18 wygrawerowane na powierzchni toczonego elementu z metalu", "podpis": "Bez tabliczki: oznaczenie WBET-DS-18 wygrawerowane wprost na detalu."}
   ]
  },
  "jak": {
   "nad": "Materiał",
   "h2": "Laminat czy metal",
   "akapity": [
-   "Laminat grawerski ma dwie warstwy w różnych kolorach. Laser zdejmuje wierzchnią i odsłania spodnią, więc napis ma inny kolor niż tło. Kształt tabliczki i otwory montażowe wycinamy w tej samej operacji.",
-   "Stal znakujemy laserem fiber. Metal wybiera się tam, gdzie tabliczka ma przetrwać tarcie, smar i uderzenia. Kiedy zamiast tabliczki wystarczy naklejka, opisujemy we wpisie <a href=\"/blog/metalowe-tabliczki-znamionowe-i-najklejki-techniczne/\">o tabliczkach i naklejkach technicznych</a>."
-  ],
-  "punkty": [
-   "Dane do tabliczek wystarczy przysłać w arkuszu albo w mailu. Projekt graficzny przygotujemy sami.",
-   "Wzór zostaje u nas, więc przy kolejnym zamówieniu zmieniasz tylko dane."
+   "Laminat grawerski składa się z dwóch warstw w różnych kolorach. Laser odsłania dolną, więc napis ma jej kolor, a obrys tabliczki razem z otworami tnie w tym samym przebiegu.",
+   "Stal znakujemy laserem fiber. Metal wybiera się do maszyn, przy których tabliczkę brudzi smar i zdarzają się uderzenia. Przy stałym tarciu grawer ściera się razem z powierzchnią, więc o takim miejscu napisz nam przy wycenie. O tym, kiedy zamiast tabliczki wystarczy naklejka, piszemy we wpisie <a href=\"/blog/metalowe-tabliczki-znamionowe-i-najklejki-techniczne/\">o tabliczkach i naklejkach technicznych</a>."
   ]
  },
  "kroki": {
   "nad": "Zamówienie",
   "h2": "Jak zamówić tabliczki",
   "lista": [
-   {"h3": "Wymiary i treść", "p": "Podaj wymiar, materiał, rozstaw otworów i treść. Wystarczy rysunek z wymiarami albo zdjęcie starej tabliczki."},
-   {"h3": "Wzór do akceptacji", "p": "Przygotowujemy projekt i wysyłamy go do sprawdzenia. Przy serii robimy najpierw jedną tabliczkę."},
-   {"h3": "Produkcja i wysyłka", "p": "Po akceptacji wykonujemy całą serię. Tabliczki wysyłamy kurierem albo odbierasz je w Warszawie."}
+   {"h3": "Wymiary i treść", "p": "Podaj wymiar, materiał, rozstaw otworów i treść, najlepiej na rysunku z wymiarami. Jeśli nie masz pliku, przygotujemy go sami, a koszt uwzględnimy w wycenie."},
+   {"h3": "Wzór do akceptacji", "p": "Przygotowujemy projekt i wysyłamy go do sprawdzenia. Przy serii robimy najpierw jedną tabliczkę. Wzór zostaje u nas, więc przy kolejnym zamówieniu zmieniasz tylko dane."},
+   {"h3": "Produkcja i wysyłka", "p": "Po akceptacji robimy całe zamówienie. Gotowe tabliczki wyślemy kurierem, możesz też odebrać je na Matuszewskiej 14 w Warszawie."}
   ]
  },
  "faq_o": "tabliczki znamionowe",
  "faq": [
-  {"q": "Czy zrobicie jedną tabliczkę?", "a": "Tak, także pojedynczą sztukę, na przykład zamiennik zniszczonej tabliczki. Wystarczy zdjęcie starej, na którym da się odczytać treść."},
-  {"q": "Jak montuje się tabliczkę?", "a": "Najczęściej na nity albo śruby, przez otwory wycięte razem z tabliczką. Inny sposób mocowania ustalimy przy wycenie."},
-  {"q": "Czy na tabliczce może być kod QR?", "a": "Tak. Kod QR albo Data Matrix grawerujemy razem z resztą treści. Może prowadzić do instrukcji, karty produktu albo formularza serwisowego. Więcej na stronie o <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/\">kodach QR i Data Matrix</a>."}
+  {"q": "Czy zrobicie jedną tabliczkę?", "a": "Tak, robimy też pojedyncze tabliczki. Minimalna wartość zlecenia to 100 zł."},
+  {"q": "Jak montuje się tabliczkę?", "a": "Często na nity albo śruby. W laminacie otwory wycinamy od razu, a inny sposób mocowania ustalimy przy wycenie."},
+  {"q": "Czy na tabliczce może być kod QR?", "a": "Tak. QR odczyta zwykły telefon, więc nadaje się na link do formularza serwisowego albo strony produktu. Więcej o wyborze kodu piszemy na stronie o <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/\">kodach QR i Data Matrix</a>."}
  ],
  "powiazane": {
   "nad": "Zobacz też",
-  "h2": "Powiązane oznaczenia",
+  "h2": "Więcej o oznaczeniach technicznych",
   "lista": [
-   {"h3": "Kody QR i Data Matrix", "p": "Kody i numery seryjne na częściach, obudowach i tabliczkach.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/", "link": "Kody QR i Data Matrix"},
-   {"h3": "Laminat grawerski", "p": "Z czego robimy tabliczki i jakie daje to kolory napisów.", "href": "/grawerowanie-laserowe/materialy/grawerowanie-laminatu/", "link": "Grawer na laminacie"},
-   {"h3": "Usługi dla przemysłu", "p": "Oznaczenia, cięcie i frezowanie dla producentów maszyn.", "href": "/uslugi-dla-przemyslu/", "link": "Zobacz zakres"}
+   {"h3": "Kody QR i Data Matrix", "p": "QR czy Data Matrix: który kod wybrać i gdzie go umieścić.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/", "link": "Kody QR i Data Matrix"},
+   {"h3": "Laminat grawerski", "p": "Tworzywo z dwóch warstw: jak powstaje napis i w jakich kolorach.", "href": "/materialy-do-grawerowania/grawerowanie-laminatu/", "link": "Grawer na laminacie"},
+   {"h3": "Usługi dla przemysłu", "p": "Cięcie, frezowanie CNC i znakowanie części dla zakładów produkcyjnych.", "href": "/uslugi-dla-przemyslu/", "link": "Zobacz zakres"}
   ]
  },
  "kontakt": {
   "h2": "Potrzebujesz tabliczek znamionowych?",
-  "p": "Przyślij treść, wymiar i liczbę sztuk albo zdjęcie tabliczki, którą chcesz odtworzyć. Odpowiemy z ceną i terminem w ciągu 24 godzin."
+  "p": "Napisz, ile tabliczek potrzebujesz, i dołącz treść z wymiarami. Wycenę z terminem wyślemy w ciągu 24 godzin."
  }
 }
