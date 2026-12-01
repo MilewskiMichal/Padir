@@ -48,6 +48,7 @@ Repozytorium do obsługi serwisu pracowni Padir (WordPress) i materiałów marke
 | 2487 | /case-study/ | lista case study (szablon `.pdl`); 2470 Zamek Sułkowskich i 12 WOŚP to opublikowane historie |
 | 2644 | /blog/grawer-dzbanek-do-mleka-szklanka-do-latte/ | **szkic wpisu** o graweru na sprzęcie do kawy (25.11.2026), źródło `wordpress/wpisy/grawer-sprzet-do-kawy/` |
 | 2626 | /case-study/sruba-zablokowana-klejem/ | **szkic** case study w układzie `.pdz`, z szarymi miejscami na zdjęcia |
+| 2652, 2651 | /grawerowanie-laserowe/przedmioty/, …/materialy/ | **szkice** hubów; pod nimi 12 szkiców landingów (2653-2664), lista w `pages/szkice/landingi/README.md` |
 | 8 | /produkty/ | |
 | 1812, 2228 | podstrony 456 | prezenty, grawerowanie na nożu |
 | 1631, 2293, 2078, 2550 | blog | plik do graweru; plexi, sklejka, laminat; cięcie przemysłowe (akryl, sklejka, MDF); grawer w HoReCa |
@@ -68,6 +69,7 @@ Podgląd szkicu po zalogowaniu: `https://grawerowanie-laserowe.pl/?page_id=<id>&
   - Wzorce układu: `wzorzec.md` (`.pdw`, strony usług) i `marketing/wzorzec-pdl.md` z `wzorzec-pdl-dopisek.css` (`.pdl`, strony branżowe). Kod opakowania strony bierz z gotowych `szkice/*/strona.html`.
 - **Czego nie ma w repo:** briefy (`BRIEF*.md`), `wzorzec.md` i `fakty.md` odwołują się do starego katalogu roboczego sesji w chmurze (`S/`, `praca/`, `zrodla/pages-*.txt`, `zrodla/1019-sekcje/`). Tych plików już nie ma. Cytaty z `fakty.md` sprawdzaj na serwowanej stronie.
 - `wordpress/wpisy/`: wpisy na blogu w stylu `.padir-art` (arkusz `styl-padir-art.css` z wpisu 2550). Każdy wpis: `<klucz>/wpis.json` (slug, tytuł, zajawka, kategorie, obrazek, Yoast) i `tresc-body.html`; `wpis_wdroz.py <klucz> [--wdroz]` skleja treść, sprawdza ją z `--wpis` i zapisuje wyłącznie jako szkic.
+- `wordpress/pages/szkice/landingi/`: landingi przedmiotów i materiałów. Treść w `tresci/<klucz>.json`, `zbuduj.py` składa strony, `landingi_wdroz.py` zapisuje szkice. Kroki publikacji w `README.md` tego katalogu.
 - `wordpress/pages/<strona>/`: jednorazowe skrypty zmian na żywych stronach, z kopiami `backup-*.json` sprzed zmiany. To zapis historii, nie uruchamiaj ich ponownie bez potrzeby.
 - `wordpress/formularz-cf7/`: autoresponder formularza i `zgloszenia_z_mbox.py` (zgłoszenia z eksportu Gmaila do CSV). Eksport `.mbox` i wynikowe CSV zawierają dane klientów, więc są w .gitignore.
 - `wordpress/adres/`, `wordpress/popup/`: przeprowadzka i popup o zmianie hali.
@@ -130,6 +132,7 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
   - Zasady: jasne slajdy białe albo #F5F5F5, ciemne tylko w bardzo ciemnym granacie #16264D (nie czarne, nie #12388C, nie cała prezentacja na niebiesko), bez elementów udających przyciski.
   - Ostatni slajd: kontakt do Kariny (e-mail i telefon wpisał zleceniodawca).
 - **Case study 2626** „Urwana śrubka w broni za kilkadziesiąt tysięcy” (szkic z 18.11; źródło: `szkice/case-sruba/rozmowa.md`; trzy śrubki 2 mm zalane Loctite, podstawka co do 0,01 mm, właściciel przy broni, grawer broni dla KGP). Zdjęcia i film są na stronie (media 2628-2633), kontrola produkcyjna `--pdz` przechodzi z 0 błędów. Do publikacji brakuje odpowiedzi klienta: `PYTANIA-DO-KLIENTA.md`, sekcja case study.
+- **Landingi przedmiotów i materiałów** (szkice z 01.12): huby 2652 (przedmioty) i 2651 (materiały), pod nimi 6 landingów produktów (kieliszki, noże, tabliczki znamionowe, kubki i butelki termiczne, pendrive'y i powerbanki, kody QR i Data Matrix) i 6 materiałów (szkło, metal, drewno, plexi, laminat, skóra). Pola Yoast dla stron trzeba wpisać ręcznie (REST przyjmuje je tylko dla wpisów). Zmiana na 456 (karta QR i linki) czeka w `pages/grawerowanie/przedmioty_materialy_linki.py`. Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja o landingach.
 - **Wpis 2644** „Logo na dzbanku do mleka i szklance do latte” (szkic z 25.11; luka na blogu: nic o sprzęcie do kawy). Na zdjęciach logo LOT; zgoda na pokazywanie zdjęć jest (25.11), zestaw jest też pierwszą kartą w galerii 1397. W tekście nadal „logo klienta”. Czeka na decyzję o publikacji.
 - **Szkice** 2585 (frezowanie) i 2602 (marketing) czekają na akceptację. Przy publikacji 2602 trzeba:
   1. Skrócić tytuł, czyli usunąć „(szkic do akceptacji)”.

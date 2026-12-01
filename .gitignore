@@ -29,3 +29,5 @@ __pycache__/
 Takeout/
 wordpress/formularz-cf7/*.csv
 wordpress/formularz-cf7/*.xlsx
+# kopie szkiców landingów sprzed nadpisania (własna treść, odtwarzalna z tresci/*.json)
+wordpress/pages/szkice/landingi/backup/

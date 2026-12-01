@@ -37,6 +37,19 @@ ZRODLA = os.path.join(HERE, "zrodla")
 bledy, ostrzezenia, info = [], [], {}
 # Strony w przygotowaniu (szkice), do ktorych inne szkice juz linkuja.
 PLANOWANE = {"/uslugi-dla-marketingu/": "szkic strony branżowej Usługi dla marketingu"}
+# Całe gałęzie adresów w przygotowaniu: landingi produktów i materiałów
+# (pages/szkice/landingi/, szkice od 01.12.2026).
+PLANOWANE_GALEZIE = {"/grawerowanie-laserowe/przedmioty/": "szkic landingu produktu (pages/szkice/landingi)",
+                     "/grawerowanie-laserowe/materialy/": "szkic landingu materiału (pages/szkice/landingi)"}
+
+
+def planowana(sciezka):
+    if sciezka in PLANOWANE:
+        return PLANOWANE[sciezka]
+    for galaz, opis in PLANOWANE_GALEZIE.items():
+        if sciezka.startswith(galaz):
+            return opis
+    return None
 
 
 def blad(regula, opis):
@@ -266,11 +279,11 @@ def main():
             continue
         if not sciezka.endswith("/"):
             sciezka += "/"
-        if sciezka in PLANOWANE and sciezka not in znane:
+        if planowana(sciezka) and znane.get(sciezka) != "publish":
             # strona w przygotowaniu: w szkicu wolno do niej linkowac, ale
             # publikowac mozna dopiero po niej (albo razem z nia)
             (ostrz if szkic else blad)("link", f"link do strony, której jeszcze nie ma: {sciezka} "
-                                               f"({PLANOWANE[sciezka]}); opublikuj ją najpierw")
+                                               f"({planowana(sciezka)}); opublikuj ją najpierw")
         elif znane and sciezka != "/" and sciezka not in znane:
             blad("link", f"link wewnętrzny do nieznanego adresu: {sciezka}")
         elif znane.get(sciezka) and znane[sciezka] != "publish":

@@ -1,0 +1,148 @@
+{
+ "slug": "przedmioty",
+ "rodzic": "456",
+ "hub": true,
+ "okruszek": "Przedmioty",
+ "tytul": "Grawerowane przedmioty",
+ "yoast": {
+  "focuskw": "grawerowane przedmioty",
+  "title": "Grawerowane przedmioty: kieliszki, noże, tabliczki | Padir",
+  "metadesc": "Co grawerujemy najczęściej: kieliszki, noże, tabliczki znamionowe, kubki termiczne, pendrive'y i kody QR. Zobacz zdjęcia realizacji i wybierz przedmiot."
+ },
+ "hero": {
+  "nadtytul": "Grawerowanie laserowe",
+  "h1": "Grawerowane przedmioty",
+  "lead": "Wybierz przedmiot i zobacz, jak wygląda na nim grawer.",
+  "opis": "Każda z tych rzeczy ma u nas osobną stronę ze zdjęciami realizacji, opisem i odpowiedziami na pytania. Grawerujemy pojedyncze sztuki i serie w pracowni na Matuszewskiej 14 w Warszawie.",
+  "cta": "Zapytaj o grawer",
+  "cta2": "Wybierz przedmiot",
+  "zdjecia": [
+   {
+    "id": 2326,
+    "alt": "Szklana karafka z grawerowanym logo Mercure Hotel Warszawa Grand"
+   },
+   {
+    "id": 2330,
+    "alt": "Noże ze stali nierdzewnej z grawerowanym logo JBB Bałdyga na głowni"
+   }
+  ]
+ },
+ "lista": {
+  "nad": "Przedmioty",
+  "h2": "Co grawerujemy najczęściej",
+  "wstep": "Kliknij przedmiot, żeby zobaczyć zdjęcia i dowiedzieć się, jak zamówić grawer.",
+  "karty": [
+   {
+    "h3": "Kieliszki",
+    "p": "Szkło z logo restauracji albo z dedykacją na prezent.",
+    "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kieliszki/",
+    "link": "Grawerowane kieliszki",
+    "zdjecie": {
+     "id": 2342,
+     "alt": "Kieliszek do wina z grawerowanym logo padir na ciemnym tle",
+     "pozycja": "72% 50%"
+    }
+   },
+   {
+    "h3": "Noże",
+    "p": "Noże kuchenne i składane z imieniem albo z logo marki.",
+    "href": "/grawerowanie-laserowe/przedmioty/grawerowane-noze/",
+    "link": "Grawerowane noże",
+    "zdjecie": {
+     "id": 2233,
+     "alt": "Seria noży kuchennych z grawerowanym logo JBB na głowniach",
+     "pozycja": "50% 70%"
+    }
+   },
+   {
+    "h3": "Tabliczki znamionowe",
+    "p": "Tabliczki maszyn z parametrami, numerem i znakiem CE.",
+    "href": "/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/",
+    "link": "Tabliczki znamionowe",
+    "zdjecie": {
+     "id": 2350,
+     "alt": "Tabliczka znamionowa z danymi kotła, numerem seryjnym i znakiem CE"
+    }
+   },
+   {
+    "h3": "Kubki i butelki termiczne",
+    "p": "Imię albo logo na stalowych kubkach i butelkach, z powłoką i bez.",
+    "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kubki-i-butelki-termiczne/",
+    "link": "Kubki i butelki z grawerem",
+    "zdjecie": {
+     "id": 2068,
+     "alt": "Zielona butelka termiczna z wygrawerowanym imieniem Martyna"
+    }
+   },
+   {
+    "h3": "Pendrive'y i powerbanki",
+    "p": "Firmowe gadżety z logo na obudowie, na targi i dla klientów.",
+    "href": "/grawerowanie-laserowe/przedmioty/grawerowane-pendrive-i-powerbanki/",
+    "link": "Pendrive'y z grawerem",
+    "zdjecie": {
+     "id": 1614,
+     "alt": "Metalowy pendrive z wygrawerowanym imieniem Ewa"
+    }
+   },
+   {
+    "h3": "Kody QR i Data Matrix",
+    "p": "Kody i numery seryjne na częściach, obudowach i tabliczkach.",
+    "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/",
+    "link": "Kody QR i Data Matrix",
+    "zdjecie": {
+     "id": 2262,
+     "alt": "Toczony detal z metalu z wygrawerowanym oznaczeniem WBET-DS-18"
+    }
+   },
+   {
+    "h3": "Prezenty",
+    "p": "Dedykacje na zegarkach, biżuterii, łyżeczkach i ramkach na zdjęcia.",
+    "href": "/grawerowanie-laserowe/prezenty/",
+    "link": "Prezenty z grawerem",
+    "zdjecie": {
+     "id": 1891,
+     "alt": "Dwie łyżeczki z grawerem na trzonkach i w czerpakach"
+    }
+   },
+   {
+    "h3": "Inne przedmioty",
+    "p": "Grawerowaliśmy już laptopy, obrączki, kapelusze, a nawet skórki owoców. Twojej rzeczy nie ma na liście? Napisz.",
+    "href": "#kontakt",
+    "link": "Zapytaj o grawer",
+    "zdjecie": {
+     "id": 2331,
+     "alt": "Napis WOW wygrawerowany laserem na skórkach owoców"
+    }
+   }
+  ],
+  "dopisek": "Interesuje Cię konkretny materiał, a nie przedmiot? Zobacz, <a href=\"/grawerowanie-laserowe/materialy/\">na czym grawerujemy</a>."
+ },
+ "tekst": {
+  "nad": "Jak pracujemy",
+  "h2": "Jedna pracownia do każdego przedmiotu",
+  "akapity": [
+   "Przedmioty z tej listy różnią się materiałem i kształtem, ale zamówienie wygląda podobnie. Przysyłasz zdjęcie albo opis przedmiotu, znak i liczbę sztuk, a my dobieramy laser i jego ustawienia. Szkło, drewno, skórę i tworzywa grawerujemy laserami CO₂, metal laserem fiber.",
+   "Przy serii pierwszą sztukę grawerujemy do akceptacji. Przy powtarzalnych zamówieniach robimy przyrząd, w którym każdy przedmiot leży tak samo, a plik i ustawienia zostają u nas na następny raz.",
+   "Grawer zostaje w materiale. Nie ma tu kleju, który puści, ani farby, która odpadnie, więc oznaczenie jest na przedmiocie tak długo, jak go używasz."
+  ]
+ },
+ "faq_o": "grawerowane przedmioty",
+ "faq": [
+  {
+   "q": "Czy grawerujecie pojedyncze sztuki?",
+   "a": "Tak, nawet jedną rzecz z imieniem czy logo. Zlecenie kosztuje co najmniej 100 zł."
+  },
+  {
+   "q": "Czy mogę przywieźć własny przedmiot?",
+   "a": "Tak. Możesz go przywieźć albo nadać kurierem, a przy nietypowym materiale najpierw zrobimy próbę."
+  },
+  {
+   "q": "Jak szybko zrobicie grawer?",
+   "a": "Konkretny termin dostaniesz razem z wyceną. W pilnej sprawie zrobimy grawer w dwa dni albo od razu, za dopłatą."
+  }
+ ],
+ "kontakt": {
+  "h2": "Masz przedmiot do grawerowania?",
+  "p": "Napisz, co chcesz wygrawerować i na czym, i dołącz zdjęcie albo plik. Odpowiemy z ceną i terminem w ciągu 24 godzin."
+ }
+}

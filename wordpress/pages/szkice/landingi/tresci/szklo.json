@@ -1,0 +1,80 @@
+{
+ "slug": "grawerowanie-szkla",
+ "rodzic": "materialy",
+ "okruszek": "Szkło",
+ "tytul": "Grawerowanie szkła",
+ "yoast": {
+  "focuskw": "grawerowanie szkła",
+  "title": "Grawerowanie szkła laserem | Padir Warszawa",
+  "metadesc": "Grawer laserowy na szkle: kieliszki, karafki, szklanki i butelki. Matowy, trwały znak bez farby. Pojedyncze sztuki i serie, pracownia w Warszawie."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie szkła",
+  "lead": "Matowy znak w przezroczystym szkle.",
+  "opis": "Szkło grawerujemy laserami CO₂. Robimy logo, napisy i wzory na naczyniach i butelkach, od jednej sztuki na prezent po serię dla hotelu.",
+  "zdjecia": [
+   {"id": 2341, "alt": "Szklane naczynie podczas graweru laserowego w pracowni Padir", "proporcje": "3 / 2"}
+  ]
+ },
+ "co": {
+  "nad": "Co grawerujemy",
+  "h2": "Szkło, które trafia pod laser",
+  "wstep": "Najwięcej pracy mamy ze szkłem użytkowym, które gość albo klient bierze do ręki.",
+  "karty": [
+   {"h3": "Kieliszki i szklanki", "p": "Szkło do wina, wody, whisky i kawy. Więcej na osobnej stronie o <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kieliszki/\">grawerowanych kieliszkach</a>."},
+   {"h3": "Karafki i butelki", "p": "Logo hotelu na karafce do wody, dedykacja na butelce wina albo nazwa producenta na butelce."},
+   {"h3": "Wzór dookoła naczynia", "p": "Do okrągłego szkła używamy głowicy obrotowej. Wzór może wtedy okrążyć całą butelkę albo szklankę."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Szkło z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"id": 2326, "alt": "Szklana karafka z grawerowanym logo Mercure Hotel", "podpis": "Karafka z logo Mercure Hotel Warszawa Grand.", "tlo": "#1E1E22"},
+   {"id": 2347, "alt": "Szklanka z grawerowanym logo Binkowski Resort", "podpis": "Szklanka z logo Binkowski Resort."},
+   {"id": 2342, "alt": "Kieliszek do wina z grawerowanym logo padir na ciemnym tle", "podpis": "Kieliszek do wina z logo Padir.", "pozycja": "72% 50%"},
+   {"id": 2643, "alt": "Szklanka do latte z matowym logo wygrawerowanym nisko nad stopką", "podpis": "Szklanka do latte z logo nisko nad stopką."},
+   {"id": 1009, "alt": "Kieliszek do wina z grawerowanym logo padir na drewnianym blacie", "podpis": "Ten sam kieliszek w ciepłym świetle, na drewnianym blacie."},
+   {"id": 2641, "alt": "Stalowy dzbanek do mleka i szklanka do latte z tym samym wygrawerowanym logo", "podpis": "Ten sam znak na szkle i na stali."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Co dzieje się ze szkłem pod wiązką",
+  "akapity": [
+   "Laser CO₂ ogrzewa powierzchnię szkła punkt po punkcie. W tych miejscach powstają drobne spękania, które rozpraszają światło, dlatego grawer jest matowy i mlecznobiały.",
+   "Szkło nie zmienia przy tym koloru. Kontrast daje różnica między matowym znakiem a przezroczystym tłem, więc najlepiej widać go na gładkim, bezbarwnym szkle i na tle napoju.",
+   "Bardzo cienkie szkło potrafi pęknąć. Przy takich naczyniach grawerujemy najpierw jedną sztukę, żeby sprawdzić, jak zniesie wiązkę."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na szkle",
+  "lista": [
+   {"h3": "Opisz naczynie", "p": "Podaj rodzaj szkła, wymiary albo link do modelu i liczbę sztuk. Logo może być w wektorze albo na zdjęciu."},
+   {"h3": "Próba na Twoim szkle", "p": "Grawerujemy jedną sztukę z Twojej partii. Widzisz, jak znak wygląda na tym konkretnym szkle."},
+   {"h3": "Seria", "p": "Po akceptacji robimy resztę, ze znakiem na tej samej wysokości na każdej sztuce."}
+  ]
+ },
+ "faq_o": "grawerowanie szkła",
+ "faq": [
+  {"q": "Czy grawer na szkle może być kolorowy?", "a": "Nie. Laser daje na szkle tylko matową biel. Kolor wymagałby farby, a grawer jej nie używa."},
+  {"q": "Czy grawerujecie szkło, które przyniosę?", "a": "Tak. Przywieź je albo przyślij kurierem w bezpiecznym opakowaniu. Przy cienkim szkle zaczynamy od próby."},
+  {"q": "Czy grawer zmyje się w zmywarce?", "a": "Nie, bo to zmiana powierzchni szkła, a nie powłoka. Znak zostaje na naczyniu tak długo jak samo szkło."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Więcej o szkle",
+  "lista": [
+   {"h3": "Grawerowane kieliszki", "p": "Logo i dedykacje na kieliszkach, szklankach i karafkach.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kieliszki/", "link": "Grawerowane kieliszki"},
+   {"h3": "Usługi dla HoReCa", "p": "Szkło, sztućce i oznaczenia dla hoteli, restauracji i barów.", "href": "/uslugi-dla-horeca/", "link": "Zobacz zakres"},
+   {"h3": "Grawer w lokalu", "p": "Wpis o tym, po co lokale sygnują szkło, którego dotyka gość.", "href": "/blog/grawer-w-horeca-detal-ktorego-dotyka-gosc/", "link": "Przeczytaj wpis"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Masz szkło do grawerowania?",
+  "p": "Napisz, ile sztuk i jakiego szkła dotyczy zlecenie, i dołącz logo albo tekst. Odpowiemy z wyceną i terminem."
+ }
+}

@@ -77,3 +77,17 @@ Podgląd: https://grawerowanie-laserowe.pl/?p=2644&preview=true. Zdjęcia zestaw
 1. Ustalone 25.11.2026: zdjęcia z logo LOT możemy pokazywać. Zestaw jest w galerii realizacji jako „Dzbanek i szklanka „LOT”” (pierwsza karta). We wpisie tekst i podpisy mówią nadal o „logo klienta”.
 2. Którym laserem robiliście dzbanek (stal) i którym szklankę? Tekst mówi ogólnie: metal laserem fiber, szkło laserem CO₂, tak jak strony Grawerowanie i HoReCa.
 3. Czy filiżanki do espresso z porcelany i drewniane podkładki pod filiżanki to rzeczy, które realnie grawerujecie dla kawiarni? Lista „Co jeszcze z kawowego zestawu” bierze je ze strony HoReCa.
+
+## Landingi przedmiotów i materiałów (szkice 2651-2664)
+
+Proste strony pod /grawerowanie-laserowe/przedmioty/ i /grawerowanie-laserowe/materialy/, opis w `szkice/landingi/README.md`. Podgląd: https://grawerowanie-laserowe.pl/?page_id=2652&preview=true (przedmioty) i https://grawerowanie-laserowe.pl/?page_id=2651&preview=true (materiały).
+
+1. Zdjęcia do szarych pól: powerbank z logo, kod QR albo Data Matrix wygrawerowany na detalu, seria kubków z logo firmy, tabliczki z laminatu w różnych kolorach, opisy na panelu z laminatu, etui albo okładka ze skóry, skórzane podkładki. Każde zdjęcie z waszej pracowni się przyda, im więcej, tym lepiej.
+2. Czy kupujecie przedmioty za klienta (kieliszki, kubki, pendrive'y, powerbanki), czy klient zawsze przywozi własne? Strony mówią tylko, że materiał w arkuszach (laminat, sklejka, plexi) zwykle zamawiacie, a o gotowe przedmioty trzeba zapytać przy wycenie.
+3. Kody: czy nanosicie zmienne dane z pliku, czyli inny numer albo kod na każdej sztuce? Czy sprawdzacie kody skanerem albo weryfikatorem przed wysyłką? Strona „Usługi dla przemysłu” obiecuje raport czytelności; landing tego nie powtarza, dopóki nie potwierdzicie.
+4. Laminat: jakie kolory i grubości macie na co dzień? Czy robicie tabliczki z laminatu na zewnątrz albo z taśmą klejącą?
+5. Tabliczki z metalu: z jakiego metalu je robicie (stal, aluminium anodowane, mosiądz) i czy wycinacie je u siebie, czy grawerujecie gotowe płytki?
+6. Szkło i skóra w kolorze: czy wypełniacie grawer farbą albo złocicie skórę? Landingi mówią teraz, że grawer na szkle jest tylko matowo biały, a złocenie to inna technika.
+7. Zdjęcie torebki „Lago di Garda” stoi na stronie o skórze. To samo pytanie co przy stronie Grawerowanie: skóra naturalna czy sklejka?
+8. Po publikacji: przekierowanie 301 ze starej strony /grawerowanie-laserowe/grawerowanie-na-nozu/ na nowy landing noży (zdjęcia i treść przechodzą na landing). Proponujemy też przekierować /materialy-do-grawerowania/ na nowy hub materiałów, bo obie strony odpowiadają na to samo pytanie. Hub wymienia też kamień, papier, filc, tkaniny i owoce, więc lista z tamtej strony nie zginie.
+

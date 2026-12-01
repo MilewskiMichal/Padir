@@ -1,0 +1,77 @@
+{
+ "slug": "grawerowanie-laminatu",
+ "rodzic": "materialy",
+ "okruszek": "Laminat grawerski",
+ "tytul": "Grawerowanie laminatu",
+ "yoast": {
+  "focuskw": "laminat grawerski",
+  "title": "Laminat grawerski: tabliczki i opisy grawerowane laserem | Padir",
+  "metadesc": "Grawer na laminacie dwuwarstwowym: tabliczki znamionowe, opisy paneli, numery pokoi i oznaczenia. Napis w kolorze spodniej warstwy, kształt wycięty laserem."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie laminatu",
+  "lead": "Napis w kolorze spodniej warstwy.",
+  "opis": "Laminat grawerski to tworzywo z dwiema warstwami w różnych kolorach. Robimy z niego tabliczki, opisy i oznaczenia: grawerujemy treść i wycinamy kształt na tym samym laserze.",
+  "zdjecia": [
+   {"id": 2350, "alt": "Tabliczka znamionowa z danymi kotła, numerem seryjnym i znakiem CE", "proporcje": "16 / 10"}
+  ]
+ },
+ "co": {
+  "nad": "Co robimy z laminatu",
+  "h2": "Tabliczki, opisy, oznaczenia",
+  "wstep": "Z laminatu powstaje większość tabliczek opisowych i znamionowych.",
+  "karty": [
+   {"h3": "Tabliczki znamionowe", "p": "Parametry urządzenia, numer seryjny, znak CE. Więcej na stronie o <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/\">tabliczkach znamionowych</a>."},
+   {"h3": "Opisy paneli i szaf", "p": "Opisy przełączników, gniazd i obwodów oraz tabliczki na szafy i urządzenia."},
+   {"h3": "Oznaczenia w budynkach", "p": "Numery pokoi, tabliczki na drzwi i oznaczenia pomieszczeń, na przykład w hotelu albo biurze."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Tabliczki z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"id": 2035, "alt": "Czarna skrzynka narzędziowa z grawerowaną tabliczką Skrzynka Fachowca", "podpis": "Tabliczka z napisem „Skrzynka Fachowca” na skrzynce narzędziowej."},
+   {"miejsce": "tabliczki z laminatu w kilku zestawieniach kolorów", "podpis": "Tabliczki z laminatu w różnych kolorach."},
+   {"miejsce": "opisy na panelu albo szafie, wycięte z laminatu", "podpis": "Opisy na panelu z laminatu."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to działa",
+  "h2": "Dwie warstwy w dwóch kolorach",
+  "akapity": [
+   "Wierzchnia warstwa laminatu jest cienka. Laser CO₂ zdejmuje ją w miejscu liter i odsłania warstwę spodnią, która ma inny kolor. Napis jest więc lekko wgłębiony i kontrastowy, bez farby.",
+   "Laminat ma wiele zestawień kolorów, na przykład czarny napis na srebrnym albo złotym tle czy biały na czarnym. Dostępne kolory podamy przy wycenie.",
+   "Kształt tabliczki, zaokrąglone rogi i otwory pod nity albo śruby wycinamy laserem razem z grawerem, więc tabliczka jest od razu gotowa do montażu."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić tabliczki z laminatu",
+  "lista": [
+   {"h3": "Treść i wymiar", "p": "Podaj treść, wymiar, kolor i sposób montażu. Wystarczy szkic albo zdjęcie podobnej tabliczki."},
+   {"h3": "Projekt", "p": "Przygotowujemy projekt do akceptacji. Przy dużej serii robimy jedną tabliczkę na próbę."},
+   {"h3": "Wykonanie", "p": "Grawerujemy i wycinamy całość. Tabliczki odbierasz w Warszawie albo wysyłamy je kurierem."}
+  ]
+ },
+ "faq_o": "laminat grawerski",
+ "faq": [
+  {"q": "Czym laminat różni się od tabliczki z metalu?", "a": "Laminat jest lżejszy i łatwiej go wyciąć na dowolny kształt, a napis ma kolor spodniej warstwy. Metal lepiej znosi uderzenia, tarcie i chemię, dlatego wybiera się go do maszyn w trudnych warunkach."},
+  {"q": "Czy zrobicie jedną tabliczkę z laminatu?", "a": "Tak, także pojedynczą tabliczkę na drzwi albo zamiennik starej. Minimalna wartość zlecenia to 100 zł."},
+  {"q": "Czy na laminacie da się wygrawerować kod QR?", "a": "Tak. Kod ma kolor spodniej warstwy i wyraźny kontrast z tłem, dlatego laminat często wybiera się na tabliczki z kodem."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Powiązane strony",
+  "lista": [
+   {"h3": "Tabliczki znamionowe", "p": "Dane techniczne, numer seryjny i znak CE na tabliczce.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/", "link": "Tabliczki znamionowe"},
+   {"h3": "Kody QR i Data Matrix", "p": "Kody i numery seryjne na częściach, obudowach i tabliczkach.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/", "link": "Kody QR i Data Matrix"},
+   {"h3": "Usługi dla przemysłu", "p": "Oznaczenia, cięcie i frezowanie dla producentów.", "href": "/uslugi-dla-przemyslu/", "link": "Zobacz zakres"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Potrzebujesz tabliczek z laminatu?",
+  "p": "Przyślij treść, wymiar i liczbę sztuk. Odpowiemy z ceną, terminem i dostępnymi kolorami."
+ }
+}

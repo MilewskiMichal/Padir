@@ -1,0 +1,43 @@
+<div class="pdw-lb" style="display:none;position:fixed;inset:0;z-index:9999;
+  background:rgba(10,10,12,.92);align-items:center;justify-content:center;padding:32px;cursor:zoom-out">
+  <img class="pdw-lb-img" alt="" style="max-width:100%;max-height:100%;
+    object-fit:contain;border-radius:12px;display:block">
+  <button type="button" aria-label="Zamknij" style="position:absolute;top:18px;right:22px;
+    background:none;border:none;color:#fff;font-size:34px;line-height:1;cursor:pointer">&times;</button>
+</div>
+
+
+<script data-no-optimize="1" data-no-defer="1">
+(function(){
+  var korzen = document.querySelector('.pdw');
+  if (!korzen) { return; }
+  var warstwa = korzen.querySelector('.pdw-lb');
+  var duze = korzen.querySelector('.pdw-lb-img');
+  if (!warstwa) { return; }
+  if (!duze) { return; }
+  function otworz(adres, opis){
+    duze.src = adres;
+    duze.alt = opis ? opis : '';
+    warstwa.style.display = 'flex';
+    document.body.style.overflow = 'hidden';
+  }
+  function zamknij(){
+    warstwa.style.display = 'none';
+    duze.removeAttribute('src');
+    document.body.style.overflow = '';
+  }
+  var zdjecia = korzen.querySelectorAll('img[data-pdw-zoom]');
+  for (var i = 0; i < zdjecia.length; i++) {
+    (function(obraz){
+      obraz.style.cursor = 'zoom-in';
+      obraz.addEventListener('click', function(){
+        otworz(obraz.currentSrc ? obraz.currentSrc : obraz.src, obraz.alt);
+      });
+    })(zdjecia[i]);
+  }
+  warstwa.addEventListener('click', zamknij);
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') { zamknij(); }
+  });
+})();
+</script>

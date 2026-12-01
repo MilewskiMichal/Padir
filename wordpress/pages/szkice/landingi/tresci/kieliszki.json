@@ -1,0 +1,87 @@
+{
+ "slug": "grawerowane-kieliszki",
+ "rodzic": "przedmioty",
+ "okruszek": "Kieliszki",
+ "tytul": "Grawerowane kieliszki",
+ "yoast": {
+  "focuskw": "grawerowane kieliszki",
+  "title": "Grawerowane kieliszki z logo i dedykacją | Padir",
+  "metadesc": "Grawerowane kieliszki, szklanki i karafki z logo lokalu, firmy albo z dedykacją. Matowy grawer laserowy w szkle, od jednej sztuki po serię. Warszawa."
+ },
+ "hero": {
+  "nadtytul": "Grawer na szkle",
+  "h1": "Grawerowane kieliszki",
+  "lead": "Logo albo dedykacja, które nie zejdą przy myciu.",
+  "opis": "Grawerujemy kieliszki do wina, szklanki, karafki i butelki. Jeden kieliszek na prezent zrobimy tak samo chętnie jak serię z logo restauracji albo firmy.",
+  "zdjecia": [
+   {"id": 2342, "alt": "Kieliszek do wina z grawerowanym logo padir na ciemnym tle", "pozycja": "72% 50%"},
+   {"id": 2326, "alt": "Szklana karafka z grawerowanym logo Mercure Hotel Warszawa Grand"}
+  ]
+ },
+ "co": {
+  "nad": "Co grawerujemy",
+  "h2": "Na jakim szkle i co na nim",
+  "wstep": "Najczęściej trafia do nas szkło do wina i napojów. Znak może być mały i dyskretny albo biec dookoła naczynia.",
+  "karty": [
+   {"h3": "Kieliszki do wina i szampana", "p": "Logo lokalu na czaszy, imiona pary młodej, data jubileuszu. W serii grawer stoi w tym samym miejscu na każdym kieliszku."},
+   {"h3": "Szklanki i karafki", "p": "Szklanki rocks, szklanki do latte, karafki do wody i wina. Na prostej ściance zmieści się większe logo albo kilka linijek tekstu."},
+   {"h3": "Butelki", "p": "Butelka wina z dedykacją na prezent albo butelki z nazwą producenta czy lokalu."},
+   {"h3": "Grawer dookoła", "p": "Okrągłe naczynie obraca się w głowicy obrotowej, więc wzór może objąć cały obwód, na przykład jako pas z napisem."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Grawer na szkle z naszej pracowni",
+  "wstep": "Kilka prac ze szkłem. Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"id": 2326, "alt": "Szklana karafka z grawerowanym logo Mercure Hotel", "podpis": "Karafka z logo Mercure Hotel Warszawa Grand.", "tlo": "#1E1E22"},
+   {"id": 2347, "alt": "Szklanka z grawerowanym logo Binkowski Resort", "podpis": "Szklanka z logo Binkowski Resort."},
+   {"id": 1009, "alt": "Kieliszek do wina z grawerowanym logo padir na drewnianym blacie", "podpis": "Kieliszek do wina z logo Padir."},
+   {"id": 2643, "alt": "Szklanka do latte z matowym logo wygrawerowanym nisko nad stopką", "podpis": "Szklanka do latte z logo nisko nad stopką."},
+   {"id": 2641, "alt": "Stalowy dzbanek do mleka i szklanka do latte z tym samym wygrawerowanym logo", "podpis": "Szklanka do latte i stalowy dzbanek z tym samym logo."},
+   {"id": 2341, "alt": "Szklane naczynie podczas graweru laserowego w pracowni Padir", "podpis": "Szkło pod wiązką lasera w naszej pracowni."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Matowy znak w samym szkle",
+  "akapity": [
+   "Szkło grawerujemy laserem CO₂. Wiązka zmienia cienką warstwę powierzchni i w tym miejscu szkło robi się matowe, mlecznobiałe. Nie ma tu farby ani naklejki, więc znak nie zejdzie przy myciu i nie odklei się od brzegu.",
+   "Grawer na szkle ma jeden kolor: matową biel. Najlepiej widać go na gładkim, przezroczystym szkle, na tle wina albo kawy. Na szkle barwionym i bardzo cienkim robimy najpierw próbę."
+  ],
+  "punkty": [
+   "Logo w wektorze (AI, EPS, SVG, PDF, CDR) albo zdjęcie znaku, z którego przygotujemy plik.",
+   "Przy serii każdy kieliszek leży w przyrządzie, więc znak wypada na tej samej wysokości.",
+   "Cienkie szkło potrafi pęknąć pod wiązką, dlatego takie kieliszki zaczynamy od jednej sztuki próbnej."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na kieliszkach",
+  "lista": [
+   {"h3": "Opisz szkło i znak", "p": "Napisz, ile masz kieliszków i jakich, i dołącz logo albo treść dedykacji. Zdjęcie kieliszka pomoże dobrać wielkość znaku."},
+   {"h3": "Próbna sztuka", "p": "Przy serii grawerujemy najpierw jeden kieliszek. Oglądasz go i dopiero wtedy decydujesz o reszcie."},
+   {"h3": "Seria i odbiór", "p": "Po akceptacji grawerujemy resztę. Gotowe kieliszki czekają na odbiór w pracowni albo jadą do Ciebie kurierem."}
+  ]
+ },
+ "faq_o": "grawer na kieliszkach",
+ "faq": [
+  {"q": "Czy zrobicie jeden kieliszek z dedykacją?", "a": "Tak. Jedna sztuka to dla nas zwykłe zlecenie. Minimalna wartość zlecenia to 100 zł, także przy krótkim napisie."},
+  {"q": "Czy mogę przywieźć kieliszki, które już mam?", "a": "Tak, grawerujemy też szkło, które od dawna jest w użyciu, na przykład w restauracji albo hotelu. Kieliszki przywieź na Matuszewską 14 albo wyślij kurierem w dobrze zabezpieczonej paczce."},
+  {"q": "Czy grawer wytrzyma zmywarkę?", "a": "Grawer jest częścią powierzchni szkła, więc w zmywarce nie ma czego zmyć. Zużyć mógłby się dopiero razem ze szkłem, gdyby to miejsce było stale szorowane."},
+  {"q": "Ile trwa grawer serii kieliszków?", "a": "Ile dni, napiszemy w wycenie, bo to zależy od wielkości serii. Kieliszki na pojutrze albo na dziś też zrobimy, ale z dopłatą. Przed świętami kolejka jest dłuższa."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Więcej o grawerze na szkle",
+  "lista": [
+   {"h3": "Grawerowanie szkła", "p": "Jak laser działa na szkle i co jeszcze ze szkła grawerujemy.", "href": "/grawerowanie-laserowe/materialy/grawerowanie-szkla/", "link": "Grawer na szkle"},
+   {"h3": "Szkło dla lokali", "p": "Wpis o tym, po co hotele i restauracje sygnują szkło i sztućce.", "href": "/blog/grawer-w-horeca-detal-ktorego-dotyka-gosc/", "link": "Przeczytaj wpis"},
+   {"h3": "Usługi dla HoReCa", "p": "Zakres dla hoteli, restauracji i barów: szkło, sztućce, numery pokoi.", "href": "/uslugi-dla-horeca/", "link": "Zobacz zakres"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Potrzebujesz grawerowanych kieliszków?",
+  "p": "Napisz, ile sztuk i jakiego szkła dotyczy zamówienie, i dołącz logo albo treść dedykacji. Odpowiemy z ceną i terminem w ciągu 24 godzin."
+ }
+}

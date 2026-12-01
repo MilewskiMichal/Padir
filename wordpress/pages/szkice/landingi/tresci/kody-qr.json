@@ -1,0 +1,151 @@
+{
+ "slug": "grawerowane-kody-qr-i-data-matrix",
+ "rodzic": "przedmioty",
+ "okruszek": "Kody QR i Data Matrix",
+ "tytul": "Grawerowane kody QR i Data Matrix",
+ "yoast": {
+  "focuskw": "grawerowanie kodów QR",
+  "title": "Grawerowanie kodów QR i Data Matrix laserem | Padir",
+  "metadesc": "Kody QR i Data Matrix grawerowane laserem na metalu, tworzywie, drewnie i laminacie. Numery seryjne, linki do instrukcji, oznaczenia części. Próbka przed serią."
+ },
+ "hero": {
+  "nadtytul": "Znakowanie laserowe",
+  "h1": "Grawerowane kody QR i Data Matrix",
+  "lead": "Kod w samym materiale zamiast naklejki.",
+  "opis": "Nanosimy kody QR, Data Matrix i numery seryjne na części, obudowy i tabliczki. Metal znakujemy laserem fiber, a tworzywa, drewno i laminat laserami CO₂.",
+  "zdjecia": [
+   {
+    "id": 2262,
+    "alt": "Toczony detal z metalu z wygrawerowanym oznaczeniem WBET-DS-18"
+   }
+  ]
+ },
+ "co": {
+  "nad": "Zastosowania",
+  "h2": "Gdzie nanosimy kody",
+  "wstep": "Kod potrzebuje wolnego miejsca wokół siebie i dobrego kontrastu z tłem. Od tego zależy jego wielkość i miejsce na detalu.",
+  "karty": [
+   {
+    "h3": "Części z metalu",
+    "p": "Numer seryjny albo partia w kodzie Data Matrix, który zmieści się na małej powierzchni. Taki kod czyta skaner na linii albo w magazynie."
+   },
+   {
+    "h3": "Tabliczki znamionowe",
+    "p": "Kod QR z odnośnikiem do instrukcji, karty produktu albo serwisu, obok danych technicznych i znaku CE."
+   },
+   {
+    "h3": "Obudowy i panele",
+    "p": "Kod na obudowie z aluminium, stali albo tworzywa, bez naklejki, która mogłaby się odkleić."
+   },
+   {
+    "h3": "Drewno",
+    "p": "Na jasnym, gładkim drewnie kod wychodzi brązowy i dobrze się skanuje. Na drewnie z wyraźnymi słojami szukamy spokojniejszego miejsca."
+   }
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Oznaczenia z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {
+    "id": 2350,
+    "alt": "Tabliczka znamionowa z danymi kotła, numerem seryjnym i znakiem CE",
+    "podpis": "Tabliczka znamionowa z numerem seryjnym i znakiem CE."
+   },
+   {
+    "id": 2338,
+    "alt": "Panel sterujący ze stali nierdzewnej z grawerowanymi opisami PUMP, OUTLET i I/O oraz logo anko",
+    "podpis": "Opisy wygrawerowane na panelu ze stali nierdzewnej.",
+    "pozycja": "50% 40%"
+   },
+   {
+    "miejsce": "kod QR albo Data Matrix wygrawerowany na detalu",
+    "podpis": "Kod Data Matrix na metalowym detalu."
+   }
+  ]
+ },
+ "jak": {
+  "nad": "Data Matrix czy QR",
+  "h2": "Który kod wybrać",
+  "akapity": [
+   "Kod QR odczyta aparat w każdym telefonie, dlatego nadaje się do linku dla klienta: instrukcji, rejestracji gwarancji albo strony produktu.",
+   "Data Matrix mieści te same dane na mniejszym polu i wystarczy mu wąski margines. Czyta go skaner albo aplikacja, więc sprawdza się przy numerach seryjnych na małych częściach.",
+   "Różnice, a także nowe przepisy o opakowaniach i paszporcie produktu, opisujemy w <a href=\"/blog/kod-data-matrix-i-qr-na-produkcie/\">poradniku o kodach Data Matrix i QR</a>."
+  ],
+  "punkty": [
+   "Na stali kod może być ciemnym przebarwieniem bez ubytku materiału albo głębszym grawerem, jeśli detal będzie się ścierał.",
+   "Na anodowanym aluminium wychodzi jasny kod na ciemnym tle.",
+   "Próbkę możesz zeskanować własnym czytnikiem, zanim ruszy seria."
+  ],
+  "zdjecie": {
+   "id": 2647,
+   "alt": "Porównanie kodu Data Matrix i kodu QR: wygląd, wolny margines, odczyt i zastosowania",
+   "podpis": "Data Matrix i QR obok siebie. Oba kody na grafice są prawdziwe.",
+   "proporcje": "3 / 4",
+   "dopasuj": "contain",
+   "tlo": "#FFFFFF"
+  }
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić znakowanie kodami",
+  "lista": [
+   {
+    "h3": "Dane i detal",
+    "p": "Napisz, co ma zapisać kod, na jakim materiale ma się znaleźć i ile sztuk potrzebujesz. Pomoże zdjęcie detalu z zaznaczonym miejscem na kod."
+   },
+   {
+    "h3": "Próbka",
+    "p": "Nanosimy kod na jednej sztuce z Twojego materiału. Sprawdzasz odczyt na swoim sprzęcie."
+   },
+   {
+    "h3": "Seria",
+    "p": "Po akceptacji znakujemy całą partię w tym samym miejscu i z tymi samymi ustawieniami."
+   }
+  ]
+ },
+ "faq_o": "kody QR i Data Matrix",
+ "faq": [
+  {
+   "q": "Czy telefon odczyta wygrawerowany kod QR?",
+   "a": "Tak, jeśli kod ma odpowiednią wielkość, wolny margines i kontrast z tłem. Te trzy rzeczy ustalamy przed grawerem, a próbkę sprawdzasz własnym telefonem."
+  },
+  {
+   "q": "Na jakich materiałach grawerujecie kody?",
+   "a": "Na metalu, tworzywach, drewnie i laminacie grawerskim. Każdy z nich daje inny kontrast, dlatego przy nowym materiale zaczynamy od próbki."
+  },
+  {
+   "q": "Czy kod zejdzie przy myciu albo ścieraniu?",
+   "a": "Kod z lasera to zmiana samej powierzchni, więc mycie mu nie szkodzi. Jeśli detal będzie się mocno ścierał, grawerujemy kod głębiej."
+  }
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Więcej o oznaczeniach",
+  "lista": [
+   {
+    "h3": "Kod Data Matrix i QR na produkcie",
+    "p": "Poradnik: który kod wybrać, przepisy i pięć warunków czytelności.",
+    "href": "/blog/kod-data-matrix-i-qr-na-produkcie/",
+    "link": "Przeczytaj poradnik"
+   },
+   {
+    "h3": "Tabliczki znamionowe",
+    "p": "Dane techniczne, numer seryjny i znak CE na laminacie albo metalu.",
+    "href": "/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/",
+    "link": "Tabliczki znamionowe"
+   },
+   {
+    "h3": "Usługi dla przemysłu",
+    "p": "Oznaczenia, cięcie i frezowanie dla producentów.",
+    "href": "/uslugi-dla-przemyslu/",
+    "link": "Zobacz zakres"
+   }
+  ]
+ },
+ "kontakt": {
+  "h2": "Chcesz oznaczyć wyroby kodem?",
+  "p": "Opisz detal, materiał i to, co ma zapisać kod. Podaj też liczbę sztuk, a przygotujemy próbkę przed serią."
+ }
+}

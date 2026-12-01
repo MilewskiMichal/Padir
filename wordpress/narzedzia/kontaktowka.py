@@ -64,7 +64,9 @@ def main():
         if poz in baza:
             m = baza[poz]
             u = m.get("url_medium") or m["url"]
-            etykieta = f"{poz}  {m['slug'][:30]}"
+            # odswiez_zrodla.py nie zapisuje pola slug, wtedy podpisem jest nazwa pliku
+            nazwa = m.get("slug") or m["url"].rsplit("/", 1)[-1]
+            etykieta = f"{poz}  {nazwa[:30]}"
         else:
             u = poz
             etykieta = f"#{i + 1}  {os.path.basename(poz)[:30]}"

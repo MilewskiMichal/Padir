@@ -1,0 +1,79 @@
+{
+ "slug": "grawerowane-kubki-i-butelki-termiczne",
+ "rodzic": "przedmioty",
+ "okruszek": "Kubki i butelki termiczne",
+ "tytul": "Grawerowane kubki i butelki termiczne",
+ "yoast": {
+  "focuskw": "grawer na kubku termicznym",
+  "title": "Grawer na kubkach i butelkach termicznych | Padir",
+  "metadesc": "Imię albo logo firmy na kubku i butelce termicznej. Laser odsłania jasny metal spod powłoki. Jedna sztuka na prezent albo seria upominków firmowych."
+ },
+ "hero": {
+  "nadtytul": "Grawer na metalu",
+  "h1": "Grawerowane kubki i butelki termiczne",
+  "lead": "Imię albo logo, które nie złuszczy się w plecaku.",
+  "opis": "Grawerujemy stalowe kubki i butelki termiczne, z powłoką i bez niej. Jedna butelka z imieniem na prezent albo seria z logo firmy dla pracowników i klientów.",
+  "zdjecia": [
+   {"id": 2337, "alt": "Czarny kubek termiczny z grawerowanym logo padir, spod powłoki widać jasny metal"},
+   {"id": 1607, "alt": "Granatowy kubek termiczny z wygrawerowanym imieniem Piotrek"}
+  ]
+ },
+ "co": {
+  "nad": "Co grawerujemy",
+  "h2": "Co zmieści się na kubku",
+  "wstep": "Na zaokrąglonej ściance najlepiej wypadają krótkie napisy i proste znaki.",
+  "karty": [
+   {"h3": "Imię albo inicjały", "p": "Najprostszy sposób, żeby kubek w biurze albo butelka na treningu miały właściciela. Takie butelki są na zdjęciach niżej."},
+   {"h3": "Logo firmy", "p": "Ten sam znak na całej serii upominków na konferencję, dla zespołu albo dla klientów."},
+   {"h3": "Krótka dedykacja", "p": "Data, hasło albo kilka słów na prezent. Przy dłuższym tekście sprawdzimy, czy zmieści się na łuku ścianki."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Kubki i butelki z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"id": 2068, "alt": "Zielona butelka termiczna z wygrawerowanym imieniem Martyna", "podpis": "Zielona butelka termiczna z imieniem „Martyna”."},
+   {"id": 2065, "alt": "Czarna butelka termiczna z imieniem Kasia wygrawerowanym odręczną czcionką", "podpis": "Czarna butelka z imieniem „Kasia” pisanym odręczną czcionką.", "pozycja": "50% 60%"},
+   {"miejsce": "seria kubków albo butelek z logo firmy", "podpis": "Seria kubków z logo firmy."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Jasny metal spod powłoki",
+  "akapity": [
+   "Większość kubków i butelek termicznych ma malowaną albo proszkową powłokę. Laser fiber zdejmuje ją tylko w miejscu znaku i odsłania stal, więc napis jest jasny i dobrze widoczny na ciemnym albo kolorowym tle.",
+   "Na kubku z gołej stali efekt zależy od jej wykończenia. Wtedy przed serią robimy próbę na jednej sztuce.",
+   "To nie nadruk: przy myciu nic się nie łuszczy, a znak nie blaknie od słońca."
+  ],
+  "zdjecie": {"id": 1246, "alt": "Czarny kubek termiczny z jasnym logo padir na skale w plenerze", "podpis": "Jasny znak to stal odsłonięta spod czarnej powłoki.", "proporcje": "3 / 4"}
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na kubkach",
+  "lista": [
+   {"h3": "Model i treść", "p": "Napisz, jakie masz kubki albo butelki, ile ich jest i co ma się na nich znaleźć. Przy imionach wystarczy lista w arkuszu."},
+   {"h3": "Próba", "p": "Przy serii albo nowym modelu grawerujemy jedną sztukę, żeby sprawdzić kontrast i wielkość znaku."},
+   {"h3": "Grawer i odbiór", "p": "Gotowe kubki możesz odebrać osobiście albo dostać kurierem."}
+  ]
+ },
+ "faq_o": "grawer na kubkach termicznych",
+ "faq": [
+  {"q": "Czy zrobicie jeden kubek z imieniem?", "a": "Tak, także pojedynczy kubek. Minimalna wartość zlecenia to 100 zł."},
+  {"q": "Czy mogę przynieść własne kubki?", "a": "Tak. Przywieź je na Matuszewską 14 albo wyślij kurierem. Jeśli to nowy dla nas model, zaczniemy od próby na jednej sztuce."},
+  {"q": "Czy grawer przetrwa zmywarkę?", "a": "Sam grawer tak, bo jest w metalu. Trwałość powłoki zależy od producenta kubka, dlatego sprawdź, czy dany model można myć w zmywarce."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Inne upominki z grawerem",
+  "lista": [
+   {"h3": "Pendrive'y i powerbanki", "p": "Logo firmy na metalowej obudowie, na konferencje i dla klientów.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-pendrive-i-powerbanki/", "link": "Pendrive'y z grawerem"},
+   {"h3": "Grawerowanie metalu", "p": "Jak laser fiber znakuje stal, aluminium i mosiądz.", "href": "/grawerowanie-laserowe/materialy/grawerowanie-metalu/", "link": "Grawer na metalu"},
+   {"h3": "Prezenty z grawerem", "p": "Pomysły na prezent z dedykacją na różne okazje.", "href": "/grawerowanie-laserowe/prezenty/", "link": "Pomysły na prezent"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Kubki z grawerem dla zespołu albo na prezent?",
+  "p": "Napisz, ile sztuk, jaki model i co ma być na grawerze. Do zapytania dołącz logo albo listę imion."
+ }
+}

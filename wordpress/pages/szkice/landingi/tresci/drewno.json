@@ -1,0 +1,79 @@
+{
+ "slug": "grawerowanie-drewna",
+ "rodzic": "materialy",
+ "okruszek": "Drewno i sklejka",
+ "tytul": "Grawerowanie drewna i sklejki",
+ "yoast": {
+  "focuskw": "grawerowanie drewna",
+  "title": "Grawerowanie drewna i sklejki laserem | Padir",
+  "metadesc": "Grawer laserowy na drewnie, sklejce i MDF: logo, napisy, dedykacje. Dąb, orzech, akacja, bambus. Grawer i cięcie kształtu w jednej pracowni w Warszawie."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie drewna i sklejki",
+  "lead": "Ciemny znak w jasnym drewnie.",
+  "opis": "Grawerujemy lite drewno, sklejkę i MDF: deski, pokrywki, ramki, tabliczki i ozdoby. Jeśli przedmiot trzeba też wyciąć na kształt, robimy to w tej samej pracowni.",
+  "zdjecia": [
+   {"id": 1616, "alt": "Drewniane choinki ze sklejki z grawerowanym logo padir"},
+   {"id": 2352, "alt": "Oznakowanie Tylko dla personelu z liter ze sklejki"}
+  ]
+ },
+ "co": {
+  "nad": "Co grawerujemy",
+  "h2": "Co robimy z drewna",
+  "wstep": "Laser CO₂ graweruje drewno i tnie je, więc z jednego arkusza sklejki powstaje gotowy, opisany przedmiot.",
+  "karty": [
+   {"h3": "Upominki i ozdoby", "p": "Choinki, ozdoby świąteczne i pokrywki świec z logo firmy. Tak wyglądały na przykład nasze świąteczne upominki."},
+   {"h3": "Ramki i tabliczki", "p": "Ramki z imieniem albo tytułem i tabliczki z napisem. Przykład to <a href=\"/case-study-wosp/\">ramki, które zrobiliśmy dla WOŚP</a>."},
+   {"h3": "Deski i podkładki", "p": "Deski do serwisu i podkładki z logo lokalu albo z dedykacją na prezent."},
+   {"h3": "Napisy i oznaczenia", "p": "Litery i tabliczki ze sklejki, na przykład oznakowanie drzwi dla personelu."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Drewno z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"id": 1622, "alt": "Świeca z drewnianą pokrywką z grawerem Wesołych Świąt od Padir", "podpis": "Drewniana pokrywka świecy z życzeniami od Padiru."},
+   {"id": 2336, "alt": "Świąteczne choinki 3D ze sklejki wycięte i wygrawerowane laserem", "podpis": "Choinki 3D ze sklejki, wycięte i wygrawerowane laserem."},
+   {"id": 2356, "alt": "Dekoracyjna litera z drewna wycięta laserem", "podpis": "Dekoracyjna litera z drewna wycięta laserem."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Każde drewno ciemnieje inaczej",
+  "akapity": [
+   "Pod wiązką lasera CO₂ drewno przypala się na powierzchni i ciemnieje. Jasne drewno, jak sklejka brzozowa czy bambus, daje mocny kontrast. Na ciemnym orzechu znak jest delikatniejszy.",
+   "Słoje też mają znaczenie. Twardsze i miękkie pasy drewna przyjmują wiązkę różnie, więc ten sam wzór na dwóch deskach wyjdzie trochę inaczej.",
+   "Sklejkę i MDF grawerujemy i wycinamy na tym samym laserze. Większe elementy i rzeźbienia robimy na <a href=\"/frezowanie-cnc/\">frezarkach CNC</a>."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na drewnie",
+  "lista": [
+   {"h3": "Projekt", "p": "Przyślij logo, tekst albo rysunek i napisz, na czym ma się znaleźć. Jeśli przedmiot ma mieć nietypowy kształt, dołącz szkic z wymiarami."},
+   {"h3": "Drewno", "p": "Grawerujemy na Twoim przedmiocie albo na materiale, który zamówimy. Przy serii najpierw robimy jedną sztukę."},
+   {"h3": "Wykonanie", "p": "Po akceptacji grawerujemy i wycinamy całość. Odbiór w Warszawie albo wysyłka kurierem."}
+  ]
+ },
+ "faq_o": "grawerowanie drewna",
+ "faq": [
+  {"q": "Na jakim drewnie grawer wychodzi najlepiej?", "a": "Na jasnym i gładkim, bez sęków w miejscu znaku. Przy drewnie z wyraźnym rysunkiem słojów drobny tekst bywa mniej czytelny, wtedy go powiększamy albo przesuwamy."},
+  {"q": "Czy grawerujecie deski do krojenia?", "a": "Tak, deski z logo albo dedykacją. Grawer jest w samym drewnie, więc nie ma w nim farby, która mogłaby zejść przy myciu."},
+  {"q": "Czy zrobicie jedną ramkę albo tabliczkę?", "a": "Tak. Minimalna wartość zlecenia to 100 zł."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Inne usługi z drewnem",
+  "lista": [
+   {"h3": "Wycinanie laserowe", "p": "Cięcie sklejki, MDF i plexi na dowolny kształt.", "href": "/wycinanie-laserowe/", "link": "Wycinanie laserowe"},
+   {"h3": "Frezowanie CNC", "p": "Większe elementy, litery przestrzenne i reliefy z drewna.", "href": "/frezowanie-cnc/", "link": "Frezowanie CNC"},
+   {"h3": "Ramki dla WOŚP", "p": "Historia ramek na rysunki dzieci, które oddaliśmy na licytację.", "href": "/case-study-wosp/", "link": "Przeczytaj historię"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Masz projekt na drewnie?",
+  "p": "Przyślij grafikę albo tekst i napisz, na czym ma się znaleźć i w ilu sztukach. Odpowiemy z ceną i terminem."
+ }
+}

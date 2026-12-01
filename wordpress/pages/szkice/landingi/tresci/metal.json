@@ -1,0 +1,82 @@
+{
+ "slug": "grawerowanie-metalu",
+ "rodzic": "materialy",
+ "okruszek": "Metal",
+ "tytul": "Grawerowanie metalu",
+ "yoast": {
+  "focuskw": "grawerowanie metalu",
+  "title": "Grawerowanie metalu laserem: stal, aluminium, mosiądz | Padir",
+  "metadesc": "Grawer laserowy na stali nierdzewnej, aluminium i mosiądzu: noże, tabliczki, panele, biżuteria, kubki. Laser fiber, pojedyncze sztuki i serie w Warszawie."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie metalu",
+  "lead": "Stal, aluminium i mosiądz pod laserem fiber.",
+  "opis": "Znakujemy gotowe przedmioty i detale z metalu: noże, sztućce, panele, tabliczki, biżuterię i elektronikę. Robimy pojedyncze sztuki z dedykacją i serie oznaczeń dla firm.",
+  "zdjecia": [
+   {"id": 2354, "alt": "Mosiężna plakieta myśliwska Skalisko z grawerowaną datą i wizerunkiem dzika"},
+   {"id": 2338, "alt": "Panel sterujący ze stali nierdzewnej z grawerowanymi opisami PUMP, OUTLET i I/O oraz logo anko"}
+  ]
+ },
+ "co": {
+  "nad": "Rodzaje metalu",
+  "h2": "Jak grawer wygląda na różnych metalach",
+  "wstep": "Wynik zależy od rodzaju metalu i jego wykończenia, dlatego przy nowym przedmiocie zaczynamy od próby.",
+  "karty": [
+   {"h3": "Stal nierdzewna", "p": "Na polerowanej stali znak jest matowy albo przyciemniony. Tak oznaczamy noże, sztućce, panele i dzbanki do mleka."},
+   {"h3": "Aluminium anodowane", "p": "Laser zdejmuje kolorową warstwę i odsłania jasny metal. Na obudowach i tabliczkach daje to wyraźny kontrast."},
+   {"h3": "Mosiądz", "p": "Ciepły kolor i dużo detalu. Z mosiądzu jest na przykład plakieta myśliwska ze zdjęcia na górze."},
+   {"h3": "Metal z powłoką", "p": "Na kubkach i butelkach z czarną albo kolorową powłoką laser odsłania stal. To najmocniejszy kontrast, jaki daje grawer na metalu."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Metal z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"id": 2642, "alt": "Matowe logo wygrawerowane laserem na polerowanym dzbanku do mleka ze stali nierdzewnej", "podpis": "Matowe logo na polerowanym dzbanku do mleka ze stali nierdzewnej."},
+   {"id": 2348, "alt": "Stalowa obrączka z wygrawerowaną datą", "podpis": "Obrączka ze stali z wygrawerowaną datą."},
+   {"id": 2351, "alt": "Spinki do mankietów z grawerowanym monogramem JC w pudełku", "podpis": "Spinki do mankietów z monogramem „JC”."},
+   {"id": 2345, "alt": "Laser znakuje stalową łyżkę ułożoną w przyrządzie z plexi", "podpis": "Łyżka w przyrządzie z plexi pod laserem."},
+   {"id": 2262, "alt": "Toczony detal z metalu z wygrawerowanym oznaczeniem WBET-DS-18", "podpis": "Oznaczenie wygrawerowane na toczonym detalu."},
+   {"id": 2337, "alt": "Czarny kubek termiczny z grawerowanym logo padir, spod powłoki widać jasny metal", "podpis": "Kubek termiczny. Laser odsłonił stal spod czarnej powłoki."}
+  ]
+ },
+ "jak": {
+  "nad": "Technologia",
+  "h2": "Laser fiber do metalu",
+  "akapity": [
+   "Metal znakujemy laserem fiber. Jego wiązkę metal dobrze pochłania, więc zależnie od ustawień laser przebarwia powierzchnię, matowi ją albo zdejmuje cienką warstwę.",
+   "Przebarwienie nie zmienia kształtu przedmiotu i nadaje się na rzeczy polerowane, jak dzbanki czy obrączki. Głębszy grawer wybieramy tam, gdzie oznaczenie będzie się ścierać, na przykład na częściach maszyn.",
+   "Więcej o pracy z metalem piszemy we wpisie <a href=\"/blog/grawerowanie-w-metalu-w-profesjonalnych-warunkach/\">o grawerowaniu w metalu</a>."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na metalu",
+  "lista": [
+   {"h3": "Przedmiot i znak", "p": "Napisz, z jakiego metalu jest przedmiot, jakie ma wykończenie i co ma się na nim znaleźć."},
+   {"h3": "Próba", "p": "Na nowym materiale grawerujemy jedną sztukę i ustalamy z Tobą kontrast i głębokość."},
+   {"h3": "Grawer i odbiór", "p": "Po akceptacji znakujemy całość. Gotowe rzeczy odbierasz w Warszawie albo dostajesz kurierem."}
+  ]
+ },
+ "faq_o": "grawerowanie metalu",
+ "faq": [
+  {"q": "Czy grawer na stali może być czarny?", "a": "Tak, laser fiber potrafi przyciemnić stal nierdzewną bez ubytku materiału. Odcień zależy od gatunku stali i wykończenia, więc pokazujemy go na próbce."},
+  {"q": "Czy grawerujecie gotowe urządzenia?", "a": "Tak, na przykład panele sterujące i laptopy. Napisz, jak duży jest przedmiot, a sprawdzimy, czy zmieści się w maszynie."},
+  {"q": "Czy grawer na metalu się wyciera?", "a": "Przebarwienie jest odporne na mycie, ale na powierzchni, która stale się o coś trze, może z czasem zblednąć. Wtedy wybieramy głębszy grawer."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Przedmioty z metalu",
+  "lista": [
+   {"h3": "Grawerowane noże", "p": "Imię na prezent albo logo na całej serii noży.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-noze/", "link": "Grawerowane noże"},
+   {"h3": "Tabliczki znamionowe", "p": "Dane techniczne, numer seryjny i znak CE na metalu albo laminacie.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/", "link": "Tabliczki znamionowe"},
+   {"h3": "Kubki i butelki termiczne", "p": "Imię albo logo spod powłoki stalowego kubka.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kubki-i-butelki-termiczne/", "link": "Kubki z grawerem"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Masz metal do grawerowania?",
+  "p": "Opisz przedmiot i znak, podaj liczbę sztuk i dołącz zdjęcie. Odpowiemy z ceną i terminem."
+ }
+}

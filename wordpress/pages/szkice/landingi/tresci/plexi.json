@@ -1,0 +1,78 @@
+{
+ "slug": "grawerowanie-plexi-i-tworzyw",
+ "rodzic": "materialy",
+ "okruszek": "Plexi i tworzywa",
+ "tytul": "Grawerowanie plexi i tworzyw",
+ "yoast": {
+  "focuskw": "grawerowanie plexi",
+  "title": "Grawerowanie plexi i tworzyw sztucznych laserem | Padir",
+  "metadesc": "Grawer laserowy na plexi i tworzywach: statuetki, obudowy, panele, gadżety. Na przezroczystej plexi znak jest mlecznobiały i świeci po podświetleniu krawędzi."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie plexi i tworzyw",
+  "lead": "Mlecznobiały grawer, który świeci w podświetlonej plexi.",
+  "opis": "Grawerujemy plexi i inne tworzywa: statuetki, obudowy, panele i gadżety. Plexi możemy w tym samym zleceniu wyciąć na dowolny kształt i wygrawerować.",
+  "zdjecia": [
+   {"id": 2332, "alt": "Statuetka z plexi z wyciętymi sylwetkami tancerzy", "proporcje": "3 / 2"}
+  ]
+ },
+ "co": {
+  "nad": "Co grawerujemy",
+  "h2": "Co robimy z plexi i tworzyw",
+  "wstep": "Plexi laser tnie i graweruje czysto. Inne tworzywa zachowują się różnie i wymagają próby.",
+  "karty": [
+   {"h3": "Statuetki i nagrody", "p": "Statuetki na jubileusze, gale i konkursy, z wyciętym kształtem i wygrawerowanym tekstem."},
+   {"h3": "Ozdoby i upominki", "p": "Zawieszki i ozdoby z plexi lustrzanej z imieniem, na przykład na święta."},
+   {"h3": "Obudowy i panele", "p": "Opisy i logo na obudowach i panelach z tworzyw. Przed serią sprawdzamy na jednej sztuce, jak dane tworzywo przyjmuje wiązkę."},
+   {"h3": "Podświetlane napisy", "p": "Grawer na przezroczystej plexi, który zapala się, gdy światło wpada do płyty od krawędzi."}
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Plexi i tworzywa z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {"id": 2340, "alt": "Statuetka jubileuszowa INSOFT z plexi z grawerem", "podpis": "Statuetka jubileuszowa z plexi z wygrawerowanym tekstem."},
+   {"id": 2321, "alt": "Personalizowany aniołek z plexi lustrzanej z imieniem Maja", "podpis": "Aniołek z plexi lustrzanej z imieniem „Maja”."},
+   {"id": 2357, "alt": "Wtyczka ładowarki z tworzywa z wygrawerowanym logo enel X", "podpis": "Logo na wtyczce ładowarki z tworzywa."}
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Plexi i reszta tworzyw",
+  "akapity": [
+   "Na przezroczystej plexi laser CO₂ zostawia mlecznobiały, matowy znak. Gdy światło wpada do płyty od krawędzi, grawer je rozprasza i świeci, a reszta płyty zostaje przezroczysta.",
+   "Inne tworzywa zachowują się pod wiązką różnie. Jedne ciemnieją, inne jaśnieją albo lekko się pienią, a wynik zależy nawet od barwnika. Dlatego przy obudowach i gadżetach zawsze zaczynamy od jednej sztuki.",
+   "O cięciu i innej obróbce plastiku piszemy we wpisie <a href=\"/blog/obrobka-tworzyw-sztucznych/\">o obróbce tworzyw sztucznych</a>, a samo cięcie opisujemy na stronie <a href=\"/wycinanie-laserowe/\">wycinanie laserowe</a>."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na plexi",
+  "lista": [
+   {"h3": "Projekt i wymiary", "p": "Przyślij grafikę i wymiary, a przy statuetce także szkic kształtu. Napisz, ile sztuk potrzebujesz."},
+   {"h3": "Próba i akceptacja", "p": "Pokazujemy projekt, a przy nowym tworzywie grawerujemy próbkę."},
+   {"h3": "Cięcie, grawer, odbiór", "p": "Wycinamy i grawerujemy całość. Gotowe elementy odbierzesz u nas albo wyślemy je kurierem."}
+  ]
+ },
+ "faq_o": "grawerowanie plexi",
+ "faq": [
+  {"q": "Czy grawer na plexi może być kolorowy?", "a": "Sam grawer jest mlecznobiały. Kolor da się uzyskać, wybierając kolorową plexi albo podświetlając płytę światłem w wybranym kolorze."},
+  {"q": "Czy grawerujecie gotowe przedmioty z plastiku?", "a": "Tak, na przykład obudowy i gadżety. Napisz, z jakiego tworzywa są. Jeśli tego nie wiesz, próba na jednej sztuce pokaże, jak tworzywo reaguje."},
+  {"q": "Czy statuetkę zrobicie w jednej sztuce?", "a": "Tak, jedna statuetka to normalne zlecenie. Najmniejsze zlecenie kosztuje 100 zł."}
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Powiązane strony",
+  "lista": [
+   {"h3": "Wycinanie laserowe", "p": "Cięcie plexi, sklejki i laminatu na dowolny kształt.", "href": "/wycinanie-laserowe/", "link": "Wycinanie laserowe"},
+   {"h3": "Laminat grawerski", "p": "Tworzywo dwuwarstwowe na tabliczki i opisy.", "href": "/grawerowanie-laserowe/materialy/grawerowanie-laminatu/", "link": "Grawer na laminacie"},
+   {"h3": "Pendrive'y i powerbanki", "p": "Logo na obudowach z metalu i z tworzywa.", "href": "/grawerowanie-laserowe/przedmioty/grawerowane-pendrive-i-powerbanki/", "link": "Pendrive'y z grawerem"}
+  ]
+ },
+ "kontakt": {
+  "h2": "Masz projekt z plexi?",
+  "p": "Przyślij grafikę, wymiary i liczbę sztuk. Odpowiemy z ceną i terminem."
+ }
+}
