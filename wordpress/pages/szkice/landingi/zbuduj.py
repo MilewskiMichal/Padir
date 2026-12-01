@@ -18,8 +18,8 @@ id -> plik i rozmiary pośrednie). Brakujące zdjęcie oznaczamy w treści jako
 Hierarchia adresów:
   /grawerowanie-laserowe/przedmioty/          hub „przedmioty”, rodzic 456
   /grawerowanie-laserowe/przedmioty/<slug>/   landing produktu
-  /grawerowanie-laserowe/materialy/           hub „materialy”, rodzic 456
-  /grawerowanie-laserowe/materialy/<slug>/    landing materiału
+  /materialy-do-grawerowania/                 hub materiałów: nowa treść istniejącej strony 1212
+  /materialy-do-grawerowania/<slug>/          landing materiału (rodzic 1212)
 """
 import html
 import json
@@ -30,7 +30,6 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 TRESCI = os.path.join(HERE, "tresci")
 BAZA = "/grawerowanie-laserowe"
-HUBY = {"przedmioty": "Przedmioty", "materialy": "Materiały"}
 
 GRANAT, CIEMNY, TEKST, SZARY, JASNE = "#12388C", "#16264D", "#141414", "#6B6B6B", "#F5F5F5"
 KONT = "max-width:1220px;margin:0 auto;padding:0 24px"
@@ -95,11 +94,21 @@ def obraz(z, rozmiar="srednie", hero=False, pozycja=None, dopasuj="cover"):
     return (f'<img src="{src}" alt="{e(z["alt"])}" style="{styl}" {lad} decoding="async" data-pdw-zoom>')
 
 
+def hub_po_slugu(slug):
+    """Treść huba, którego slug jest rodzicem landingu (przedmioty, materialy-do-grawerowania)."""
+    for k in wszystkie_klucze():
+        d = wczytaj(k)
+        if d.get("hub") and d["slug"] == slug:
+            return d
+    raise SystemExit(f"nie ma huba o slugu {slug}")
+
+
 def okruszki(d):
     czlony = [f'<a href="{BAZA}/" style="color:{SZARY};text-decoration:none">Grawerowanie laserowe</a>']
-    if d["rodzic"] != "456":
-        czlony.append(f'<a href="{BAZA}/{d["rodzic"]}/" style="color:{SZARY};text-decoration:none">'
-                      f'{HUBY[d["rodzic"]]}</a>')
+    if d["rodzic"] not in ("456", "0"):
+        hub = hub_po_slugu(d["rodzic"])
+        czlony.append(f'<a href="{adres(hub)}" style="color:{SZARY};text-decoration:none">'
+                      f'{hub["okruszek"]}</a>')
     czlony.append(f'<span style="color:{TEKST}">{d["okruszek"]}</span>')
     sep = f'<span aria-hidden="true" style="color:#8A8A94;margin:0 8px">/</span>'
     return (f'<nav aria-label="Ścieżka" style="font:400 13px/1.5 Poppins,sans-serif;margin:0 0 26px">'
@@ -238,11 +247,18 @@ def sekcja_powiazane(d):
 
 def sekcja_lista_hubu(d):
     s = d["lista"]
+    druga = ""
+    if d.get("lista2"):
+        # druga, mniejsza grupa kart (np. rzadsze materiały), zawsze 4 w rzędzie
+        s2 = d["lista2"]
+        druga = (f'<div style="margin-top:72px">{naglowek_sekcji(s2["nad"], s2["h2"], s2.get("wstep"))}</div>'
+                 f'<div style="{SIATKA.format(m=230)}">{"".join(karta_linku(k, "#fff") for k in s2["karty"])}</div>')
     return (f'<section id="zdjecia" style="padding:82px 0;background:{JASNE};scroll-margin-top:56px"><div style="{KONT}">'
             f'{naglowek_sekcji(s["nad"], s["h2"], s.get("wstep"))}'
             # 8 kart układa się 4+4, 6 kart 3+3
             f'<div style="{SIATKA.format(m=250 if len(s["karty"]) % 4 == 0 else 290)}">'
             f'{"".join(karta_linku(k, "#fff") for k in s["karty"])}</div>'
+            + druga
             + (f'<p style="{WSTEP};margin-top:34px;max-width:760px">{s["dopisek"]}</p>' if s.get("dopisek") else "")
             + '</div></section>')
 
@@ -309,9 +325,13 @@ def wczytaj(klucz):
 
 
 def adres(d):
+    """Adres po publikacji. rodzic: "456" (pod /grawerowanie-laserowe/), "0" (strona główna
+    serwisu, np. hub materiałów, który zastąpi treść strony 1212) albo slug huba."""
     if d["rodzic"] == "456":
         return f"{BAZA}/{d['slug']}/"
-    return f"{BAZA}/{d['rodzic']}/{d['slug']}/"
+    if d["rodzic"] == "0":
+        return f"/{d['slug']}/"
+    return f"{adres(hub_po_slugu(d['rodzic']))}{d['slug']}/"
 
 
 def widoczny_tekst(t):
@@ -330,7 +350,7 @@ def akapity_tresci(d):
     out += [k["p"] for k in (d.get("kroki") or {}).get("lista", [])]
     out += [p["a"] for p in d.get("faq", [])]
     if d.get("hub"):
-        out += [k["p"] for k in d["lista"]["karty"]]
+        out += [k["p"] for k in d["lista"]["karty"] + (d.get("lista2") or {}).get("karty", [])]
     return [widoczny_tekst(x) for x in out if x]
 
 

@@ -40,7 +40,7 @@ PLANOWANE = {"/uslugi-dla-marketingu/": "szkic strony branżowej Usługi dla mar
 # Całe gałęzie adresów w przygotowaniu: landingi produktów i materiałów
 # (pages/szkice/landingi/, szkice od 01.12.2026).
 PLANOWANE_GALEZIE = {"/grawerowanie-laserowe/przedmioty/": "szkic landingu produktu (pages/szkice/landingi)",
-                     "/grawerowanie-laserowe/materialy/": "szkic landingu materiału (pages/szkice/landingi)"}
+                     "/materialy-do-grawerowania/": "szkic landingu materiału (pages/szkice/landingi)"}
 
 
 def planowana(sciezka):

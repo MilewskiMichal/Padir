@@ -5,9 +5,13 @@
     python3 landingi_wdroz.py kieliszki noze     # próba na sucho, wybrane
     python3 landingi_wdroz.py --wdroz            # zapis szkiców
 
-Kolejność: najpierw huby (przedmioty, materialy, rodzic 456), potem landingi
-(rodzicem jest hub). Identyfikatory zapisanych stron trafiają do strony-id.json,
-żeby kolejne uruchomienie nadpisało te same szkice.
+Kolejność: najpierw huby, potem landingi. Rodzic landingu:
+  - przedmioty: hub /grawerowanie-laserowe/przedmioty/ (szkic 2652, rodzic 456),
+  - materiały: opublikowana strona 1212 /materialy-do-grawerowania/.
+Hub materiałów to nowa treść strony 1212. Do akceptacji leży jako osobny szkic
+(slug `szkic_slug`, bez rodzica, id w strony-id.json); na 1212 trafia dopiero
+skryptem pages/materialy/materialy_publikacja.py. Identyfikatory zapisanych stron
+są w strony-id.json, żeby kolejne uruchomienie nadpisało te same szkice.
 
 Bezpieczniki:
   1. Treść każdej strony musi przejść `sprawdz_szkic.py --szkic` z 0 błędów.
@@ -52,11 +56,15 @@ def main():
         if w.returncode != 0:
             print(w.stdout)
             sys.exit(f"PRZERYWAM: {k} nie przechodzi sprawdzarki")
-        if d["rodzic"] == "456":
+        slug = d.get("szkic_slug") or d["slug"]
+        if d.get("strona"):
+            rodzic = 0          # szkic nowej treści istniejącej strony, bez miejsca w drzewie
+        elif d["rodzic"] == "456":
             rodzic = GRAWEROWANIE
         else:
             hub = next(h for h in wszystkie_klucze() if wczytaj(h).get("hub") and wczytaj(h)["slug"] == d["rodzic"])
-            rodzic = ids.get(hub)
+            # hub, który jest nową treścią opublikowanej strony (1212), jest rodzicem od razu
+            rodzic = wczytaj(hub).get("strona") or ids.get(hub)
             if not rodzic and not na_sucho:
                 sys.exit(f"PRZERYWAM: hub {hub} nie ma jeszcze id; zapisz najpierw hub")
 
@@ -65,15 +73,19 @@ def main():
             st, p = call("GET", f"/wp/v2/pages/{ids[k]}?context=edit&_fields=id,status,parent,content,link")
             if st != 200:
                 p = None
-        if p is None and rodzic:
-            st, lista = call("GET", f"/wp/v2/pages?slug={d['slug']}&parent={rodzic}"
+        if p is None and rodzic is not None:
+            st, lista = call("GET", f"/wp/v2/pages?slug={slug}&parent={rodzic}"
                                     f"&status=draft,pending,private,publish,future&context=edit"
                                     f"&_fields=id,status,parent,content,link")
             p = lista[0] if st == 200 and lista else None
         if p and p["status"] != "draft":
             sys.exit(f"PRZERYWAM: strona {p['id']} ({k}) ma status {p['status']}; ten skrypt zmienia tylko szkice")
 
-        opis = f"{'szkic ' + str(p['id']) if p else 'nowy szkic'}, rodzic {rodzic or '(hub jeszcze nie zapisany)'}"
+        if p and d.get("strona") and p["id"] == d["strona"]:
+            sys.exit(f"PRZERYWAM: {k} wskazuje na opublikowaną stronę {d['strona']}; szkic musi być osobną stroną")
+        opis = f"{'szkic ' + str(p['id']) if p else 'nowy szkic'}, rodzic {rodzic if rodzic is not None else '(hub jeszcze nie zapisany)'}"
+        if d.get("strona"):
+            opis += f", nowa treść strony {d['strona']}"
         print(f"{k:<12} {adres(d):<70} {opis}")
         if na_sucho:
             continue
@@ -83,7 +95,7 @@ def main():
             kopia = os.path.join(HERE, "backup", f"{k}-{p['id']}.json")
             json.dump({"id": p["id"], "content": p["content"]["raw"]}, open(kopia, "w", encoding="utf-8"),
                       ensure_ascii=False, indent=1)
-        cialo = {"title": d["tytul"] + DOPISEK, "slug": d["slug"], "status": "draft", "parent": rodzic,
+        cialo = {"title": d["tytul"] + DOPISEK, "slug": slug, "status": "draft", "parent": rodzic,
                  "content": tresc, "template": SZABLON, "comment_status": "closed",
                  "meta": {f"_yoast_wpseo_{a}": b for a, b in d["yoast"].items()}}
         st, r = call("POST", f"/wp/v2/pages/{p['id']}" if p else "/wp/v2/pages", body=cialo)

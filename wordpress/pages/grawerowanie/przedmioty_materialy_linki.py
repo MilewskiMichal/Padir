@@ -13,8 +13,12 @@ Co zmienia, tylko w dwóch sekcjach:
       Prezenty zostają bez zmian (/grawerowanie-laserowe/prezenty/),
     - zdanie pod siatką dostaje link do hubu /grawerowanie-laserowe/przedmioty/.
   „Na czym grawerujemy” (#materialy)
-    - link z każdej z sześciu kart do landingu materiału,
-    - zdanie pod kartami dostaje link do hubu /grawerowanie-laserowe/materialy/.
+    - link z każdej z sześciu kart do landingu materiału (/materialy-do-grawerowania/<slug>/),
+    - w zdaniu pod kartami linki do filcu i tkanin, papieru i kartonu oraz owoców;
+      link „pełną listę materiałów” do /materialy-do-grawerowania/ (1212) już tam jest.
+
+Kolejność publikacji: landingi materiałów, nowa treść 1212
+(pages/materialy/materialy_publikacja.py), landingi przedmiotów, na końcu ten skrypt.
 
     python3 przedmioty_materialy_linki.py            # próba na sucho
     python3 przedmioty_materialy_linki.py --wdroz
@@ -34,7 +38,7 @@ from wp import call  # noqa: E402
 STRONA = 456
 KOPIA = os.path.join(HERE, "backup-456-przed-linkami-do-landingow.json")
 SPRAWDZARKA = os.path.join(WORDPRESS, "narzedzia", "sprawdz_szkic.py")
-P, M = "/grawerowanie-laserowe/przedmioty/", "/grawerowanie-laserowe/materialy/"
+P, M = "/grawerowanie-laserowe/przedmioty/", "/materialy-do-grawerowania/"
 
 # tytuł karty -> (adres landingu, tekst linku); None = karta bez zmian
 PRZEDMIOTY = {
@@ -124,10 +128,12 @@ def zmien(c):
     blok = c[a:b]
     for tytul, cel in MATERIALY.items():
         blok = zmien_karte(blok, tytul, cel)
-    stare = "Nie ma tu Twojego materiału?"
+    stare = "Grawerujemy też filc, tkaniny, papier i karton, a nawet skórkę owoców."
     if blok.count(stare) != 1:
         sys.exit("PRZERYWAM: nie znalazłem zdania pod kartami materiałów")
-    blok = blok.replace(stare, f'Każdy z tych materiałów opisujemy na <a href="{M}">osobnej stronie</a>. ' + stare)
+    blok = blok.replace(stare, f'Grawerujemy też <a href="{M}grawerowanie-filcu-i-tkanin/">filc, tkaniny</a>, '
+                               f'<a href="{M}grawerowanie-papieru-i-kartonu/">papier i karton</a>, a nawet '
+                               f'<a href="{M}grawerowanie-owocow/">skórkę owoców</a>.')
     return c[:a] + blok + c[b:]
 
 
@@ -135,7 +141,8 @@ def kontrola(stara, nowa):
     z = []
     if nowa.count(">Kody QR i Data Matrix</h3>") != 1:
         z.append("karta QR nie występuje dokładnie raz")
-    for cel in [QR] + [v[0] for v in PRZEDMIOTY.values() if v] + [v[0] for v in MATERIALY.values()]:
+    inne = [M + s + "/" for s in ("grawerowanie-filcu-i-tkanin", "grawerowanie-papieru-i-kartonu", "grawerowanie-owocow")]
+    for cel in [QR] + [v[0] for v in PRZEDMIOTY.values() if v] + [v[0] for v in MATERIALY.values()] + inne:
         if f'href="{cel}"' not in nowa:
             z.append(f"brak linku {cel}")
     if "/grawerowanie-laserowe/grawerowanie-na-nozu/" in nowa:
@@ -155,7 +162,7 @@ def main(na_sucho=True):
     nowa = zmien(stara)
     print(f"strona {STRONA} ({p['status']}): {len(stara)} -> {len(nowa)} znaków")
     print(f"  kart przedmiotów: 6 -> 7 (Kody QR i Data Matrix), linków do landingów: "
-          f"{sum(1 for v in PRZEDMIOTY.values() if v) + 1} + {len(MATERIALY)} materiałów + 2 huby")
+          f"{sum(1 for v in PRZEDMIOTY.values() if v) + 1} przedmiotów + {len(MATERIALY) + 3} materiałów + hub przedmiotów")
     z = kontrola(stara, nowa)
     for x in z:
         print("  ✗", x)
