@@ -15,7 +15,8 @@ są w strony-id.json, żeby kolejne uruchomienie nadpisało te same szkice.
 
 Bezpieczniki:
   1. Treść każdej strony musi przejść `sprawdz_szkic.py --szkic` z 0 błędów.
-  2. Skrypt zmienia tylko strony w stanie draft. Opublikowanej strony nie dotknie.
+  2. Skrypt zmienia tylko strony w stanie draft. Opublikowaną stronę pomija
+     (publikację i zmiany na żywych landingach robi landingi_publikuj.py).
   3. Przed nadpisaniem szkicu zapisuje kopię w backup/<klucz>-<id>.json.
   4. Po zapisie sprawdza status, rodzica i zgodność treści z plikiem.
 
@@ -78,6 +79,9 @@ def main():
                                     f"&status=draft,pending,private,publish,future&context=edit"
                                     f"&_fields=id,status,parent,content,link")
             p = lista[0] if st == 200 and lista else None
+        if p and p["status"] == "publish":
+            print(f"{k:<12} {adres(d):<70} opublikowana ({p['id']}), pomijam; zmiany na żywej stronie: landingi_publikuj.py")
+            continue
         if p and p["status"] != "draft":
             sys.exit(f"PRZERYWAM: strona {p['id']} ({k}) ma status {p['status']}; ten skrypt zmienia tylko szkice")
 

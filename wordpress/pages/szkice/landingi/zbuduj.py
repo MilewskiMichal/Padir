@@ -21,11 +21,13 @@ Hierarchia adresów:
   /materialy-do-grawerowania/                 hub materiałów: nowa treść istniejącej strony 1212
   /materialy-do-grawerowania/<slug>/          landing materiału (rodzic 1212)
 """
+import copy
 import html
 import json
 import os
 import re
 import sys
+from html.parser import HTMLParser
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TRESCI = os.path.join(HERE, "tresci")
@@ -130,6 +132,9 @@ def hero(d):
             f'background:{z.get("tlo", "#EEF1F7")}">{obraz(z, "duze", True, dopasuj=z.get("dopasuj", "cover"))}</div>'
             for i, z in enumerate(zd[:2])) + '</div>')
     h = d["hero"]
+    cta2 = ""
+    if d.get("hub") or d.get("zdjecia"):
+        cta2 = f'''<a href="#zdjecia" style="position:relative;display:inline-block;padding:17px 22px 19px 44px;font:800 17px/1 Poppins,sans-serif;color:{GRANAT};text-decoration:none;border-right:7px solid {GRANAT};border-bottom:7px solid {GRANAT};border-bottom-right-radius:24px">{h.get("cta2", "Zobacz zdjęcia")}</a>'''
     return f'''<header style="padding:40px 0 72px;overflow:hidden">
   <div style="{KONT};display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px;align-items:center">
     <div>
@@ -140,7 +145,7 @@ def hero(d):
       <p style="font:300 16.5px/1.7 Poppins,sans-serif;color:#5F5F5F;max-width:490px;margin:0 0 32px">{h["opis"]}</p>
       <div style="display:flex;flex-wrap:wrap;gap:36px;align-items:center">
         <a href="#kontakt" style="position:relative;display:inline-block;padding:17px 44px 19px 22px;font:800 17px/1 Poppins,sans-serif;color:{TEKST};text-decoration:none;border-left:7px solid {TEKST};border-bottom:7px solid {TEKST};border-bottom-left-radius:24px">{h.get("cta", "Zapytaj o wycenę")}</a>
-        <a href="#zdjecia" style="position:relative;display:inline-block;padding:17px 22px 19px 44px;font:800 17px/1 Poppins,sans-serif;color:{GRANAT};text-decoration:none;border-right:7px solid {GRANAT};border-bottom:7px solid {GRANAT};border-bottom-right-radius:24px">{h.get("cta2", "Zobacz zdjęcia")}</a>
+        {cta2}
       </div>
     </div>
     <div>{kafle}</div>
@@ -164,6 +169,8 @@ def sekcja_co(d):
 
 
 def sekcja_zdjecia(d):
+    if not d.get("zdjecia"):
+        return ""
     s = d["zdjecia"]
     kafle = []
     for z in s["lista"]:
@@ -174,7 +181,7 @@ def sekcja_zdjecia(d):
             f'<figcaption style="padding:18px 22px 22px;font:400 14px/1.55 Poppins,sans-serif;color:#4A4A50">{z["podpis"]}</figcaption></figure>')
     return (f'<section id="zdjecia" style="padding:82px 0;scroll-margin-top:56px"><div style="{KONT}">'
             f'{naglowek_sekcji(s["nad"], s["h2"], s.get("wstep"))}'
-            f'<div style="{SIATKA.format(m=280)}">{"".join(kafle)}</div></div></section>')
+            f'<div style="{SIATKA.format(m=280).replace("auto-fit", "auto-fill")}">{"".join(kafle)}</div></div></section>')
 
 
 def sekcja_jak(d):
@@ -244,6 +251,8 @@ def karta_linku(k, tlo=JASNE):
 
 
 def sekcja_powiazane(d):
+    if not d.get("powiazane"):
+        return ""
     s = d["powiazane"]
     return (f'<section id="zobacz" style="padding:82px 0;scroll-margin-top:56px"><div style="{KONT}">'
             f'{naglowek_sekcji(s["nad"], s["h2"], s.get("wstep"))}'
@@ -313,7 +322,7 @@ def sklej(d):
     else:
         srodek = [hero(d), sekcja_co(d), sekcja_zdjecia(d), sekcja_jak(d), sekcja_kroki(d), sekcja_faq(d),
                   sekcja_powiazane(d)]
-    tresc = "\n\n".join(srodek + [sekcja_kontakt(d)])
+    tresc = "\n\n".join([s for s in srodek if s] + [sekcja_kontakt(d)])
     return ('<!-- wp:group {"align":"full","style":{"spacing":{"padding":{"top":"0","bottom":"0","left":"0","right":"0"},'
             '"margin":{"top":"0","bottom":"0"}}},"layout":{"type":"default"}} -->\n'
             '<div class="wp-block-group alignfull" style="margin-top:0;margin-bottom:0;padding:0">\n'
@@ -337,6 +346,123 @@ def adres(d):
     if d["rodzic"] == "0":
         return f"/{d['slug']}/"
     return f"{adres(hub_po_slugu(d['rodzic']))}{d['slug']}/"
+
+
+def sciezka(href):
+    """Ścieżka linku wewnętrznego z ukośnikiem na końcu albo None (kotwica, link zewnętrzny)."""
+    href = (href or "").replace("https://grawerowanie-laserowe.pl", "")
+    if not href.startswith("/"):
+        return None
+    href = re.split(r"[?#]", href)[0]
+    return href if href.endswith("/") else href + "/"
+
+
+class _Odlinkuj(HTMLParser):
+    """Przepisuje fragment HTML bez zmian, tylko zdejmuje <a> wskazane przez niedostepne (tekst zostaje)."""
+
+    def __init__(self, niedostepne):
+        super().__init__(convert_charrefs=False)
+        self.niedostepne, self.wynik, self.stos, self.zdjete = niedostepne, [], [], 0
+
+    def handle_starttag(self, tag, attrs):
+        if tag == "a":
+            zdejmij = sciezka(dict(attrs).get("href")) in self.niedostepne
+            self.stos.append(zdejmij)
+            if zdejmij:
+                self.zdjete += 1
+                return
+        self.wynik.append(self.get_starttag_text())
+
+    def handle_startendtag(self, tag, attrs):
+        self.wynik.append(self.get_starttag_text())
+
+    def handle_endtag(self, tag):
+        if tag == "a" and self.stos and self.stos.pop():
+            return
+        self.wynik.append(f"</{tag}>")
+
+    def handle_data(self, dane):
+        self.wynik.append(dane)
+
+    def handle_entityref(self, nazwa):
+        self.wynik.append(f"&{nazwa};")
+
+    def handle_charref(self, nazwa):
+        self.wynik.append(f"&#{nazwa};")
+
+    def handle_comment(self, dane):
+        self.wynik.append(f"<!--{dane}-->")
+
+
+def odlinkuj(tekst, niedostepne):
+    """(tekst bez linków do niedostepnych ścieżek, liczba zdjętych linków)."""
+    def przepisz(zbior):
+        p = _Odlinkuj(zbior)
+        p.feed(tekst)
+        p.close()
+        return "".join(p.wynik), p.zdjete
+    if przepisz(set())[0] != tekst:
+        raise SystemExit(f"nie umiem wiernie przepisać fragmentu: {tekst[:120]}")
+    return przepisz(niedostepne)
+
+
+def do_publikacji(d, opublikowane):
+    """Kopia treści do publikacji: bez szarych pól i bez linków do landingów, których jeszcze nie ma.
+
+    opublikowane: ścieżki landingów i hubów opublikowanych albo publikowanych w tej samej partii.
+    Zwraca (treść, lista zmian względem szkicu)."""
+    d = copy.deepcopy(d)
+    niedostepne = {adres(wczytaj(k)) for k in wszystkie_klucze()} - set(opublikowane)
+    zmiany = []
+    if any("miejsce" in z for z in d["hero"]["zdjecia"]):
+        raise SystemExit(f"{d['slug']}: szare pole w nagłówku, strony nie da się opublikować bez zdjęcia")
+    for grupa in ("lista", "lista2"):
+        for k in (d.get(grupa) or {}).get("karty", []):
+            if sciezka(k["href"]) in niedostepne:
+                raise SystemExit(f"{d['slug']}: karta „{k['h3']}” prowadzi do nieopublikowanej strony {k['href']}")
+            if "miejsce" in (k.get("zdjecie") or {}):
+                raise SystemExit(f"{d['slug']}: karta „{k['h3']}” ma szare pole zamiast zdjęcia")
+    if d.get("zdjecia"):
+        lista = [z for z in d["zdjecia"]["lista"] if "miejsce" not in z]
+        if len(lista) < len(d["zdjecia"]["lista"]):
+            zmiany.append(f"galeria bez {len(d['zdjecia']['lista']) - len(lista)} szarych pól")
+        if lista:
+            d["zdjecia"]["lista"] = lista
+        else:
+            del d["zdjecia"]
+            zmiany.append("bez galerii (same szare pola)")
+    if d.get("powiazane"):
+        lista = [k for k in d["powiazane"]["lista"] if sciezka(k["href"]) not in niedostepne]
+        zmiany += [f"bez karty „{k['h3']}” ({k['href']} jeszcze nieopublikowana)"
+                   for k in d["powiazane"]["lista"] if k not in lista]
+        if lista:
+            d["powiazane"]["lista"] = lista
+        else:
+            del d["powiazane"]
+
+    def przejdz(x):
+        if isinstance(x, dict):
+            return {kk: przejdz(v) for kk, v in x.items()}
+        if isinstance(x, list):
+            return [przejdz(v) for v in x]
+        if isinstance(x, str) and "<a " in x:
+            nowy, ile = odlinkuj(x, niedostepne)
+            if ile:
+                zmiany.append(f"bez linku w zdaniu „{widoczny_tekst(x)[:70]}…”")
+            return nowy
+        return x
+    return przejdz(d), zmiany
+
+
+def zbuduj_publikacje(klucze, opublikowane):
+    """Składa <klucz>/publikacja.html (wersja do publikacji) i zwraca {klucz: (html, zmiany)}."""
+    wynik = {}
+    for k in klucze:
+        d, zmiany = do_publikacji(wczytaj(k), opublikowane)
+        t = sklej(d)
+        open(os.path.join(HERE, k, "publikacja.html"), "w", encoding="utf-8").write(t)
+        wynik[k] = (t, zmiany)
+    return wynik
 
 
 def widoczny_tekst(t):

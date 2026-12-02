@@ -17,8 +17,12 @@ Co zmienia, tylko w dwóch sekcjach:
     - w zdaniu pod kartami linki do filcu i tkanin, papieru i kartonu oraz owoców;
       link „pełną listę materiałów” do /materialy-do-grawerowania/ (1212) już tam jest.
 
-Kolejność publikacji: landingi materiałów, nowa treść 1212
-(pages/materialy/materialy_publikacja.py), landingi przedmiotów, na końcu ten skrypt.
+Skrypt działa etapami i można go uruchamiać wielokrotnie: zmienia tylko to, co
+prowadzi do już opublikowanych landingów (stan bierze z WordPressa), a tego, co
+już jest na 456 (karta QR, linki), nie dubluje. Po publikacji przedmiotów dodaje
+część o przedmiotach; po publikacji materiałów, uruchomiony ponownie, dopisze linki
+materiałów. Zdanie o filcu, papierze i owocach dostaje linki, gdy wszystkie trzy
+landingi są opublikowane.
 
     python3 przedmioty_materialy_linki.py            # próba na sucho
     python3 przedmioty_materialy_linki.py --wdroz
@@ -32,11 +36,14 @@ import tempfile
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORDPRESS = os.path.dirname(os.path.dirname(HERE))
+LANDINGI = os.path.join(WORDPRESS, "pages", "szkice", "landingi")
 sys.path.insert(0, WORDPRESS)
+sys.path.insert(0, LANDINGI)
 from wp import call  # noqa: E402
+from zbuduj import wczytaj, wszystkie_klucze, adres  # noqa: E402
 
 STRONA = 456
-KOPIA = os.path.join(HERE, "backup-456-przed-linkami-do-landingow.json")
+KOPIA = os.path.join(HERE, "backup-456-przed-linkami-do-landingow.json")  # kolejne uruchomienia: -2, -3...
 SPRAWDZARKA = os.path.join(WORDPRESS, "narzedzia", "sprawdz_szkic.py")
 P, M = "/grawerowanie-laserowe/przedmioty/", "/materialy-do-grawerowania/"
 
@@ -104,66 +111,105 @@ def wytnij(c, start, koniec):
     return a, b
 
 
-def zmien(c):
+def opublikowane_landingi():
+    """Ścieżki landingów i hubów, które są opublikowane (hub materiałów: strona 1212)."""
+    ids = json.load(open(os.path.join(LANDINGI, "strony-id.json"), encoding="utf-8"))
+    id_strony = {k: (wczytaj(k).get("strona") or ids.get(k)) for k in wszystkie_klucze()}
+    st, strony = call("GET", "/wp/v2/pages?include=" + ",".join(str(i) for i in id_strony.values() if i)
+                             + "&per_page=100&status=publish,draft&context=edit&_fields=id,status")
+    stan = {p["id"]: p["status"] for p in strony}
+    return {adres(wczytaj(k)) for k, i in id_strony.items() if stan.get(i) == "publish"}
+
+
+def zmien(c, opublikowane):
+    """Zwraca (nowa treść, lista linków, które powinny być na stronie po zmianie, opis zmian)."""
+    oczekiwane, opis = [], []
     # 1. Przedmioty
     a, b = wytnij(c, ">Najczęściej grawerowane przedmioty</h2>", "</section>")
     blok = c[a:b]
     for tytul, cel in PRZEDMIOTY.items():
-        if cel:
+        if cel and cel[0] in opublikowane:
             blok = zmien_karte(blok, tytul, cel)
-    siatka = 'grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));'
-    if blok.count(siatka) != 1:
-        sys.exit("PRZERYWAM: nie znalazłem siatki kart przedmiotów")
-    blok = blok.replace(siatka, 'grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));')
-    zdanie = "…i wiele, wiele innych: obrączki, zegarki, etui, laptopy, a nawet owoce."
-    koniec_siatki = '    </div>\n    <p style="font: 300 17px / 1.65 Poppins, sans-serif; color: rgb(107, 107, 107); margin: 34px 0px 0px;">' + zdanie
-    if blok.count(koniec_siatki) != 1:
-        sys.exit("PRZERYWAM: nie znalazłem końca siatki przedmiotów")
-    blok = blok.replace(koniec_siatki, KARTA_QR + koniec_siatki)
-    blok = blok.replace(zdanie, zdanie + f' Opisy i zdjęcia zebraliśmy w dziale <a href="{P}">grawerowane przedmioty</a>.')
+            oczekiwane.append(cel[0])
+            opis.append(f"karta {tytul} -> {cel[0]}")
+    if QR in opublikowane:
+        oczekiwane.append(QR)
+        if ">Kody QR i Data Matrix</h3>" not in blok:
+            siatka = 'grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr));'
+            if blok.count(siatka) != 1:
+                sys.exit("PRZERYWAM: nie znalazłem siatki kart przedmiotów")
+            blok = blok.replace(siatka, 'grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr));')
+            zdanie = "…i wiele, wiele innych: obrączki, zegarki, etui, laptopy, a nawet owoce."
+            koniec_siatki = ('    </div>\n    <p style="font: 300 17px / 1.65 Poppins, sans-serif; color: rgb(107, 107, 107); '
+                             'margin: 34px 0px 0px;">' + zdanie)
+            if blok.count(koniec_siatki) != 1:
+                sys.exit("PRZERYWAM: nie znalazłem końca siatki przedmiotów")
+            blok = blok.replace(koniec_siatki, KARTA_QR + koniec_siatki)
+            opis.append("nowa karta Kody QR i Data Matrix, siatka 4 w rzędzie")
+    if P in opublikowane:
+        oczekiwane.append(P)
+        zdanie = "…i wiele, wiele innych: obrączki, zegarki, etui, laptopy, a nawet owoce."
+        dopisek = f' Opisy i zdjęcia zebraliśmy w dziale <a href="{P}">grawerowane przedmioty</a>.'
+        if dopisek not in blok:
+            if blok.count(zdanie) != 1:
+                sys.exit("PRZERYWAM: nie znalazłem zdania pod siatką przedmiotów")
+            blok = blok.replace(zdanie, zdanie + dopisek)
+            opis.append(f"zdanie pod siatką: link do {P}")
     c = c[:a] + blok + c[b:]
 
     # 2. Materiały
     a, b = wytnij(c, 'id="materialy"', "</section>")
     blok = c[a:b]
     for tytul, cel in MATERIALY.items():
-        blok = zmien_karte(blok, tytul, cel)
-    stare = "Grawerujemy też filc, tkaniny, papier i karton, a nawet skórkę owoców."
-    if blok.count(stare) != 1:
-        sys.exit("PRZERYWAM: nie znalazłem zdania pod kartami materiałów")
-    blok = blok.replace(stare, f'Grawerujemy też <a href="{M}grawerowanie-filcu-i-tkanin/">filc, tkaniny</a>, '
-                               f'<a href="{M}grawerowanie-papieru-i-kartonu/">papier i karton</a>, a nawet '
-                               f'<a href="{M}grawerowanie-owocow/">skórkę owoców</a>.')
-    return c[:a] + blok + c[b:]
-
-
-def kontrola(stara, nowa):
-    z = []
-    if nowa.count(">Kody QR i Data Matrix</h3>") != 1:
-        z.append("karta QR nie występuje dokładnie raz")
+        if cel[0] in opublikowane:
+            blok = zmien_karte(blok, tytul, cel)
+            oczekiwane.append(cel[0])
+            opis.append(f"karta {tytul} -> {cel[0]}")
     inne = [M + s + "/" for s in ("grawerowanie-filcu-i-tkanin", "grawerowanie-papieru-i-kartonu", "grawerowanie-owocow")]
-    for cel in [QR] + [v[0] for v in PRZEDMIOTY.values() if v] + [v[0] for v in MATERIALY.values()] + inne:
+    stare = "Grawerujemy też filc, tkaniny, papier i karton, a nawet skórkę owoców."
+    if all(s in opublikowane for s in inne):
+        oczekiwane += inne
+        if stare in blok:
+            blok = blok.replace(stare, f'Grawerujemy też <a href="{inne[0]}">filc, tkaniny</a>, '
+                                       f'<a href="{inne[1]}">papier i karton</a>, a nawet '
+                                       f'<a href="{inne[2]}">skórkę owoców</a>.')
+            opis.append("zdanie o filcu, papierze i owocach: trzy linki")
+    return c[:a] + blok + c[b:], oczekiwane, opis
+
+
+def kontrola(stara, nowa, oczekiwane):
+    z = []
+    if nowa.count(">Kody QR i Data Matrix</h3>") > 1 or (QR in oczekiwane and ">Kody QR i Data Matrix</h3>" not in nowa):
+        z.append("karta QR nie występuje dokładnie raz")
+    for cel in oczekiwane:
         if f'href="{cel}"' not in nowa:
             z.append(f"brak linku {cel}")
-    if "/grawerowanie-laserowe/grawerowanie-na-nozu/" in nowa:
+    if PRZEDMIOTY["Noże"][0] in oczekiwane and "/grawerowanie-laserowe/grawerowanie-na-nozu/" in nowa:
         z.append("został link do starej strony noża")
     for otw, zam in (("<div", "</div>"), ("<a ", "</a>"), ("<section", "</section>")):
         if nowa.count(otw) - stara.count(otw) != nowa.count(zam) - stara.count(zam):
             z.append(f"{otw}: liczba otwarć i zamknięć zmieniła się nierówno")
     for znak in ("—", "–"):
-        if znak in nowa:
-            z.append(f"pauza {znak!r} w treści")
+        if nowa.count(znak) > stara.count(znak):
+            z.append(f"nowa pauza {znak!r} w treści")
     return z
 
 
 def main(na_sucho=True):
     st, p = call("GET", f"/wp/v2/pages/{STRONA}?context=edit&_fields=id,link,content,status")
     stara = p["content"]["raw"]
-    nowa = zmien(stara)
+    nowa, oczekiwane, opis = zmien(stara, opublikowane_landingi())
     print(f"strona {STRONA} ({p['status']}): {len(stara)} -> {len(nowa)} znaków")
-    print(f"  kart przedmiotów: 6 -> 7 (Kody QR i Data Matrix), linków do landingów: "
-          f"{sum(1 for v in PRZEDMIOTY.values() if v) + 1} przedmiotów + {len(MATERIALY) + 3} materiałów + hub przedmiotów")
-    z = kontrola(stara, nowa)
+    for x in opis:
+        print("  +", x)
+    pominiete = [v[0] for v in list(PRZEDMIOTY.values()) + list(MATERIALY.values()) if v and v[0] not in oczekiwane]
+    if pominiete:
+        print(f"  (bez zmian, landingi jeszcze nieopublikowane: {len(pominiete)} kart i zdanie o filcu, papierze i owocach)"
+              if any(M in x for x in pominiete) else f"  (bez zmian: {pominiete})")
+    if nowa == stara:
+        print("\nNic do zmiany.")
+        return
+    z = kontrola(stara, nowa, oczekiwane)
     for x in z:
         print("  ✗", x)
     if z:
@@ -183,8 +229,11 @@ def main(na_sucho=True):
     if na_sucho:
         print("\n(PRÓBA NA SUCHO, nic nie zapisano)")
         return
-    json.dump({"id": STRONA, "content": stara}, open(KOPIA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"  kopia: {os.path.basename(KOPIA)}")
+    kopia, n = KOPIA, 2
+    while os.path.exists(kopia):
+        kopia, n = KOPIA.replace(".json", f"-{n}.json"), n + 1
+    json.dump({"id": STRONA, "content": stara}, open(kopia, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"  kopia: {os.path.basename(kopia)}")
     st2, r = call("POST", f"/wp/v2/pages/{STRONA}", body={"content": nowa})
     print(f"zapis: HTTP {st2}")
     if st2 != 200:

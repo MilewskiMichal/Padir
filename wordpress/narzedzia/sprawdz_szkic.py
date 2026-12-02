@@ -22,6 +22,8 @@ ktore da sie sprawdzic maszynowo i ktorych czlowiek nie zauwazy w podgladzie.
   --wpis    wpis na blogu w stylu .padir-art (jak wpis 2550): kontener
             <div class="padir-art">, zero <h1> (tytul dodaje motyw), bez formularza.
   --json    wynik jako JSON (dla agentow).
+  --publikowane=/a/,/b/  strony publikowane w tej samej partii (hub i landingi linkujace
+            do siebie nawzajem); linki do nich nie sa bledem w trybie produkcyjnym.
 
 Kod wyjscia 0 = brak bledow, 1 = sa bledy. Ostrzezenia nie zmieniaja kodu.
 """
@@ -273,6 +275,13 @@ def main():
     except Exception:
         ostrz("zrodla", "brak zrodla/SPIS.json, nie sprawdzam linkow wewnetrznych; "
                         "uruchom narzedzia/odswiez_zrodla.py")
+    # --publikowane=/a/,/b/: strony publikowane w tej samej partii (np. hub i jego landingi
+    # linkujace do siebie nawzajem); traktujemy je jak opublikowane
+    for a in sys.argv:
+        if a.startswith("--publikowane="):
+            for s in a.split("=", 1)[1].split(","):
+                if s.strip():
+                    znane[s.strip()] = "publish"
     for m in re.finditer(r'href="((?:https://grawerowanie-laserowe\.pl)?/[^"#?]*)', t):
         sciezka = m.group(1).replace("https://grawerowanie-laserowe.pl", "") or "/"
         if sciezka.startswith("/wp-content/"):
