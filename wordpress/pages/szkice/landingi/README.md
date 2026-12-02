@@ -1,6 +1,6 @@
 # Landingi przedmiotów i materiałów
 
-Proste strony pod zapytania o konkretny przedmiot albo materiał. Szkice od 01.12.2026, czekają na akceptację.
+Proste strony pod zapytania o konkretny przedmiot albo materiał. Szkice od 01.12.2026. **Przedmioty (hub i 6 landingów) opublikowane 02.12.2026**; materiały czekają na akceptację.
 
 - **Przedmioty** wiszą pod /grawerowanie-laserowe/ (456): hub 2652 i 6 landingów.
 - **Materiały** wiszą pod istniejącą stroną /materialy-do-grawerowania/ (1212). Ta strona zostaje hubem materiałów: adres, tytuł i pola Yoast się nie zmieniają, dostaje nową treść w układzie `.pdw` z kartami prowadzącymi do 10 landingów. Nową treść 1212 można obejrzeć w szkicu 2651 (slug `materialy-do-grawerowania-szkic`, bez rodzica). Dzięki temu nie ma dwóch stron z listą materiałów.
@@ -42,7 +42,8 @@ Prezenty zostają na /grawerowanie-laserowe/prezenty/ (1812); hub przedmiotów d
   - Skrypt zmienia tylko szkice; opublikowanej strony 1212 nie dotyka.
 - `../../materialy/materialy_publikacja.py`: przenosi treść `materialy/strona.html` na opublikowaną stronę 1212 (treść i szablon `page-no-title`, z kopią i kontrolą).
 - `../../grawerowanie/przedmioty_materialy_linki.py`: zmiana na 456 (karta „Kody QR i Data Matrix”, linki z kart przedmiotów i materiałów, link do huba przedmiotów).
-- `przekierowanie_noze.py`: 301 ze starej strony noży (2228) na landing noży i przełączenie 2228 na szkic.
+- `przekierowanie_noze.py`: 301 ze starej strony noży (2228) na landing noży (flagi jak pozostałe reguły, parametry przechodzą), link na /produkty/ (8) na nowy adres, 2228 na szkic. Wykonane 02.12.
+- `landingi_publikuj.py <klucze|hub> [--wdroz]`: publikacja albo aktualizacja żywych landingów. Składa `<klucz>/publikacja.html` (`zbuduj.do_publikacji`): bez szarych pól w galerii i bez kart „Zobacz też” oraz linków w zdaniach do landingów, które nie są jeszcze opublikowane. Sprawdzarka produkcyjna (strony z tej samej partii przez `--publikowane=`), kopia do `backup/`, kontrola API i serwowanej strony.
 
 Szare pola `ramka miejsce` to brakujące zdjęcia (powerbank, kod z realizacji, seria kubków, laminat, skóra, filc, papier, kamień, owoce). Sprawdzarka puszcza je tylko z `--szkic`.
 
@@ -64,11 +65,12 @@ Obietnic ze stron 2264 i 2283 bez potwierdzenia nie przenosiliśmy (raport czyte
 
 Kolejność ma znaczenie, bo sprawdzarka w trybie produkcyjnym nie przepuści linku do szkicu.
 
-1. Akceptacja klienta i odpowiedzi z `PYTANIA-DO-KLIENTA.md` (sekcja o landingach); zdjęcia w miejsce szarych pól albo usunięcie pustych galerii.
+1. Akceptacja klienta i odpowiedzi z `PYTANIA-DO-KLIENTA.md` (sekcja o landingach); zdjęcia w miejsce szarych pól (wersja produkcyjna i tak je pomija).
 2. Usunąć z tytułów dopisek „(szkic do akceptacji)”.
 3. Pola Yoast (tytuł, opis, fraza) są w `tresci/*.json`, ale REST API nie przyjmuje ich dla stron (dla wpisów tak). Wpisać w panelu albo rozszerzyć na strony fragment kodu, który rejestruje te pola dla wpisów. Strona 1212 ma już swoje pola Yoast; zostają.
-4. Opublikować 10 landingów materiałów (dzieci 1212), odświeżyć `narzedzia/odswiez_zrodla.py`.
+4. Opublikować 10 landingów materiałów (dzieci 1212) skryptem `landingi_publikuj.py` (patrz niżej).
 5. `python3 ../../materialy/materialy_publikacja.py` na sucho, potem `--wdroz`. Sprawdzić serwowaną /materialy-do-grawerowania/?odswiez=1, potem szkic 2651 do kosza.
-6. Opublikować hub przedmiotów 2652, potem 6 landingów przedmiotów, znów `odswiez_zrodla.py`, każdą stronę sprawdzić bez `--szkic`.
-7. `przedmioty_materialy_linki.py` (najpierw na sucho).
-8. `przekierowanie_noze.py` (najpierw na sucho).
+6. Przedmioty: zrobione 02.12 (`landingi_publikuj.py przedmioty --wdroz`, `przedmioty_materialy_linki.py --wdroz`, `przekierowanie_noze.py --wdroz`).
+7. Po publikacji materiałów: `landingi_publikuj.py przedmioty` (wrócą karty „Grawerowanie szkła/metalu”, „Laminat grawerski” i link do owoców w hubie) i `../../grawerowanie/przedmioty_materialy_linki.py` (linki kart materiałów na 456 i zdanie o filcu, papierze i owocach). Oba najpierw na sucho.
+
+Landingi materiałów publikuje się tym samym skryptem: `python3 landingi_publikuj.py szklo metal drewno plexi laminat skora filc papier kamien owoce` (szare pola zostaną pominięte; strona bez żadnego zdjęcia w galerii traci galerię i przycisk „Zobacz zdjęcia”).

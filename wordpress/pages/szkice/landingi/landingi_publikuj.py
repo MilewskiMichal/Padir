@@ -80,6 +80,13 @@ def oczekiwany_rodzic(d, ids):
     return wczytaj(hub).get("strona") or ids[hub]
 
 
+def typograficznie(s):
+    """WordPress (wptexturize) zamienia apostrofy i cudzysłowy na typograficzne; do porównań sprowadzamy je do prostych."""
+    for z, na in (("’", "'"), ("‘", "'"), ("“", '"'), ("”", '"'), ("„", '"'), ("″", '"'), ("′", "'")):
+        s = s.replace(z, na)
+    return s
+
+
 def serwowana(sciezka):
     url = f"{DOMENA}{sciezka}?odswiez={int(time.time())}"
     try:
@@ -177,12 +184,15 @@ def main():
         d = wczytaj(k)
         w = sprawdz(os.path.join(HERE, k, "publikacja.html"))
         kod, h = serwowana(adres(d))
-        tekst = widoczny_tekst(h)
+        # nagłówek szukamy tylko w treści strony (kontener .pdw), nie w <title>
+        tekst = widoczny_tekst(h.split('<div class="pdw">', 1)[1]) if '<div class="pdw">' in h else ""
         tytul = h.split("<title>", 1)[1].split("</title>", 1)[0] if "<title>" in h else "?"
         uwagi = [b["opis"][:120] for b in w["bledy"]]
         if kod != 200:
             uwagi.append(f"HTTP {kod}")
-        if widoczny_tekst(d["hero"]["h1"]) not in tekst:
+        if not tekst:
+            uwagi.append("na serwowanej stronie nie ma kontenera .pdw")
+        elif typograficznie(widoczny_tekst(d["hero"]["h1"])) not in typograficznie(tekst):
             uwagi.append("brak nagłówka h1 na serwowanej stronie")
         if "ramka miejsce" in h or "szkic do akceptacji" in h:
             uwagi.append("na serwowanej stronie jest ślad szkicu")

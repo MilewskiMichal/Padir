@@ -49,10 +49,11 @@ Repozytorium do obsługi serwisu pracowni Padir (WordPress) i materiałów marke
 | 2644 | /blog/grawer-dzbanek-do-mleka-szklanka-do-latte/ | **szkic wpisu** o graweru na sprzęcie do kawy (25.11.2026), źródło `wordpress/wpisy/grawer-sprzet-do-kawy/` |
 | 2626 | /case-study/sruba-zablokowana-klejem/ | **szkic** case study w układzie `.pdz`, z szarymi miejscami na zdjęcia |
 | 1212 | /materialy-do-grawerowania/ | stary układ; zostaje hubem materiałów, nowa treść `.pdw` czeka w szkicu 2651, przenosi ją `pages/materialy/materialy_publikacja.py` |
-| 2652 | /grawerowanie-laserowe/przedmioty/ | **szkic** huba przedmiotów |
-| landingi | …/przedmioty/<slug>/, /materialy-do-grawerowania/<slug>/ | **szkice**: 6 przedmiotów pod 2652, 10 materiałów pod 1212 (2653-2664, 2682, 2683, 2690, 2691), lista w `pages/szkice/landingi/README.md` |
+| 2652 | /grawerowanie-laserowe/przedmioty/ | hub przedmiotów, opublikowany 02.12.2026 razem z 6 landingami (2654, 2655, 2656, 2659, 2660, 2664) |
+| landingi | …/przedmioty/<slug>/, /materialy-do-grawerowania/<slug>/ | 6 przedmiotów pod 2652 **opublikowanych**; 10 materiałów pod 1212 to **szkice** (2653, 2657, 2658, 2661-2663, 2682, 2683, 2690, 2691); lista w `pages/szkice/landingi/README.md` |
 | 8 | /produkty/ | |
-| 1812, 2228 | podstrony 456 | prezenty, grawerowanie na nożu |
+| 1812 | /grawerowanie-laserowe/prezenty/ | podstrona 456 |
+| 2228 | /grawerowanie-laserowe/grawerowanie-na-nozu/ | stara strona noży, od 02.12 szkic; 301 na landing noży (Redirection, reguła 6) |
 | 1631, 2293, 2078, 2550 | blog | plik do graweru; plexi, sklejka, laminat; cięcie przemysłowe (akryl, sklejka, MDF); grawer w HoReCa |
 | 2606 | popup Spectra | „Zmieniamy halę!”, wyłączony 17.10 |
 
@@ -135,7 +136,8 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
   - Ostatni slajd: kontakt do Kariny (e-mail i telefon wpisał zleceniodawca).
 - **Case study 2626** „Urwana śrubka w broni za kilkadziesiąt tysięcy” (szkic z 18.11; źródło: `szkice/case-sruba/rozmowa.md`; trzy śrubki 2 mm zalane Loctite, podstawka co do 0,01 mm, właściciel przy broni, grawer broni dla KGP). Zdjęcia i film są na stronie (media 2628-2633), kontrola produkcyjna `--pdz` przechodzi z 0 błędów. Do publikacji brakuje odpowiedzi klienta: `PYTANIA-DO-KLIENTA.md`, sekcja case study.
 - **Landingi przedmiotów i materiałów** (szkice z 01.12):
-  - Przedmioty: hub 2652 i 6 landingów (kieliszki, noże, tabliczki znamionowe, kubki i butelki termiczne, pendrive'y i powerbanki, kody QR i Data Matrix).
+  - Przedmioty: **opublikowane 02.12** (zgoda Michała): hub 2652 i 6 landingów (kieliszki, noże, tabliczki znamionowe, kubki i butelki termiczne, pendrive'y i powerbanki, kody QR i Data Matrix), skryptem `landingi_publikuj.py przedmioty`. Wersja produkcyjna nie ma szarych pól ani kart „Zobacz też” do nieopublikowanych materiałów; po publikacji materiałów uruchomić ponownie `landingi_publikuj.py przedmioty` i `pages/grawerowanie/przedmioty_materialy_linki.py`, żeby wróciły. Na 456 jest już karta QR i linki kart przedmiotów; stara strona noży 2228 jest szkicem z przekierowaniem 301, link na /produkty/ (8) wskazuje nowy landing.
+  - Pola Yoast 7 opublikowanych stron do wpisania w panelu (wartości w `tresci/<klucz>.json`, pole `yoast`).
   - Materiały: hubem jest opublikowana strona 1212 /materialy-do-grawerowania/ (decyzja Michała z 01.12, żeby nie dublować listy materiałów). Nowa treść czeka w szkicu 2651, pod 1212 wisi 10 szkiców landingów (szkło, metal, drewno, plexi, laminat, skóra, filc i tkaniny, papier i karton, kamień, owoce). Karty na hubie są klikalne razem ze zdjęciem.
   - Kolejność publikacji (landingi materiałów, `materialy_publikacja.py`, przedmioty, linki na 456, przekierowanie noży) w `pages/szkice/landingi/README.md`.
   - Pola Yoast dla stron trzeba wpisać ręcznie (REST przyjmuje je tylko dla wpisów).
@@ -147,6 +149,7 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
   3. Na 456 przywrócić trzy rzeczy: link „Grawer dla marketingu” w karcie Marketing, zdanie nad kartami branż („Każda z trzech branż ma u nas osobną stronę...”) i margines 14px akapitu.
      - Potrzebny jest do tego nowy skrypt na aktualnej treści 456. Odwraca dwie zamiany z `pages/grawerowanie/branze_bez_marketingu.py` i wstawia link skopiowany z `szkice/grawerowanie/strona.html`.
      - Kopia `backup-456-przed-branze-bez-marketingu.json` służy tylko do porównania; nie przywracaj jej w całości, bo nie ma w niej linku i skasowałaby późniejsze zmiany.
+  4. Link do noży: w `szkice/marketing/strona.html` jest już nowy adres landingu (02.12), ale szkic 2602 w WordPressie ma jeszcze stary /grawerowanie-laserowe/grawerowanie-na-nozu/ (działa przez 301). Przed publikacją zapisać szkic z pliku.
 - **Decyzje klienta**:
   - Consent Mode w CookieYes,
   - zapis o PVC na stronach 1019 i 8,

@@ -124,6 +124,8 @@ Pozostałe pytania:
 16. **Papier i karton.** Co znaczą „wykrojniki” na stronie Produkty: płyty wykrojnikowe dla drukarń czy kształty wycinane laserem zamiast wykrojnika? Bombka „Wesołych Świąt” (2355): napis wycięty czy wygrawerowany, dla klienta czy wasza? Jaką najgrubszą tekturę tniecie?
 17. **Plexi.** Czy do podświetlanych statuetek i napisów dostarczacie też podstawkę LED? Wylewana czy ekstrudowana plexi (od tego zależy, jak mleczny wychodzi grawer)?
 18. **Szkło.** Czy grawerujecie kryształ, pełne butelki (wino, szampan) i serie butelek dla producentów? Czy macie laser UV (strona HoReCa o nim wspomina)? Próg 12 sztuk: pytanie 5 w sekcji „Sprzeczności”.
-19. **Po publikacji** przekierujemy 301 starą stronę noży /grawerowanie-laserowe/grawerowanie-na-nozu/ na nowy landing noży (skrypt `szkice/landingi/przekierowanie_noze.py` jest gotowy), a stara strona przejdzie w szkic.
+19. ~~Przekierowanie starej strony noży~~: zrobione 02.12 razem z publikacją przedmiotów (301 na landing noży, stara strona 2228 jest szkicem).
+
+Przedmioty (hub 2652 i 6 landingów) są opublikowane od 02.12 za zgodą Michała. Pytania 5-9, 11, 12, 14 i 18 nadal ich dotyczą: odpowiedzi mogą dodać treść albo zdjęcia (szare pola przy kubkach, pendrive'ach i kodach QR nie poszły na żywą stronę).
 
 Do Michała (nie do klienta): czy w Senuto fraza „grawerowane przedmioty” ma wolumen, czy hub 2652 lepiej ustawić na „grawerowanie przedmiotów” albo „przedmioty z grawerem”?
