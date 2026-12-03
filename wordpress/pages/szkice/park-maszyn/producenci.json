@@ -1,0 +1,71 @@
+{
+ "trotec-sp2000": {
+  "producent": "Trotec Laser",
+  "model": "Trotec SP2000",
+  "zrodlo": "https://www.troteclaser.com/static/images/Laser_Machines/SP_Series/laser-cutting-machine-sp2000-left-15.png",
+  "strona_produktu": "https://www.troteclaser.com/en-au/laser-machines/laser-cutting-machines-sp-series",
+  "plik_lokalny": "/tmp/claude-0/-home-user-Padir/0b1fd493-c242-587c-b117-75001e9171f1/scratchpad/park/producenci/trotec/sp2000/1/laser-cutting-machine-sp2000-left-15.png",
+  "zgoda": false,
+  "id": null
+ },
+ "trotec-sp500": {
+  "producent": "Trotec Laser",
+  "model": "Trotec SP500",
+  "zrodlo": "https://www.troteclaser.com/static/images/Laser_Machines/SP_Series/laser-cutting-machine-sp500-left-15.png",
+  "strona_produktu": "https://www.troteclaser.com/en/laser-machines/laser-engraver/sp500",
+  "plik_lokalny": "/tmp/claude-0/-home-user-Padir/0b1fd493-c242-587c-b117-75001e9171f1/scratchpad/park/producenci/trotec/sp500/2/laser-cutting-machine-sp500-left-15.png",
+  "uwaga": "starsza wersja obudowy; nowa: https://www.troteclaser.com/static/images/Laser_Machines/Speedy_Series/SP500/TRO_SP500_right.png (wybrać po zdjęciu maszyny z hali)",
+  "zgoda": false,
+  "id": null
+ },
+ "trotec-q500": {
+  "producent": "Trotec Laser",
+  "model": "Trotec Q500",
+  "zrodlo": null,
+  "strona_produktu": "https://www.troteclaser.com/en/helpcenter/machines/r-q-series",
+  "plik_lokalny": null,
+  "uwaga": "Trotec ma tylko zdjęcie z operatorką (laser-cutter-q500.jpg); poprosić o zdjęcie samej maszyny",
+  "zgoda": false,
+  "id": null
+ },
+ "trotec-speedy-360": {
+  "producent": "Trotec Laser",
+  "model": "Trotec Speedy 360",
+  "zrodlo": "https://www.troteclaser.com/static/images/Laser_Machines/Speedy_Series/Speedy-360/Speedy360_right_15.png",
+  "strona_produktu": "https://www.troteclaser.com/en/laser-machines/laser-engraver/speedy-360-fastest-laser-engraver-cutter",
+  "plik_lokalny": "/tmp/claude-0/-home-user-Padir/0b1fd493-c242-587c-b117-75001e9171f1/scratchpad/park/producenci/trotec/speedy-360/2/Speedy360_right_15.png",
+  "uwaga": "wersja CO₂; jeśli maszyna Padiru to flexx, wziąć Speedy360_Flexx_front_30.png",
+  "zgoda": false,
+  "id": null
+ },
+ "trotec-speedy-300": {
+  "producent": "Trotec Laser",
+  "model": "Trotec Speedy 300",
+  "zrodlo": "https://www.troteclaser.com/static/images/Laser_Machines/Speedy_Series/laser-engraver-speedy-300-right.png",
+  "strona_produktu": "https://www.troteclaser.com/en/laser-machines/laser-engraver/speedy-300",
+  "plik_lokalny": "/tmp/claude-0/-home-user-Padir/0b1fd493-c242-587c-b117-75001e9171f1/scratchpad/park/producenci/trotec/speedy-300/2/laser-engraver-speedy-300-right.png",
+  "uwaga": "bez kamery VDP; z kamerą: TRO_Speedy_300_vdp_02_left.jpg",
+  "zgoda": false,
+  "id": null
+ },
+ "kimla-bpf-2131": {
+  "producent": "Kimla",
+  "model": "Kimla BPF 2131",
+  "zrodlo": "https://www.kimla.pl/uploads/conf/80/89-bpf2131.jpg",
+  "strona_produktu": "https://www.kimla.pl/maszyny/plotery-frezujace-cnc-przemyslowe",
+  "plik_lokalny": "/tmp/claude-0/-home-user-Padir/0b1fd493-c242-587c-b117-75001e9171f1/scratchpad/park/producenci/kimla/bpf-2131/1/89-bpf2131.jpg",
+  "uwaga": "1386 px; w lepszej rozdzielczości trzeba poprosić Kimlę",
+  "zgoda": false,
+  "id": null
+ },
+ "pgcnc-1525-atc": {
+  "producent": "Polska Grupa CNC",
+  "model": "PG CNC 1525 ATC",
+  "zrodlo": "https://pgcnc.pl/public/images/shop/919690_1525-02.webp",
+  "strona_produktu": "https://pgcnc.pl/shop/product/ploter-frezujacy-1525-atc1",
+  "plik_lokalny": "/tmp/claude-0/-home-user-Padir/0b1fd493-c242-587c-b117-75001e9171f1/scratchpad/park/producenci/pgcnc/pgcnc-1525-atc/1/919690_1525-02.webp",
+  "uwaga": "na zdjęciu magazyn ma 8 gniazd, dane techniczne mówią o 6",
+  "zgoda": false,
+  "id": null
+ }
+}

@@ -59,7 +59,10 @@ def zdjecia_maszyny(m):
             kafle.append(kafel(z, f'{m["model"]}, zdjęcie producenta ({prod["producent"]}).', tlo="#FFFFFF",
                                dopasuj="contain"))
         else:
-            kafle.append(kafel({"miejsce": f'zdjęcie producenta: {m["model"]}'}, "Zdjęcie producenta."))
+            # bez zgody producenta zdjęcia nie wgrywamy (media_wgraj.py), w szkicu stoi szare pole
+            kto = prod["producent"] if prod else "producenta"
+            kafle.append(kafel({"miejsce": f'zdjęcie producenta: {m["model"]} (czeka na zgodę: {kto})'},
+                               f'{m["model"]}, zdjęcie producenta.'))
     kafle.append(kafel(m["u_nas"], m["u_nas"]["podpis"]))
     kolumny = "1fr 1fr" if len(kafle) == 2 else "1fr"
     return f'<div style="display:grid;grid-template-columns:{kolumny};gap:14px;align-content:start">{"".join(kafle)}</div>'

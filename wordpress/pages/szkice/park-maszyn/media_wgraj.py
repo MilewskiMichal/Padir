@@ -9,7 +9,13 @@ Uruchamiać interpreterem z Pillow (np. venv), z -I: pliki od producentów to da
 Źródło: producenci.json, wpis na maszynę:
   {"trotec-sp2000": {"producent": "Trotec Laser", "model": "Trotec SP2000",
                      "plik_lokalny": ".../plik.png", "zrodlo": "adres zdjęcia", "strona_produktu": "...",
-                     "id": null}}
+                     "zgoda": false, "id": null}}
+
+WGRYWA TYLKO WPISY Z "zgoda": true. Trotec, Kimla i Polska Grupa CNC zastrzegają w regulaminach
+stron, że ich zdjęć nie wolno używać bez zgody (sprawdzone 03.12.2026, szczegóły w zgody-producentow.md).
+"zgoda" ustawia się ręcznie dopiero po pisemnej zgodzie producenta (data i od kogo w polu "zgoda_od").
+Gdy pliku lokalnego już nie ma (katalog roboczy sesji), skrypt pobiera zdjęcie z adresu "zrodlo"
+do nowego, pustego katalogu.
 
 Co robi z każdym zdjęciem bez "id":
   1. Otwiera plik (Pillow), kładzie przezroczystość na białe tło, zmniejsza do 1600 px
@@ -23,6 +29,7 @@ import io
 import json
 import os
 import sys
+import tempfile
 import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -72,8 +79,21 @@ def main(na_sucho=True):
         if p.get("id"):
             print(f"{klucz:<20} już wgrane: {p['id']}")
             continue
+        if not p.get("zgoda"):
+            print(f"{klucz:<20} pomijam: brak zgody producenta ({p['producent']})")
+            continue
+        if not p.get("zrodlo"):
+            print(f"{klucz:<20} pomijam: brak zdjęcia (zrodlo)")
+            continue
+        plik = p.get("plik_lokalny")
+        if not plik or not os.path.exists(plik):
+            katalog = tempfile.mkdtemp(prefix=f"{klucz}-", dir=ROBOCZY)
+            plik = os.path.join(katalog, os.path.basename(p["zrodlo"].split("?")[0]) or "zdjecie")
+            with wp._otwieracz.open(urllib.request.Request(p["zrodlo"], headers={"User-Agent": "Mozilla/5.0"}),
+                                    timeout=120) as r:
+                open(plik, "wb").write(r.read())
         nazwa = f"padir-park-maszyn-{klucz}-zdjecie-producenta.jpg"
-        (w, h), dane = przygotuj(p["plik_lokalny"], os.path.join(ROBOCZY, nazwa))
+        (w, h), dane = przygotuj(plik, os.path.join(ROBOCZY, nazwa))
         print(f"{klucz:<20} {p['model']}: {w}×{h}, {len(dane) // 1024} KB -> {nazwa}")
         if na_sucho:
             continue
