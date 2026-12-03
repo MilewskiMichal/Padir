@@ -44,6 +44,9 @@ STRONY = {
     # z rozmowy z 18.11.2026, szare pola to miejsca na zdjecia
     "case-sruba": {"slug": "sruba-zablokowana-klejem",
                    "tytul": "Urwana śrubka w broni za kilkadziesiąt tysięcy (szkic do akceptacji)", "pdz": True, "rodzic": 2487},
+    # nowa strona (03.12.2026): zdjęcia maszyn od producentów i szare pola na zdjęcia z hali;
+    # treść w park-maszyn/tresc.json, strona.html składa park-maszyn/zbuduj.py
+    "park-maszyn": {"slug": "park-maszyn", "tytul": "Park maszyn (szkic do akceptacji)"},
 }
 PRODUKCYJNE = {456, 1011, 1019, 1397, 2264, 2283}
 SZABLON = "page-no-title"

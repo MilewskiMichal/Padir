@@ -1,0 +1,173 @@
+{
+ "slug": "park-maszyn",
+ "tytul": "Park maszyn",
+ "yoast": {
+  "focuskw": "park maszyn",
+  "title": "Park maszyn: lasery Trotec i frezarki CNC | Padir Warszawa",
+  "metadesc": "Pięć laserów CO₂ Trotec, laser fiber do metalu i dwie frezarki CNC w jednej hali w Warszawie. Zobacz, co ten sprzęt zmienia w Twoim zamówieniu."
+ },
+ "hero": {
+  "nadtytul": "Park maszyn",
+  "h1": "Park maszyn: lasery i frezarki CNC w jednej hali",
+  "lead": "Twoje zlecenie trafia na maszynę, która zrobi je najlepiej.",
+  "opis": "W hali na Matuszewskiej pracuje pięć laserów CO₂ Trotec, laser fiber do metalu i dwie frezarki CNC. Wysyłasz projekt, a my dobieramy technologię i maszynę do formatu, materiału i terminu.",
+  "cta": "Wyceń projekt",
+  "cta2": "Zobacz maszyny",
+  "zdjecie": {"id": 2506, "alt": "Laser Trotec SP2000 w hali Padiru podczas cięcia tkaniny na elewację Zamku Sułkowskich", "proporcje": "4 / 5"},
+  "liczby": [
+   {"liczba": "5", "opis": "laserów CO₂ Trotec"},
+   {"liczba": "2", "opis": "frezarki CNC z automatyczną wymianą narzędzi"},
+   {"liczba": "2510 × 1680 mm", "opis": "największe pole robocze lasera"},
+   {"liczba": "2000 × 3000 mm", "opis": "płyta frezowana w całości"}
+  ]
+ },
+ "korzysci": {
+  "nad": "Co zyskujesz",
+  "h2": "Co Ci daje nasz park maszyn",
+  "wstep": "Liczba maszyn i ich formaty przekładają się wprost na Twoje zamówienie: na rozmiar, termin i to, czy kolejna partia wyjdzie jak pierwsza.",
+  "karty": [
+   {"h3": "Duże elementy bez łączenia", "p": "Laserem tniemy arkusze do 2510 × 1680 mm, a frezujemy płyty do 2000 × 3000 mm. Ścianka targowa, kaseton albo duży panel wychodzą z jednego kawałka, bez widocznych styków."},
+   {"h3": "Seria nie blokuje pojedynczej sztuki", "p": "Mamy pięć laserów i dwie frezarki. Kiedy jedna maszyna długo tnie dużą serię, Twoja tabliczka albo prezent idą na innej i nie czekają w kolejce."},
+   {"h3": "Jeden wykonawca zamiast kilku", "p": "Cięcie, grawer, znakowanie metalu i frezowanie robimy pod jednym dachem. Nie szukasz osobnych firm i nie wozisz elementów z jednego zakładu do drugiego."},
+   {"h3": "Maszyna dobrana do detalu", "p": "Drobny tekst grawerujemy na innym laserze niż płytę na ściankę. Mały detal wychodzi ostry, a duży arkusz trafia na stół, na którym mieści się w całości."},
+   {"h3": "Dokładność do 0,1 mm", "p": "Plamka lasera ma 120 µm, a tolerancja cięcia sięga 0,1 mm. Części do złożenia pasują do siebie, a cienkie linie w logo się nie zlewają."},
+   {"h3": "Kolejna partia jak pierwsza", "p": "Plik i ustawienia maszyny z Twojego zlecenia zostają u nas. Gdy wrócisz po kolejną partię, nawet po długim czasie, dostaniesz ten sam efekt."}
+  ]
+ },
+ "lasery": {
+  "nad": "Lasery CO₂",
+  "h2": "Pięć laserów Trotec",
+  "wstep": "Wszystkie nasze lasery CO₂ są marki Trotec. Różnią się polem roboczym, mocą i tym, w czym są najmocniejsze, dlatego każdy projekt idzie na ten, który najlepiej pasuje do formatu i materiału.",
+  "maszyny": [
+   {
+    "znacznik": "Wielki format",
+    "model": "Trotec SP2000",
+    "opis": "Nasz największy laser. Mieści na stole całe arkusze płyt, plexi i długie pasy tkaniny.",
+    "parametry": [["Pole robocze", "2510 × 1680 mm"], ["Moc CO₂", "180-500 W"], ["Dostęp do stołu", "z 4 stron"]],
+    "korzysci": [
+     "Ścianki, panele i duże litery wycinamy z jednego arkusza, bez dzielenia projektu na części.",
+     "Na dużym stole mieści się wiele elementów naraz, więc seria schodzi w mniejszej liczbie przebiegów.",
+     "Na tym laserze przez trzy tygodnie cięliśmy tkaninę na elewację Zamku Sułkowskich. <a href=\"/case-study/zamek-sulkowskich/\">Zobacz, jak powstawała</a>."
+    ],
+    "producent": "trotec-sp2000",
+    "u_nas": {"id": 2535, "alt": "Operator Padiru przy laserze Trotec SP2000, na stole złota tkanina w trakcie cięcia", "podpis": "SP2000 u nas, przy zleceniu dla Zamku Sułkowskich."}
+   },
+   {
+    "znacznik": "Długie i grube elementy",
+    "model": "Trotec SP500",
+    "opis": "Laser na duże arkusze, który przepuszcza materiał na wylot przez otwierany przód i tył.",
+    "parametry": [["Pole robocze", "1245 × 710 mm"], ["Moc CO₂", "60-200 W"], ["Wysokość materiału", "do 112 mm"], ["Tryb", "pass-through"]],
+    "korzysci": [
+     "Listwę, pas albo długą tabliczkę przesuwamy przez maszynę, więc element nie musi mieścić się w polu roboczym.",
+     "Grawerujemy też grubsze rzeczy, na przykład pudełka i bloki do 112 mm wysokości."
+    ],
+    "producent": "trotec-sp500",
+    "u_nas": {"miejsce": "Trotec SP500 w naszej hali", "podpis": "SP500 u nas."}
+   },
+   {
+    "znacznik": "Cięcie i grawer",
+    "model": "Trotec Q500",
+    "opis": "Laser, który w jednym przebiegu wycina kształt i graweruje na nim drobny tekst.",
+    "parametry": [["Pole robocze", "1300 × 900 mm"], ["Moc CO₂", "60-120 W"], ["Najmniejszy grawerowany tekst", "4 pt"]],
+    "korzysci": [
+     "Kształt i opis powstają w jednym ustawieniu, więc napis trafia dokładnie tam, gdzie ma być na elemencie.",
+     "Tekst wielkości 4 punktów nadal da się przeczytać, co przydaje się przy opisach paneli, skalach i drobnych oznaczeniach."
+    ],
+    "producent": "trotec-q500",
+    "u_nas": {"miejsce": "Trotec Q500 w naszej hali", "podpis": "Q500 u nas."}
+   },
+   {
+    "znacznik": "Szybki grawer",
+    "model": "Trotec Speedy 360",
+    "opis": "Grawer średniego formatu na serie, w których liczy się tempo.",
+    "parametry": [["Pole robocze", "813 × 508 mm"], ["Moc CO₂", "60-120 W"], ["Prędkość graweru", "do 3,55 m/s"]],
+    "korzysci": [
+     "Logo na dużej serii firmowych upominków powstaje szybciej, więc krócej czekasz na całą partię.",
+     "Na stole układamy wiele drobnych przedmiotów naraz i grawerujemy je w jednym cyklu."
+    ],
+    "producent": "trotec-speedy-360",
+    "u_nas": {"miejsce": "Trotec Speedy 360 w naszej hali", "podpis": "Speedy 360 u nas."}
+   },
+   {
+    "znacznik": "Detal i personalizacja",
+    "model": "Trotec Speedy 300",
+    "opis": "Mniejszy laser do precyzyjnego graweru na pojedynczych rzeczach.",
+    "parametry": [["Pole robocze", "726 × 432 mm"], ["Moc CO₂", "25-120 W"], ["Wysokość przedmiotu", "do 200 mm"]],
+    "korzysci": [
+     "Imię na prezencie albo dedykację na ramce robimy tutaj, bez zajmowania dużych maszyn, więc pojedyncza sztuka nie czeka na koniec serii.",
+     "Mieszczą się tu także wyższe przedmioty, do 200 mm. Pomysły znajdziesz na stronie o <a href=\"/grawerowanie-laserowe/prezenty/\">prezentach z grawerem</a>."
+    ],
+    "producent": "trotec-speedy-300",
+    "u_nas": {"miejsce": "Trotec Speedy 300 w naszej hali", "podpis": "Speedy 300 u nas."}
+   }
+  ]
+ },
+ "fiber": {
+  "nad": "Metal",
+  "h2": "Laser fiber do metalu",
+  "wstep": "Laser CO₂ słabo radzi sobie z gołym metalem. Do stali, aluminium i mosiądzu mamy osobny laser fiber.",
+  "maszyna": {
+   "znacznik": "Znakowanie metalu",
+   "model": "Laser fiber",
+   "opis": "Trwałe oznaczenia na częściach, narzędziach, tabliczkach i upominkach z metalu.",
+   "parametry": [["Materiały", "stal, aluminium, mosiądz"], ["Oznaczenia", "tekst, logo, numery, kody QR i Data Matrix"]],
+   "korzysci": [
+     "Numer seryjny, logo albo kod zostają w metalu na stałe. Nie ma tu farby, która się zetrze, ani naklejki, która odpadnie.",
+     "Zobacz przykłady: <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-noze/\">noże</a>, <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kubki-i-butelki-termiczne/\">kubki termiczne</a>, <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/\">tabliczki znamionowe</a> i <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/\">kody QR i Data Matrix</a>."
+   ],
+   "u_nas": {"miejsce": "laser fiber w naszej hali", "podpis": "Laser fiber u nas."}
+  }
+ },
+ "frezarki": {
+  "nad": "Frezarki CNC",
+  "h2": "Dwie frezarki CNC",
+  "wstep": "Gdy materiał jest za gruby dla lasera albo kształt ma iść w głąb, projekt przejmują frezarki. Więcej o tej usłudze piszemy na stronie <a href=\"/frezowanie-cnc/\">frezowanie CNC</a>.",
+  "maszyny": [
+   {
+    "znacznik": "Duże płyty",
+    "model": "Kimla BPF 2131",
+    "opis": "Frezarka do całych płyt i dużych elementów.",
+    "parametry": [["Zakres ruchu X × Y", "2100 × 3100 mm"], ["Oś Z", "300 mm"], ["Wymiana narzędzi", "automatyczna"], ["Stół", "próżniowy"]],
+    "korzysci": [
+     "Płytę do 2000 × 3000 mm frezujemy w całości, więc duży napis przestrzenny albo front meblowy nie ma łączeń.",
+     "Maszyna sama zmienia frezy, więc otwory, kieszenie i obrys powstają w jednym zamocowaniu i pasują do siebie co do milimetra.",
+     "Stół próżniowy trzyma płytę bez śrub i docisków, więc na elemencie nie zostają ślady mocowania."
+    ],
+    "producent": "kimla-bpf-2131",
+    "u_nas": {"miejsce": "Kimla BPF 2131 w naszej hali", "podpis": "Kimla u nas."}
+   },
+   {
+    "znacznik": "Mniejsze formaty i serie",
+    "model": "PG CNC 1525 ATC",
+    "opis": "Druga frezarka z magazynem narzędzi.",
+    "parametry": [["Pole robocze", "1500 × 2500 mm"], ["Oś Z", "300 mm"], ["Magazyn narzędzi", "6 × ISO30"], ["Stół", "podciśnieniowy"]],
+    "korzysci": [
+     "Mniejsze elementy i serie frezujemy tutaj, równolegle z dużymi płytami na Kimli, więc zlecenia nie stoją jedno za drugim.",
+     "Sześć narzędzi w magazynie zwykle wystarcza, żeby zrobić detal od początku do końca bez przerw."
+    ],
+    "producent": "pgcnc-1525-atc",
+    "u_nas": {"miejsce": "PG CNC 1525 ATC w naszej hali", "podpis": "PG CNC u nas."}
+   }
+  ]
+ },
+ "kroki": {
+  "nad": "Jak to działa",
+  "h2": "Jak dobieramy maszynę do Twojego projektu",
+  "lista": [
+   {"h3": "Przysyłasz projekt", "p": "Plik, szkic albo zdjęcie. Dopisz materiał, wymiary elementu i liczbę sztuk."},
+   {"h3": "Wybieramy technologię", "p": "Patrzymy na format, materiał i detal i decydujemy, czy to praca dla lasera CO₂, lasera fiber czy frezarki. W wycenie dostajesz cenę i termin."},
+   {"h3": "Próba, potem seria", "p": "Przy serii najpierw powstaje jedna sztuka do Twojej akceptacji. Ustawienia zapisujemy, żeby kolejne partie wyszły tak samo."}
+  ]
+ },
+ "faq_o": "park maszyn",
+ "faq": [
+  {"q": "Jak duży element zrobicie w jednym kawałku?", "a": "Laserem obrabiamy arkusze do 2510 × 1680 mm, a frezarką płyty do 2000 × 3000 mm. Projekt większy od stołu dzielimy na części, które łączy się po obróbce."},
+  {"q": "Czy sam wybieram maszynę do zlecenia?", "a": "Nie musisz. Opisz, co ma powstać, a my dobierzemy technologię i maszynę. Jeśli masz własne wymagania, na przykład co do krawędzi albo głębokości graweru, napisz o nich w zapytaniu."},
+  {"q": "Czy na dużej maszynie zrobicie jedną sztukę?", "a": "Tak. Pojedyncza tabliczka albo prezent to u nas zwykłe zlecenie, trafia po prostu na maszynę dobraną do swojego rozmiaru. Najniższa wartość zamówienia wynosi 100 zł."},
+  {"q": "Jak szybko dostanę gotowe zamówienie?", "a": "Termin podajemy w wycenie, bo zależy od materiału, liczby sztuk i obłożenia maszyn. Pilny grawer zrobimy za dopłatą: w ciągu 2 dni, a czasem od ręki."}
+ ],
+ "kontakt": {
+  "h2": "Masz projekt i nie wiesz, na czym powstanie?",
+  "p": "Opisz, co chcesz zrobić, z jakiego materiału i w ilu sztukach. Sami dobierzemy maszynę, a w wycenie podamy cenę i termin."
+ }
+}
