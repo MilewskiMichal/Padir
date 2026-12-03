@@ -4,13 +4,13 @@
  "yoast": {
   "focuskw": "park maszyn",
   "title": "Park maszyn: lasery Trotec i frezarki CNC | Padir Warszawa",
-  "metadesc": "Pięć laserów CO₂ Trotec, laser fiber do metalu i dwie frezarki CNC w jednej hali w Warszawie. Zobacz, co ten sprzęt zmienia w Twoim zamówieniu."
+  "metadesc": "Pięć laserów CO₂ Trotec, laser fiber i dwie frezarki CNC pod jednym dachem w Warszawie. Duże elementy bez łączenia i kolejne partie jak pierwsza."
  },
  "hero": {
   "nadtytul": "Park maszyn",
   "h1": "Park maszyn: lasery i frezarki CNC w jednej hali",
   "lead": "Twoje zlecenie trafia na maszynę, która zrobi je najlepiej.",
-  "opis": "W hali na Matuszewskiej pracuje pięć laserów CO₂ Trotec, laser fiber do metalu i dwie frezarki CNC. Wysyłasz projekt, a my dobieramy technologię i maszynę do formatu, materiału i terminu.",
+  "opis": "W hali na Matuszewskiej pracuje pięć laserów CO₂ Trotec, laser fiber do metalu i dwie frezarki CNC. Dzięki temu duży panel wytniemy w jednym kawałku, a cięcie, grawer i frezowanie zamówisz u jednego wykonawcy.",
   "cta": "Wyceń projekt",
   "cta2": "Zobacz maszyny",
   "zdjecie": {
@@ -40,15 +40,15 @@
  "korzysci": {
   "nad": "Co zyskujesz",
   "h2": "Co Ci daje nasz park maszyn",
-  "wstep": "Liczba maszyn i ich formaty przekładają się wprost na Twoje zamówienie: na rozmiar, termin i to, czy kolejna partia wyjdzie jak pierwsza.",
+  "wstep": "Od liczby maszyn i wielkości ich stołów zależy, jak duży element zrobimy bez łączenia i ile poczekasz na zamówienie.",
   "karty": [
    {
     "h3": "Duże elementy bez łączenia",
-    "p": "Laserem tniemy arkusze do 2510 × 1680 mm, a frezujemy płyty do 2000 × 3000 mm. Ścianka targowa, kaseton albo duży panel wychodzą z jednego kawałka, bez widocznych styków."
+    "p": "Laserem tniemy arkusze do 2510 × 1680 mm, a frezujemy płyty do 2000 × 3000 mm. Panel, tablica albo napis w tym formacie wychodzą z jednego kawałka, bez widocznych styków."
    },
    {
-    "h3": "Seria nie blokuje pojedynczej sztuki",
-    "p": "Mamy pięć laserów i dwie frezarki. Kiedy jedna maszyna długo tnie dużą serię, Twoja tabliczka albo prezent idą na innej i nie czekają w kolejce."
+    "h3": "Seria i pojedyncza sztuka w tym samym czasie",
+    "p": "Maszyn jest kilka, więc duży nakład i pojedyncze zlecenie mogą iść równolegle na różnych stanowiskach. Dokładny termin podajemy w wycenie."
    },
    {
     "h3": "Jeden wykonawca zamiast kilku",
@@ -56,27 +56,27 @@
    },
    {
     "h3": "Maszyna dobrana do detalu",
-    "p": "Drobny tekst grawerujemy na innym laserze niż płytę na ściankę. Mały detal wychodzi ostry, a duży arkusz trafia na stół, na którym mieści się w całości."
+    "p": "Drobny tekst grawerujemy na innym laserze niż ten, na którym tniemy duże płyty. Detal wychodzi ostry, a duży arkusz mieści się na stole w całości."
    },
    {
-    "h3": "Dokładność do 0,1 mm",
+    "h3": "Laser tnie z dokładnością do 0,1 mm",
     "p": "Plamka lasera ma 120 µm, a tolerancja cięcia sięga 0,1 mm. Części do złożenia pasują do siebie, a cienkie linie w logo się nie zlewają."
    },
    {
     "h3": "Kolejna partia jak pierwsza",
-    "p": "Plik i ustawienia maszyny z Twojego zlecenia zostają u nas. Gdy wrócisz po kolejną partię, nawet po długim czasie, dostaniesz ten sam efekt."
+    "p": "Plik i ustawienia maszyny z Twojego zlecenia zostają u nas. Przy kolejnej partii, nawet po roku, zaczynamy od nich, więc efekt zgadza się z pierwszą. Wyjątkiem jest drewno, bo odcień graweru zależy od słojów."
    }
   ]
  },
  "lasery": {
   "nad": "Lasery CO₂",
   "h2": "Pięć laserów Trotec",
-  "wstep": "Wszystkie nasze lasery CO₂ są marki Trotec. Różnią się polem roboczym, mocą i tym, w czym są najmocniejsze, dlatego każdy projekt idzie na ten, który najlepiej pasuje do formatu i materiału.",
+  "wstep": "Pięć naszych laserów CO₂ to maszyny Trotec o różnych polach roboczych. Na największym tniemy duże arkusze, a na najmniejszym grawerujemy pojedyncze prezenty.",
   "maszyny": [
    {
     "znacznik": "Wielki format",
     "model": "Trotec SP2000",
-    "opis": "Nasz największy laser. Mieści na stole całe arkusze płyt, plexi i długie pasy tkaniny.",
+    "opis": "Nasz największy laser. Na stole mieści się arkusz do 2510 × 1680 mm, a długie pasy tkaniny przesuwamy przez maszynę podczas cięcia.",
     "parametry": [
      [
       "Pole robocze",
@@ -92,7 +92,7 @@
      ]
     ],
     "korzysci": [
-     "Ścianki, panele i duże litery wycinamy z jednego arkusza, bez dzielenia projektu na części.",
+     "Panele i duże litery do 2510 × 1680 mm wycinamy z jednego arkusza, bez dzielenia projektu na części.",
      "Na dużym stole mieści się wiele elementów naraz, więc seria schodzi w mniejszej liczbie przebiegów.",
      "Na tym laserze przez trzy tygodnie cięliśmy tkaninę na elewację Zamku Sułkowskich. <a href=\"/case-study/zamek-sulkowskich/\">Zobacz, jak powstawała</a>."
     ],
@@ -106,7 +106,7 @@
    {
     "znacznik": "Duże arkusze i długie elementy",
     "model": "Trotec SP500",
-    "opis": "Laser na duże arkusze, który może przepuścić materiał na wylot przez otwierany przód i tył.",
+    "opis": "Laser na duże arkusze z trybem przelotowym: długi materiał przechodzi przez maszynę na wylot.",
     "parametry": [
      [
       "Pole robocze",
@@ -114,12 +114,12 @@
      ],
      [
       "Tryb",
-      "pass-through"
+      "przelotowy (pass-through)"
      ]
     ],
     "korzysci": [
-     "Listwę, pas albo długą tabliczkę przesuwamy przez maszynę, więc element nie musi mieścić się w polu roboczym.",
-     "Arkusz szerszy niż metr mieści się w całości, więc tablice i większe elementy ze sklejki czy plexi wycinamy bez łączenia."
+     "Listwę, pas albo długą tabliczkę przesuwamy przez maszynę, więc element może być dłuższy niż pole robocze.",
+     "Tablice i elementy ze sklejki czy plexi do 1245 × 710 mm wycinamy tu w całości."
     ],
     "producent": "trotec-sp500",
     "u_nas": {
@@ -130,7 +130,7 @@
    {
     "znacznik": "Cięcie i grawer",
     "model": "Trotec Q500",
-    "opis": "Laser, który w jednym przebiegu wycina kształt i graweruje na nim drobny tekst.",
+    "opis": "Laser, który na jednym stole wycina kształt i graweruje na nim drobny tekst.",
     "parametry": [
      [
       "Pole robocze",
@@ -142,7 +142,7 @@
      ]
     ],
     "korzysci": [
-     "Kształt i opis powstają w jednym ustawieniu, więc napis trafia dokładnie tam, gdzie ma być na elemencie.",
+     "Napis trafia dokładnie tam, gdzie ma być, bo elementu nie przekładamy między cięciem a grawerem.",
      "Tekst wielkości 4 punktów nadal da się przeczytać, co przydaje się przy opisach paneli, skalach i drobnych oznaczeniach."
     ],
     "producent": "trotec-q500",
@@ -163,15 +163,10 @@
      [
       "Moc CO₂",
       "60-120 W"
-     ],
-     [
-      "Prędkość graweru",
-      "do 4,32 m/s"
      ]
     ],
     "korzysci": [
-     "Logo na dużej serii firmowych upominków powstaje szybciej, więc krócej czekasz na całą partię.",
-     "Na stole układamy wiele drobnych przedmiotów naraz i grawerujemy je w jednym cyklu."
+     "Na stole układamy wiele drobnych upominków naraz i grawerujemy je szybko, więc na całą partię z logo czekasz krócej."
     ],
     "producent": "trotec-speedy-360",
     "u_nas": {
@@ -194,7 +189,7 @@
      ]
     ],
     "korzysci": [
-     "Imię na prezencie albo dedykację na ramce robimy tutaj, bez zajmowania dużych maszyn, więc pojedyncza sztuka nie czeka na koniec serii.",
+     "Imię na prezencie albo dedykację na ramce grawerujemy na tym laserze, bez zajmowania dużych maszyn.",
      "Mieszczą się tu także wyższe przedmioty, do 200 mm. Pomysły znajdziesz na stronie o <a href=\"/grawerowanie-laserowe/prezenty/\">prezentach z grawerem</a>."
     ],
     "producent": "trotec-speedy-300",
@@ -208,7 +203,7 @@
  "fiber": {
   "nad": "Metal",
   "h2": "Laser fiber do metalu",
-  "wstep": "Laser CO₂ słabo radzi sobie z gołym metalem. Do stali, aluminium i mosiądzu mamy osobny laser fiber.",
+  "wstep": "Laser CO₂ słabo radzi sobie z gołym metalem. Do stali, aluminium i mosiądzu używamy lasera fiber.",
   "maszyna": {
    "znacznik": "Znakowanie metalu",
    "model": "Laser fiber",
@@ -225,7 +220,7 @@
    ],
    "korzysci": [
     "Numer seryjny, logo albo kod zostają w metalu na stałe. Nie ma tu farby, która się zetrze, ani naklejki, która odpadnie.",
-    "Zobacz przykłady: <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-noze/\">noże</a>, <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kubki-i-butelki-termiczne/\">kubki termiczne</a>, <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/\">tabliczki znamionowe</a> i <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/\">kody QR i Data Matrix</a>."
+    "Zobacz przykłady: <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-noze/\">noże</a>, <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kubki-i-butelki-termiczne/\">kubki termiczne</a>, <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-tabliczki-znamionowe/\">tabliczki znamionowe</a> oraz <a href=\"/grawerowanie-laserowe/przedmioty/grawerowane-kody-qr-i-data-matrix/\">kody QR i Data Matrix</a>."
    ],
    "u_nas": {
     "miejsce": "laser fiber w naszej hali",
@@ -236,7 +231,7 @@
  "frezarki": {
   "nad": "Frezarki CNC",
   "h2": "Dwie frezarki CNC",
-  "wstep": "Gdy materiał jest za gruby dla lasera albo kształt ma iść w głąb, projekt przejmują frezarki. Więcej o tej usłudze piszemy na stronie <a href=\"/frezowanie-cnc/\">frezowanie CNC</a>.",
+  "wstep": "Gdy materiał jest za gruby dla lasera albo kształt ma iść w głąb, projekt przejmują frezarki. Więcej o tej usłudze przeczytasz na stronie o <a href=\"/frezowanie-cnc/\">frezowaniu CNC</a>.",
   "maszyny": [
    {
     "znacznik": "Duże płyty",
@@ -254,7 +249,7 @@
     ],
     "korzysci": [
      "Płytę do 2000 × 3000 mm frezujemy w całości, więc duży napis przestrzenny albo front meblowy nie ma łączeń.",
-     "Frez radzi sobie z grubymi płytami i kształtami w głąb, których laser nie wykona, na przykład z rowkami, fazami i wybraniami."
+     "Rowki, fazy i wybrania, których laser nie zrobi, frezujemy także w grubych płytach."
     ],
     "producent": "kimla-bpf-2131",
     "u_nas": {
@@ -263,7 +258,7 @@
     }
    },
    {
-    "znacznik": "Mniejsze formaty i serie",
+    "znacznik": "Automatyczna wymiana narzędzi",
     "model": "PG CNC 1525 ATC",
     "opis": "Druga frezarka, z magazynem narzędzi i automatyczną ich wymianą.",
     "parametry": [
@@ -285,9 +280,8 @@
      ]
     ],
     "korzysci": [
-     "Maszyna sama zmienia frezy z magazynu, więc otwory, kieszenie i obrys powstają w jednym zamocowaniu i pasują do siebie.",
-     "Stół podciśnieniowy trzyma płytę bez śrub i docisków, więc na elemencie nie zostają ślady mocowania.",
-     "Mniejsze formaty i serie mogą iść tutaj, a Kimla zostaje wolna dla płyt na cały format."
+     "Otwory, kieszenie i obrys powstają bez przekładania płyty, bo maszyna sama zmienia frezy. Dzięki temu pasują do siebie.",
+     "Stół podciśnieniowy trzyma płytę bez śrub i docisków, więc na elemencie nie zostają ślady mocowania."
     ],
     "producent": "pgcnc-1525-atc",
     "u_nas": {
@@ -307,7 +301,7 @@
    },
    {
     "h3": "Wybieramy technologię",
-    "p": "Patrzymy na format, materiał i detal i decydujemy, czy to praca dla lasera CO₂, lasera fiber czy frezarki. W wycenie dostajesz cenę i termin."
+    "p": "Patrzymy na format, materiał i detal, a potem decydujemy, czy to praca dla lasera CO₂, lasera fiber czy frezarki. W wycenie dostajesz cenę i termin."
    },
    {
     "h3": "Próba, potem seria",
@@ -319,15 +313,15 @@
  "faq": [
   {
    "q": "Jak duży element zrobicie w jednym kawałku?",
-   "a": "Laserem obrabiamy arkusze do 2510 × 1680 mm, a frezarką płyty do 2000 × 3000 mm. Projekt większy od stołu dzielimy na części, które łączy się po obróbce."
+   "a": "Laserem obrabiamy arkusze do 2510 × 1680 mm, a frezarką płyty do 2000 × 3000 mm. Tkanina i listwy mogą być dłuższe od stołu, bo przesuwamy je przez maszynę. Sztywny projekt większy od stołu dzielimy na części, które łączy się po obróbce."
   },
   {
-   "q": "Czy sam wybieram maszynę do zlecenia?",
-   "a": "Nie musisz. Opisz, co ma powstać, a my dobierzemy technologię i maszynę. Jeśli masz własne wymagania, na przykład co do krawędzi albo głębokości graweru, napisz o nich w zapytaniu."
+   "q": "Czy muszę sam wybrać maszynę?",
+   "a": "Nie. Wystarczy, że napiszesz, co ma powstać, a technologię i maszynę wybierzemy za Ciebie. Jeśli masz własne wymagania, na przykład co do krawędzi albo głębokości graweru, dopisz je w zapytaniu."
   },
   {
-   "q": "Czy na dużej maszynie zrobicie jedną sztukę?",
-   "a": "Tak. Pojedyncza tabliczka albo prezent to u nas zwykłe zlecenie, trafia po prostu na maszynę dobraną do swojego rozmiaru. Najniższa wartość zamówienia wynosi 100 zł."
+   "q": "Czy weźmiecie zlecenie na jedną sztukę?",
+   "a": "Tak. Pojedyncza tabliczka albo prezent to u nas zwykłe zlecenie i trafia na maszynę dobraną do rozmiaru. Najniższa wartość zamówienia wynosi 100 zł."
   },
   {
    "q": "Jak szybko dostanę gotowe zamówienie?",

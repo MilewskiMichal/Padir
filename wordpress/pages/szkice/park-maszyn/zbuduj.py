@@ -61,11 +61,12 @@ def zdjecia_maszyny(m):
         else:
             # bez zgody producenta zdjęcia nie wgrywamy (media_wgraj.py), w szkicu stoi szare pole
             kto = prod["producent"] if prod else "producenta"
-            kafle.append(kafel({"miejsce": f'zdjęcie producenta: {m["model"]} (czeka na zgodę: {kto})'},
+            kafle.append(kafel({"miejsce": f'{m["model"]} od producenta (czeka na zgodę: {kto})'},
                                f'{m["model"]}, zdjęcie producenta.'))
     kafle.append(kafel(m["u_nas"], m["u_nas"]["podpis"]))
-    kolumny = "1fr 1fr" if len(kafle) == 2 else "1fr"
-    return f'<div style="display:grid;grid-template-columns:{kolumny};gap:14px;align-content:start">{"".join(kafle)}</div>'
+    # dwa kafle obok siebie, a na wąskim ekranie jeden pod drugim, żeby zdjęcia nie były za małe
+    return (f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;'
+            f'align-content:start">{"".join(kafle)}</div>')
 
 
 def blok_maszyny(m, odwroc=False):
@@ -97,7 +98,7 @@ def blok_maszyny(m, odwroc=False):
 def hero(d):
     h = d["hero"]
     liczby = "".join(
-        f'<div><div style="font:800 clamp(22px,2.6vw,28px)/1.1 Poppins,sans-serif;color:{GRANAT};white-space:nowrap">{x["liczba"]}</div>'
+        f'<div style="min-width:0"><div style="font:800 clamp(18px,2vw,25px)/1.1 Poppins,sans-serif;color:{GRANAT};white-space:nowrap">{x["liczba"]}</div>'
         f'<p style="font:300 13.5px/1.45 Poppins,sans-serif;color:{SZARY};margin:6px 0 0">{x["opis"]}</p></div>'
         for x in h["liczby"])
     z = h["zdjecie"]
@@ -112,7 +113,7 @@ def hero(d):
         <a href="#kontakt" style="position:relative;display:inline-block;padding:17px 44px 19px 22px;font:800 17px/1 Poppins,sans-serif;color:{TEKST};text-decoration:none;border-left:7px solid {TEKST};border-bottom:7px solid {TEKST};border-bottom-left-radius:24px">{h["cta"]}</a>
         <a href="#lasery" style="position:relative;display:inline-block;padding:17px 22px 19px 44px;font:800 17px/1 Poppins,sans-serif;color:{GRANAT};text-decoration:none;border-right:7px solid {GRANAT};border-bottom:7px solid {GRANAT};border-bottom-right-radius:24px">{h["cta2"]}</a>
       </div>
-      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:24px 28px;border-top:1px solid #E1E2E8;padding-top:26px">{liczby}</div>
+      <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 20px;border-top:1px solid #E1E2E8;padding-top:26px">{liczby}</div>
     </div>
     <div><div style="position:relative;border-radius:28px 28px 28px 120px;overflow:hidden;aspect-ratio:{z.get("proporcje", "4 / 5")};background:#EEF1F7">{obraz(z, "duze", True)}</div></div>
   </div>

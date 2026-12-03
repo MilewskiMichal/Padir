@@ -78,6 +78,25 @@ Podgląd: https://grawerowanie-laserowe.pl/?p=2644&preview=true. Zdjęcia zestaw
 2. Którym laserem robiliście dzbanek (stal) i którym szklankę? Tekst mówi ogólnie: metal laserem fiber, szkło laserem CO₂, tak jak strony Grawerowanie i HoReCa.
 3. Czy filiżanki do espresso z porcelany i drewniane podkładki pod filiżanki to rzeczy, które realnie grawerujecie dla kawiarni? Lista „Co jeszcze z kawowego zestawu” bierze je ze strony HoReCa.
 
+## Park maszyn (szkic 2713, /park-maszyn/)
+
+Podgląd po zalogowaniu: https://grawerowanie-laserowe.pl/?page_id=2713&preview=true. Treść w `szkice/park-maszyn/tresc.json`. Zdjęcia producentów czekają na zgodę producentów (`szkice/park-maszyn/zgody-producentow.md`, gotowe maile).
+
+1. **Zdjęcia z hali.** Prosimy o zdjęcie każdej maszyny w podobnym kadrze jak zdjęcie producenta: SP500, Q500, Speedy 360, Speedy 300, laser fiber, Kimla BPF 2131, PG CNC 1525 ATC. Najlepiej bez osób albo z osobami, które zgadzają się na publikację. SP2000 ma już zdjęcia ze zlecenia dla Zamku Sułkowskich (media 2506 i 2535).
+2. **Zgody producentów.** Trotec, Kimla i Polska Grupa CNC zastrzegają w regulaminach, że ich zdjęć nie wolno używać bez zgody. Czy wyślecie maile z `zgody-producentow.md` (Padir jest ich klientem), albo czy macie już od nich zdjęcia lub zgodę, np. od dealera?
+3. **SP2000.** Aktualna karta Trotec (08.2024) podaje pole 1650 × 2510 mm i moc 60, 100, 200 albo 400 W. Serwis ma 2510 × 1680 mm i 180-500 W (ustalone wcześniej), pasek liczb na 1019 i 456 ma „400 W maks. moc cięcia”, a FAQ 1660 ma 2500 × 1650 mm. Jakie są pole i moc Waszego egzemplarza?
+4. **SP500.** Czy Wasz egzemplarz ma opcję przelotową (pass-through)? U Trotec to wyposażenie dodatkowe. Która wersja obudowy (starsza z czerwonym frontem czy nowa z czarnymi bokami)? Serwis podaje moc 60-200 W i wysokość materiału 112 mm, a Trotec 120-200 W i 95 mm. Na stronie Park maszyn tych dwóch liczb na razie nie ma.
+5. **Speedy 360.** Strony 1019 i 456 podają prędkość graweru 3,55 m/s. Trotec podaje 3,55 m/s dla Speedy 300, a dla Speedy 360 4,32 m/s. Wygląda na pomyłkę modeli na żywych stronach. Czy Wasz Speedy 360 ma źródło fiber (flexx) i kamerę?
+6. **Speedy 300.** Serwis podaje moc 25-120 W, Trotec 50-120 W. Czy ma kamerę na pokrywie (od tego zależy zdjęcie producenta)?
+7. **Q500.** Trotec nie ma już strony tego modelu. Czy potwierdzacie pole 1300 × 900 mm i grawer od 4 pt?
+8. **Laser fiber.** Osobna maszyna (Trotec ProMarker ze zdjęć z 13.10?) czy źródło fiber w Speedy 360 flexx? Model, moc i pole znakowania. Na stronie stoi bez modelu.
+9. **Inne maszyny.** Strony 1019 i 456 piszą, że „do grawerowania mamy jeszcze wiele innych maszyn”. Jakie? Czy macie laser UV (wspomina go strona HoReCa)? Na stronie Park maszyn jest tylko 5 laserów CO₂, laser fiber i 2 frezarki.
+10. **Kimla BPF 2131.** Konfiguracja egzemplarza: oś Z (producent ma 300, 400 i 500 mm), typ stołu, magazyn narzędzi. Dane z 21.10 pochodzą z jednej oferty sprzedaży, nie z karty modelu, więc na stronie Park maszyn ich nie ma (szkic frezowania 2585 podaje je jako fakt).
+11. **PG CNC 1525 ATC.** Czy to konfiguracja standardowa (oś Z 300 mm, 6 stożków ISO30, stół podciśnieniowy)? Zdjęcie producenta pokazuje magazyn z 8 uchwytami.
+12. **Praca równoległa.** Czy duże serie i pojedyncze zlecenia idą u Was naprawdę równolegle na różnych maszynach? Jak dzielicie pracę między Kimlę i PG CNC? Strona mówi ostrożnie, że „mogą iść równolegle”, bez obietnicy terminu.
+13. **Najniższa wartość zamówienia 100 zł.** Czy obowiązuje też przy cięciu i frezowaniu? FAQ strony mówi o całym parku.
+14. **Menu.** Gdzie ma stać zakładka „Park maszyn”: w menu głównym obok „O nas”, pod „O nas”, czy tylko w stopce?
+
 ## Landingi przedmiotów i materiałów (szkice z 01.12)
 
 Przedmioty pod /grawerowanie-laserowe/przedmioty/ (hub 2652), materiały pod /materialy-do-grawerowania/: strona 1212 zostaje hubem, a jej nowa treść czeka w szkicu 2651. Opis i kolejność publikacji: `szkice/landingi/README.md`. Podgląd po zalogowaniu: https://grawerowanie-laserowe.pl/?page_id=2651&preview=true (materiały) i https://grawerowanie-laserowe.pl/?page_id=2652&preview=true (przedmioty).

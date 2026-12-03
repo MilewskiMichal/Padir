@@ -49,6 +49,7 @@ Repozytorium do obsługi serwisu pracowni Padir (WordPress) i materiałów marke
 | 2644 | /blog/grawer-dzbanek-do-mleka-szklanka-do-latte/ | **szkic wpisu** o graweru na sprzęcie do kawy (25.11.2026), źródło `wordpress/wpisy/grawer-sprzet-do-kawy/` |
 | 2626 | /case-study/sruba-zablokowana-klejem/ | **szkic** case study w układzie `.pdz`, z szarymi miejscami na zdjęcia |
 | 1212 | /materialy-do-grawerowania/ | stary układ; zostaje hubem materiałów, nowa treść `.pdw` czeka w szkicu 2651, przenosi ją `pages/materialy/materialy_publikacja.py` |
+| 2713 | /park-maszyn/ | **szkic** strony Park maszyn (03.12.2026): lasery Trotec, fiber, frezarki; szare pola na zdjęcia producentów (czekają na zgodę) i z hali; źródło `szkice/park-maszyn/` |
 | 2652 | /grawerowanie-laserowe/przedmioty/ | hub przedmiotów, opublikowany 02.12.2026 razem z 6 landingami (2654, 2655, 2656, 2659, 2660, 2664) |
 | landingi | …/przedmioty/<slug>/, /materialy-do-grawerowania/<slug>/ | 6 przedmiotów pod 2652 **opublikowanych**; 10 materiałów pod 1212 to **szkice** (2653, 2657, 2658, 2661-2663, 2682, 2683, 2690, 2691); lista w `pages/szkice/landingi/README.md` |
 | 8 | /produkty/ | |
@@ -142,6 +143,11 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
   - Kolejność publikacji (landingi materiałów, `materialy_publikacja.py`, przedmioty, linki na 456, przekierowanie noży) w `pages/szkice/landingi/README.md`.
   - Pola Yoast dla stron trzeba wpisać ręcznie (REST przyjmuje je tylko dla wpisów).
   - Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja o landingach. Kamień jest tylko na starej treści 1212, więc przed publikacją trzeba potwierdzić, że Padir go graweruje.
+- **Park maszyn (szkic 2713, 03.12)**: nowa strona /park-maszyn/ w układzie `.pdw`, językiem korzyści. `szkice/park-maszyn/zbuduj.py` składa ją z `tresc.json` na częściach z `landingi/zbuduj.py`, zapis przez `szkic_wdroz.py park-maszyn`.
+  - Zdjęcia producentów (Trotec, Kimla, Polska Grupa CNC) wybrane w `producenci.json`, ale **nie wgrane**: wszyscy trzej zastrzegają w regulaminach zgodę na użycie. Gotowe maile w `zgody-producentow.md`; `media_wgraj.py` wgrywa tylko wpisy z `"zgoda": true`.
+  - SP2000 ma zdjęcia z hali (media 2506, 2535, zlecenie Zamku Sułkowskich). Pozostałe maszyny mają szare pola na zdjęcia z hali.
+  - Parametry tylko zgodne z producentem albo z serwisem; sporne (SP500 moc i wysokość, Speedy 300 moc, Speedy 360 prędkość, konfiguracja Kimli) pominięte. Na 1019 i 456 Speedy 360 ma „3,55 m/s”, co według Trotec jest wartością Speedy 300. Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja Park maszyn.
+  - Przy publikacji: menu (pytanie 14), pola Yoast z `tresc.json` wpisać ręcznie.
 - **Wpis 2644** „Logo na dzbanku do mleka i szklance do latte” (szkic z 25.11; luka na blogu: nic o sprzęcie do kawy). Na zdjęciach logo LOT; zgoda na pokazywanie zdjęć jest (25.11), zestaw jest też pierwszą kartą w galerii 1397. W tekście nadal „logo klienta”. Czeka na decyzję o publikacji.
 - **Szkice** 2585 (frezowanie) i 2602 (marketing) czekają na akceptację. Przy publikacji 2602 trzeba:
   1. Skrócić tytuł, czyli usunąć „(szkic do akceptacji)”.
