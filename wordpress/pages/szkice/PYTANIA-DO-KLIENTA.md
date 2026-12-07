@@ -145,6 +145,17 @@ Pozostałe pytania:
 18. **Szkło.** Czy grawerujecie kryształ, pełne butelki (wino, szampan) i serie butelek dla producentów? Czy macie laser UV (strona HoReCa o nim wspomina)? Próg 12 sztuk: pytanie 5 w sekcji „Sprzeczności”.
 19. ~~Przekierowanie starej strony noży~~: zrobione 02.12 razem z publikacją przedmiotów (301 na landing noży, stara strona 2228 jest szkicem).
 
+Materiały (nowa treść 1212 i 11 landingów, w tym ceramika) są opublikowane od 07.12 na polecenie Michała. Pytanie 1 (czy grawerujecie kamień) nadal czeka: landing kamienia stoi na podstawie starej treści 1212.
+
+20. **Ceramika** (landing dodany 07.12 na prośbę Michała; źródło w serwisie tylko strona HoReCa „Porcelana i metal” i strona Produkty o zastawie):
+    - Jakie rodzaje grawerujecie: porcelana, kamionka, fajans, ceramika bez szkliwa, płytki? Którym laserem? Czy napis może iść dookoła kubka?
+    - Jak wygląda grawer na szkliwie: matowy, jaśniejszy od tła, w kolorze szkliwa? Czy na kolorowym szkliwie laser odsłania jasny czerep? Czy używacie pasty albo farby do znakowania? Jak wychodzi na naczyniach ze wzorem albo złoceniem? Landing mówi na razie tylko „powierzchniowy i jednobarwny”.
+    - Czy szkliwo może pęknąć albo odprysnąć pod wiązką i kto odpowiada za naczynie klienta?
+    - Podstawki ze strony HoReCa („Porcelana i metal”): ceramiczne czy metalowe? Na landingu ich nie ma.
+    - Próg 12 sztuk ze strony HoReCa („Zastawa, którą już masz”): czy dotyczy porcelany, czy pojedynczy kubek robicie za najniższą cenę 100 zł? Landing obiecuje pojedynczy kubek na prezent.
+    - Czy kupujecie porcelanę za klienta, czy grawerujecie tylko przywiezione naczynia?
+    - Zdjęcia: talerz albo filiżanka z logo lokalu, zbliżenie znaku na szkliwie, kilka naczyń z jednym znakiem. Dziś landing i karta na hubie mają rysunek filiżanki.
+
 Przedmioty (hub 2652 i 6 landingów) są opublikowane od 02.12 za zgodą Michała. Pytania 5-9, 11, 12, 14 i 18 nadal ich dotyczą: odpowiedzi mogą dodać treść albo zdjęcia (szare pola przy kubkach, pendrive'ach i kodach QR nie poszły na żywą stronę).
 
 Do Michała (nie do klienta): czy w Senuto fraza „grawerowane przedmioty” ma wolumen, czy hub 2652 lepiej ustawić na „grawerowanie przedmiotów” albo „przedmioty z grawerem”?

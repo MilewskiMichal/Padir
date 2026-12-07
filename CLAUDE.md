@@ -48,10 +48,10 @@ Repozytorium do obsługi serwisu pracowni Padir (WordPress) i materiałów marke
 | 2487 | /case-study/ | lista case study (szablon `.pdl`); 2470 Zamek Sułkowskich i 12 WOŚP to opublikowane historie |
 | 2644 | /blog/grawer-dzbanek-do-mleka-szklanka-do-latte/ | **szkic wpisu** o graweru na sprzęcie do kawy (25.11.2026), źródło `wordpress/wpisy/grawer-sprzet-do-kawy/` |
 | 2626 | /case-study/sruba-zablokowana-klejem/ | **szkic** case study w układzie `.pdz`, z szarymi miejscami na zdjęcia |
-| 1212 | /materialy-do-grawerowania/ | stary układ; zostaje hubem materiałów, nowa treść `.pdw` czeka w szkicu 2651, przenosi ją `pages/materialy/materialy_publikacja.py` |
+| 1212 | /materialy-do-grawerowania/ | hub materiałów w układzie `.pdw` od 07.12.2026 (11 kart do landingów); źródło `landingi/tresci/materialy.json`, zapis `pages/materialy/materialy_publikacja.py` |
 | 2713 | /park-maszyn/ | **szkic** strony Park maszyn (03.12.2026): lasery Trotec, fiber, frezarki; szare pola na zdjęcia producentów (czekają na zgodę) i z hali; źródło `szkice/park-maszyn/` |
 | 2652 | /grawerowanie-laserowe/przedmioty/ | hub przedmiotów, opublikowany 02.12.2026 razem z 6 landingami (2654, 2655, 2656, 2659, 2660, 2664) |
-| landingi | …/przedmioty/<slug>/, /materialy-do-grawerowania/<slug>/ | 6 przedmiotów pod 2652 **opublikowanych**; 10 materiałów pod 1212 to **szkice** (2653, 2657, 2658, 2661-2663, 2682, 2683, 2690, 2691); lista w `pages/szkice/landingi/README.md` |
+| landingi | …/przedmioty/<slug>/, /materialy-do-grawerowania/<slug>/ | wszystkie opublikowane: 6 przedmiotów pod 2652 (02.12) i 11 materiałów pod 1212 (07.12: 2653, 2657, 2658, 2661-2663, 2682, 2683, 2690, 2691, ceramika 2716); zmiany przez `landingi_publikuj.py`, lista w `pages/szkice/landingi/README.md` |
 | 8 | /produkty/ | |
 | 1812 | /grawerowanie-laserowe/prezenty/ | podstrona 456 |
 | 2228 | /grawerowanie-laserowe/grawerowanie-na-nozu/ | stara strona noży, od 02.12 szkic; 301 na landing noży (Redirection, reguła 6) |
@@ -139,10 +139,9 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
 - **Landingi przedmiotów i materiałów** (szkice z 01.12):
   - Przedmioty: **opublikowane 02.12** (zgoda Michała): hub 2652 i 6 landingów (kieliszki, noże, tabliczki znamionowe, kubki i butelki termiczne, pendrive'y i powerbanki, kody QR i Data Matrix), skryptem `landingi_publikuj.py przedmioty`. Wersja produkcyjna nie ma szarych pól ani kart „Zobacz też” do nieopublikowanych materiałów; po publikacji materiałów uruchomić ponownie `landingi_publikuj.py przedmioty` i `pages/grawerowanie/przedmioty_materialy_linki.py`, żeby wróciły. Na 456 jest już karta QR i linki kart przedmiotów; stara strona noży 2228 jest szkicem z przekierowaniem 301, link na /produkty/ (8) wskazuje nowy landing.
   - Pola Yoast 7 opublikowanych stron do wpisania w panelu (wartości w `tresci/<klucz>.json`, pole `yoast`).
-  - Materiały: hubem jest opublikowana strona 1212 /materialy-do-grawerowania/ (decyzja Michała z 01.12, żeby nie dublować listy materiałów). Nowa treść czeka w szkicu 2651, pod 1212 wisi 10 szkiców landingów (szkło, metal, drewno, plexi, laminat, skóra, filc i tkaniny, papier i karton, kamień, owoce). Karty na hubie są klikalne razem ze zdjęciem.
-  - Kolejność publikacji (landingi materiałów, `materialy_publikacja.py`, przedmioty, linki na 456, przekierowanie noży) w `pages/szkice/landingi/README.md`.
-  - Pola Yoast dla stron trzeba wpisać ręcznie (REST przyjmuje je tylko dla wpisów).
-  - Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja o landingach. Kamień jest tylko na starej treści 1212, więc przed publikacją trzeba potwierdzić, że Padir go graweruje.
+  - Materiały: **opublikowane 07.12** (zgoda Michała): nowa treść huba 1212 /materialy-do-grawerowania/ i 11 landingów (szkło, metal, drewno, plexi, laminat, skóra, filc i tkaniny, papier i karton, kamień, owoce oraz ceramika, dodana 07.12 na prośbę Michała). Wersja produkcyjna bez szarych pól, więc laminat, skóra, papier, kamień, owoce i ceramika nie mają galerii. Ceramika nie ma żadnego zdjęcia: w nagłówku i na karcie huba rysunek filiżanki. Na stronach przedmiotów wróciły karty do materiałów, na 456 karty materiałów i zdanie o filcu, papierze i owocach linkują do landingów. Szkic 2651 w koszu.
+  - Pola Yoast 7 przedmiotów i 11 materiałów do wpisania w panelu (wartości w `tresci/<klucz>.json`, pole `yoast`); REST przyjmuje je tylko dla wpisów.
+  - Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja o landingach. Kamień i ceramika są opublikowane na polecenie Michała, ale klient nie potwierdził szczegółów (rodzaje kamienia, wygląd graweru na szkliwie, laser); zdjęcia do szarych pól nadal potrzebne.
 - **Park maszyn (szkic 2713, 03.12)**: nowa strona /park-maszyn/ w układzie `.pdw`, językiem korzyści. `szkice/park-maszyn/zbuduj.py` składa ją z `tresc.json` na częściach z `landingi/zbuduj.py`, zapis przez `szkic_wdroz.py park-maszyn`.
   - Zdjęcia producentów (Trotec, Kimla, Polska Grupa CNC) wybrane w `producenci.json`, ale **nie wgrane**: wszyscy trzej zastrzegają w regulaminach zgodę na użycie. Gotowe maile w `zgody-producentow.md`; `media_wgraj.py` wgrywa tylko wpisy z `"zgoda": true`.
   - SP2000 ma zdjęcia z hali (media 2506, 2535, zlecenie Zamku Sułkowskich). Pozostałe maszyny mają szare pola na zdjęcia z hali.

@@ -82,6 +82,10 @@ def main():
         if p and p["status"] == "publish":
             print(f"{k:<12} {adres(d):<70} opublikowana ({p['id']}), pomijam; zmiany na żywej stronie: landingi_publikuj.py")
             continue
+        if p and p["status"] == "trash" and d.get("strona"):
+            print(f"{k:<12} {adres(d):<70} treść jest już na stronie {d['strona']} (szkic {p['id']} w koszu), pomijam; "
+                  f"zmiany: pages/materialy/materialy_publikacja.py")
+            continue
         if p and p["status"] != "draft":
             sys.exit(f"PRZERYWAM: strona {p['id']} ({k}) ma status {p['status']}; ten skrypt zmienia tylko szkice")
 

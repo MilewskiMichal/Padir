@@ -1,6 +1,6 @@
 # Landingi przedmiotów i materiałów
 
-Proste strony pod zapytania o konkretny przedmiot albo materiał. Szkice od 01.12.2026. **Przedmioty (hub i 6 landingów) opublikowane 02.12.2026**; materiały czekają na akceptację.
+Proste strony pod zapytania o konkretny przedmiot albo materiał. **Wszystkie opublikowane**: przedmioty (hub i 6 landingów) 02.12.2026, materiały (nowa treść 1212 i 11 landingów, z ceramiką dodaną na prośbę Michała) 07.12.2026.
 
 - **Przedmioty** wiszą pod /grawerowanie-laserowe/ (456): hub 2652 i 6 landingów.
 - **Materiały** wiszą pod istniejącą stroną /materialy-do-grawerowania/ (1212). Ta strona zostaje hubem materiałów: adres, tytuł i pola Yoast się nie zmieniają, dostaje nową treść w układzie `.pdw` z kartami prowadzącymi do 10 landingów. Nową treść 1212 można obejrzeć w szkicu 2651 (slug `materialy-do-grawerowania-szkic`, bez rodzica). Dzięki temu nie ma dwóch stron z listą materiałów.
@@ -14,7 +14,7 @@ Proste strony pod zapytania o konkretny przedmiot albo materiał. Szkice od 01.1
 | kubki | 2656 | …/przedmioty/grawerowane-kubki-i-butelki-termiczne/ |
 | pendrive | 2660 | …/przedmioty/grawerowane-pendrive-i-powerbanki/ |
 | kody-qr | 2655 | …/przedmioty/grawerowane-kody-qr-i-data-matrix/ |
-| materialy (hub) | 1212, szkic treści 2651 | /materialy-do-grawerowania/ |
+| materialy (hub) | 1212 (szkic 2651 w koszu) | /materialy-do-grawerowania/ |
 | szklo | 2663 | /materialy-do-grawerowania/grawerowanie-szkla/ |
 | metal | 2658 | …/grawerowanie-metalu/ |
 | drewno | 2653 | …/grawerowanie-drewna/ |
@@ -25,6 +25,7 @@ Proste strony pod zapytania o konkretny przedmiot albo materiał. Szkice od 01.1
 | papier | 2691 | …/grawerowanie-papieru-i-kartonu/ |
 | kamien | 2683 | …/grawerowanie-kamienia/ |
 | owoce | 2690 | …/grawerowanie-owocow/ |
+| ceramika | 2716 | …/grawerowanie-ceramiki/ |
 
 Prezenty zostają na /grawerowanie-laserowe/prezenty/ (1812); hub przedmiotów do nich linkuje.
 
@@ -61,7 +62,14 @@ Tylko z opublikowanych stron:
 
 Obietnic ze stron 2264 i 2283 bez potwierdzenia nie przenosiliśmy (raport czytelności kodów, test 50 cykli zmywarki, próg 12 sztuk). Treść 18 stron przeszła weryfikację faktów i języka (workflow 01.12); pytania, które z niej wyszły, są w `PYTANIA-DO-KLIENTA.md`.
 
-## Przy publikacji
+## Zmiany na żywych stronach
+
+- Landing: popraw `tresci/<klucz>.json`, `zbuduj.py`, potem `landingi_publikuj.py <klucz>` (na sucho, potem `--wdroz`). Hub przedmiotów tak samo (`przedmioty`).
+- Hub materiałów (1212): popraw `tresci/materialy.json`, `zbuduj.py materialy`, potem `../../materialy/materialy_publikacja.py` (na sucho, potem `--wdroz`).
+- Nowe zdjęcie zamiast szarego pola: podmień `{"miejsce": ...}` na `{"id": ..., "alt": ...}`, `zbuduj.py --media`, potem publikacja jak wyżej (szare pola wersja produkcyjna pomija, więc zdjęcie pojawi się dopiero po podmianie).
+- Rysunek zamiast zdjęcia: `{"grafika": "filizanka"}` (ceramika, nagłówek i karta na hubie), do podmiany na zdjęcie z pracowni.
+
+## Przy publikacji (historia)
 
 Kolejność ma znaczenie, bo sprawdzarka w trybie produkcyjnym nie przepuści linku do szkicu.
 
@@ -71,6 +79,7 @@ Kolejność ma znaczenie, bo sprawdzarka w trybie produkcyjnym nie przepuści li
 4. Opublikować 10 landingów materiałów (dzieci 1212) skryptem `landingi_publikuj.py` (patrz niżej).
 5. `python3 ../../materialy/materialy_publikacja.py` na sucho, potem `--wdroz`. Sprawdzić serwowaną /materialy-do-grawerowania/?odswiez=1, potem szkic 2651 do kosza.
 6. Przedmioty: zrobione 02.12 (`landingi_publikuj.py przedmioty --wdroz`, `przedmioty_materialy_linki.py --wdroz`, `przekierowanie_noze.py --wdroz`).
+   Materiały: zrobione 07.12 (`landingi_publikuj.py szklo metal drewno plexi laminat skora filc papier kamien owoce ceramika --wdroz`, `materialy_publikacja.py --wdroz`, potem kroki z punktu 7, szkic 2651 do kosza).
 7. Po publikacji materiałów: `landingi_publikuj.py przedmioty` (wrócą karty „Grawerowanie szkła/metalu”, „Laminat grawerski” i link do owoców w hubie) i `../../grawerowanie/przedmioty_materialy_linki.py` (linki kart materiałów na 456 i zdanie o filcu, papierze i owocach). Oba najpierw na sucho.
 
 Landingi materiałów publikuje się tym samym skryptem: `python3 landingi_publikuj.py szklo metal drewno plexi laminat skora filc papier kamien owoce` (szare pola zostaną pominięte; strona bez żadnego zdjęcia w galerii traci galerię i przycisk „Zobacz zdjęcia”).
