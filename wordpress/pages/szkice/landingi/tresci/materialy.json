@@ -9,13 +9,13 @@
  "yoast": {
   "focuskw": "materiały do grawerowania laserowego",
   "title": "Materiały do grawerowania laserowego | Padir Warszawa",
-  "metadesc": "Materiały do grawerowania laserowego: szkło, metal, drewno, plexi, laminat, skóra, filc, papier, kamień i owoce. Sprawdź, co na nich zrobimy."
+  "metadesc": "Materiały do grawerowania laserowego: szkło, metal, drewno, plexi, laminat, skóra, ceramika, filc, papier, kamień i owoce. Sprawdź, co na nich zrobimy."
  },
  "hero": {
   "nadtytul": "Grawerowanie laserowe",
   "h1": "Materiały do grawerowania laserowego",
   "lead": "Ten sam znak na szkle, metalu i drewnie wygląda zupełnie inaczej.",
-  "opis": "Grawerujemy szkło, metal, drewno, plexi, laminat i skórę, ale też filc, tkaniny, papier, kamień, a nawet owoce. Zrobimy jedną sztukę albo całą serię.",
+  "opis": "Grawerujemy szkło, metal, drewno, plexi, laminat i skórę, ale też ceramikę, filc, tkaniny, papier, kamień, a nawet owoce. Zrobimy jedną sztukę albo całą serię.",
   "cta": "Zapytaj o grawer",
   "cta2": "Wybierz materiał",
   "zdjecia": [
@@ -99,9 +99,18 @@
  },
  "lista2": {
   "nad": "Więcej materiałów",
-  "h2": "Filc, papier, kamień i owoce",
+  "h2": "Ceramika, filc, papier, kamień i owoce",
   "wstep": "Filc, tkaniny i papier możemy też <a href=\"/wycinanie-laserowe/\">wyciąć laserem</a> na kształt, nie tylko grawerować.",
   "karty": [
+   {
+    "h3": "Ceramika i porcelana",
+    "p": "Talerze, kubki i filiżanki z logo. Grawerujemy też zastawę, której lokal już używa.",
+    "href": "/materialy-do-grawerowania/grawerowanie-ceramiki/",
+    "link": "Grawerowanie ceramiki",
+    "zdjecie": {
+     "grafika": "filizanka"
+    }
+   },
    {
     "h3": "Filc i tkaniny",
     "p": "Logo na filcowych podkładkach i etui. Laserem cięliśmy też tkaninę na elewację Zamku Sułkowskich.",

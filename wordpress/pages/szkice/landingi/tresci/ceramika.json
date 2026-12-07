@@ -1,0 +1,135 @@
+{
+ "slug": "grawerowanie-ceramiki",
+ "rodzic": "materialy-do-grawerowania",
+ "okruszek": "Ceramika",
+ "tytul": "Grawerowanie ceramiki i porcelany",
+ "yoast": {
+  "focuskw": "grawerowanie ceramiki",
+  "title": "Grawerowanie ceramiki i porcelany laserem | Padir",
+  "metadesc": "Grawerowanie ceramiki i porcelany laserem: logo lokalu na talerzach, kubkach i filiżankach albo dedykacja na kubku. Matowy znak bez farby i naklejki."
+ },
+ "hero": {
+  "nadtytul": "Materiały",
+  "h1": "Grawerowanie ceramiki",
+  "lead": "Logo lokalu na zastawie, którą już masz.",
+  "opis": "Grawerujemy porcelanę i ceramikę pokrytą szkliwem: talerze, kubki, filiżanki i podstawki. Laser zostawia na szkliwie matowy, jednobarwny znak, bez farby i naklejki.",
+  "zdjecia": [
+   {
+    "grafika": "filizanka",
+    "proporcje": "4 / 3"
+   }
+  ]
+ },
+ "co": {
+  "nad": "Zastosowania",
+  "h2": "Co grawerujemy na ceramice",
+  "wstep": "Najwięcej zapytań o ceramikę przychodzi od hoteli, restauracji i kawiarni, ale pojedynczy kubek na prezent też zrobimy.",
+  "karty": [
+   {
+    "h3": "Zastawa dla lokali",
+    "p": "Logo albo nazwa lokalu na talerzach, filiżankach do espresso i kubkach. Cała zastawa nosi ten sam znak."
+   },
+   {
+    "h3": "Naczynia, które już masz",
+    "p": "Nie trzeba zamawiać nowej porcelany z nadrukiem. Przywozisz naczynia, których używasz na sali, a my grawerujemy na nich logo."
+   },
+   {
+    "h3": "Podstawki",
+    "p": "Ceramiczne podstawki z logo lokalu albo krótkim napisem."
+   },
+   {
+    "h3": "Kubek z dedykacją",
+    "p": "Imię, data albo kilka słów na kubku, który ma trafić do kogoś w prezencie."
+   }
+  ]
+ },
+ "zdjecia": {
+  "nad": "Realizacje",
+  "h2": "Ceramika z naszej pracowni",
+  "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
+  "lista": [
+   {
+    "miejsce": "talerz albo filiżanka z wygrawerowanym logo lokalu",
+    "podpis": "Logo lokalu na porcelanie."
+   },
+   {
+    "miejsce": "kubek ceramiczny z grawerem z bliska, tak żeby było widać matowy znak na szkliwie",
+    "podpis": "Grawer na szkliwie z bliska."
+   },
+   {
+    "miejsce": "kilka naczyń z tej samej zastawy z jednym znakiem",
+    "podpis": "Zastawa z jednym znakiem."
+   }
+  ]
+ },
+ "jak": {
+  "nad": "Jak to wygląda",
+  "h2": "Matowy znak na błyszczącym szkliwie",
+  "akapity": [
+   "Laser zmienia powierzchnię szkliwa w miejscu napisu. Znak wychodzi matowy i odcina się od błyszczącego tła, więc na gładkiej porcelanie widać go od razu.",
+   "Grawer jest jednobarwny, bez farby. Najwyraźniej wygląda na jasnej, błyszczącej porcelanie. Na kolorowym szkliwie albo na naczyniach z wzorem efekt zależy od powłoki, dlatego nowy rodzaj zastawy zaczynamy od jednej sztuki.",
+   "Oznaczenie powstaje w samym szkliwie. Nie ma tu kalkomanii, która może się odkleić, ani nadruku, który zejdzie przy szorowaniu."
+  ]
+ },
+ "kroki": {
+  "nad": "Zamówienie",
+  "h2": "Jak zamówić grawer na ceramice",
+  "lista": [
+   {
+    "h3": "Zdjęcie i ilość",
+    "p": "Przyślij zdjęcie talerza albo kubka, logo albo tekst i liczbę sztuk. Wycenę przygotujemy w ciągu 24 godzin."
+   },
+   {
+    "h3": "Próbka",
+    "p": "Przy serii najpierw grawerujemy jedno naczynie do Twojej akceptacji, a resztę dopiero po niej."
+   },
+   {
+    "h3": "Odbiór",
+    "p": "Naczynia przywozisz na Matuszewską 14 i tam je odbierasz. Możemy też odesłać je kurierem."
+   }
+  ]
+ },
+ "faq_o": "grawerowanie ceramiki",
+ "faq": [
+  {
+   "q": "Czy wygrawerujecie logo na zastawie, którą już mamy?",
+   "a": "Tak. Przywieź naczynia, których używasz na sali, a wygrawerujemy na nich logo. Do wyceny wystarczy zdjęcie i liczba sztuk."
+  },
+  {
+   "q": "Czy grawer na porcelanie może być kolorowy?",
+   "a": "Nie. Laser nie dodaje farby, więc znak jest matowy, w kolorze szkliwa. Jeśli zależy Ci na kolorze, lepszy będzie nadruk albo zdobienie u producenta porcelany."
+  },
+  {
+   "q": "Ile kosztuje grawer na kubku albo talerzu?",
+   "a": "Cena zależy od liczby sztuk, wielkości znaku i kształtu naczynia. Najniższa wartość zamówienia to 100 zł, a dokładną kwotę podamy po zdjęciu naczynia."
+  }
+ ],
+ "powiazane": {
+  "nad": "Zobacz też",
+  "h2": "Grawer dla gastronomii",
+  "lista": [
+   {
+    "h3": "Usługi dla HoReCa",
+    "p": "Szkło, sztućce, karty menu i oznaczenia dla hoteli i restauracji.",
+    "href": "/uslugi-dla-horeca/",
+    "link": "Zobacz zakres"
+   },
+   {
+    "h3": "Grawerowane kieliszki",
+    "p": "Logo lokalu na szkle, które stoi na stole obok porcelany.",
+    "href": "/grawerowanie-laserowe/przedmioty/grawerowane-kieliszki/",
+    "link": "Kieliszki z grawerem"
+   },
+   {
+    "h3": "Grawerowanie szkła",
+    "p": "Matowy znak na szklankach, karafkach i butelkach.",
+    "href": "/materialy-do-grawerowania/grawerowanie-szkla/",
+    "link": "Grawerowanie szkła"
+   }
+  ]
+ },
+ "kontakt": {
+  "h2": "Chcesz logo na swojej zastawie?",
+  "p": "Wyślij zdjęcie naczyń, logo i liczbę sztuk. Wycenę i termin dostaniesz w ciągu doby."
+ }
+}

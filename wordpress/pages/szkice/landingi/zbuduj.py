@@ -83,9 +83,25 @@ def link_ze_strzalka(href, tekst):
 
 ZOOM = " data-pdw-zoom"
 
+# Grafiki zamiast zdjęć ({"grafika": klucz}), gdy nie mamy żadnego zdjęcia z pracowni.
+# To rysunki, nie zdjęcia, więc nie udają realizacji; do podmiany, gdy Padir dośle zdjęcia.
+GRAFIKI = {
+    "filizanka": (
+        '<svg viewBox="0 0 240 160" width="58%" style="max-width:260px;height:auto" fill="none" stroke="#12388C" '
+        'stroke-width="5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'
+        '<ellipse cx="112" cy="134" rx="86" ry="12"/>'
+        '<path d="M58 46h108v42c0 22-18 38-40 38H98c-22 0-40-16-40-38z"/>'
+        '<path d="M166 58h12c12 0 20 9 20 19s-8 19-20 19h-14"/>'
+        '<circle cx="112" cy="84" r="16" stroke-width="3" stroke-dasharray="3 5"/>'
+        '<path d="M92 30c0-8 8-8 8-16M112 30c0-8 8-8 8-16M132 30c0-8 8-8 8-16" stroke-width="3"/></svg>'),
+}
+
 
 def obraz(z, rozmiar="srednie", hero=False, pozycja=None, dopasuj="cover", zoom=True):
     """<img> z biblioteki mediów albo szare pole na brakujące zdjęcie (zoom=False: bez powiększenia po kliknięciu)."""
+    if "grafika" in z:
+        return (f'<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;'
+                f'background:#E8EDF7">{GRAFIKI[z["grafika"]]}</div>')
     if "miejsce" in z:
         return (f'<div class="ramka miejsce" style="position:absolute;inset:0;background:#E4E5EA;display:flex;'
                 f'align-items:center;justify-content:center;text-align:center;padding:24px;'
@@ -263,10 +279,11 @@ def sekcja_lista_hubu(d):
     s = d["lista"]
     druga = ""
     if d.get("lista2"):
-        # druga, mniejsza grupa kart (np. rzadsze materiały), zawsze 4 w rzędzie
+        # druga, mniejsza grupa kart (np. rzadsze materiały): 4 albo 5 w jednym rzędzie na komputerze
         s2 = d["lista2"]
         druga = (f'<div style="margin-top:72px">{naglowek_sekcji(s2["nad"], s2["h2"], s2.get("wstep"))}</div>'
-                 f'<div style="{SIATKA.format(m=230)}">{"".join(karta_linku(k, "#fff") for k in s2["karty"])}</div>')
+                 f'<div style="{SIATKA.format(m=190 if len(s2["karty"]) == 5 else 230)}">'
+                 f'{"".join(karta_linku(k, "#fff") for k in s2["karty"])}</div>')
     return (f'<section id="zdjecia" style="padding:82px 0;background:{JASNE};scroll-margin-top:56px"><div style="{KONT}">'
             f'{naglowek_sekcji(s["nad"], s["h2"], s.get("wstep"))}'
             # 8 kart układa się 4+4, 6 kart 3+3
