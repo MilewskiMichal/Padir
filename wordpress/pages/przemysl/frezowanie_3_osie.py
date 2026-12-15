@@ -60,9 +60,13 @@ def main(wdroz):
     json.dump({"id": STRONA, "modified": p["modified"], "content": stara},
               open(KOPIA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     st, r = call("POST", f"/wp/v2/pages/{STRONA}", body={"content": nowa})
+    if st != 200:
+        sys.exit(f"ALARM: zapis HTTP {st}: {str(r)[:300]}")
     st2, po = call("GET", f"/wp/v2/pages/{STRONA}?context=edit&_fields=content,status")
     print(f"zapis: HTTP {st}, status {po['status']}, treść zgodna: {po['content']['raw'] == nowa}, "
           f"kopia: {os.path.basename(KOPIA)}")
+    if po["content"]["raw"] != nowa or po["status"] != "publish":
+        sys.exit("ALARM: treść albo status po zapisie różnią się od zamierzonych (kopia: " + os.path.basename(KOPIA) + ")")
     with _otwieracz.open(f"{p['link']}?odswiez={int(time.time())}", timeout=60) as r:
         h = r.read().decode("utf-8", "replace")
         print(f"  serwowana: HTTP {r.status}, „5-osiow”: {h.count('5-osiow')}, „3-osiowa”: {h.count('3-osiowa')}")

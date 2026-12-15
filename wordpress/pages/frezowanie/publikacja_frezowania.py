@@ -11,7 +11,9 @@ Ciemne bloki szkicu zmienione z czerni na granat #16264D (decyzja zleceniodawcy 
 
 Strona 1011 zostaje tą samą stroną: adres, tytuł, obrazek wyróżniający i ustawienia Yoast
 bez zmian. Zmienia się treść i szablon (page-no-title jak 1019 i 456, bo nowy układ ma własny h1).
-Dane strukturalne Service ze starej strony przechodzą, z poprawką „3- i 5-osiowa” -> „3-osiowa”.
+Dane strukturalne: szkic ma na końcu własny, nowy blok JSON-LD Service (ten sam @id). Zastępuje on
+stary blok z 1011 (5 osi, aluminium, mosiądz, protokół pomiarowy, niepotwierdzone), więc starego
+NIE przenosimy (szkice/frezowanie/tresc.md, sekcja 12).
 
     python3 publikacja_frezowania.py            # próba na sucho
     python3 publikacja_frezowania.py --wdroz
@@ -58,10 +60,11 @@ def main(wdroz):
                             "&_fields=id,status,slug,link,parent,template,title,featured_media,modified,content")
     if stara["status"] != "publish":
         sys.exit(f"strona {STRONA} ma status {stara['status']}")
-    ld = LD.findall(stara["content"]["raw"])
-    if len(ld) != 1 or '"@type":"Service"' not in ld[0] or ld[0].count("3- i 5-osiowa") != 1:
-        sys.exit(f"oczekiwałem 1 bloku JSON-LD Service z „3- i 5-osiowa” na stronie {STRONA}")
-    tresc = tresc.rstrip() + "\n\n" + ld[0].replace("3- i 5-osiowa", "3-osiowa") + "\n"
+    stary_ld = LD.findall(stara["content"]["raw"])
+    nowy_ld = LD.findall(tresc)
+    if len(nowy_ld) != 1 or '"@type":"Service"' not in nowy_ld[0] or tresc.count("application/ld+json") != 1:
+        sys.exit("oczekiwałem w nowej treści dokładnie 1 bloku JSON-LD Service")
+    print(f"  JSON-LD: stary blok na {STRONA}: {len(stary_ld)} (nie przenosimy), nowy w treści szkicu: 1")
     bledy, ostrz = sprawdz(tresc)
     print(f"strona {STRONA} [{stara['status']}] {stara['link']}: tytuł {stara['title']['raw']!r}, "
           f"szablon {stara['template']} -> {SZABLON}, treść {len(stara['content']['raw'])} -> {len(tresc)} znaków")

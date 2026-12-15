@@ -34,8 +34,10 @@ STRONY = {
     # kolejne zmiany idą na 456, nie do szkicu
     "grawerowanie": {"slug": "grawerowanie-laserowe-szkic",
                      "tytul": "Grawerowanie laserowe (szkic do akceptacji)", "opublikowany": 456},
+    # opublikowany 15.12.2026 jako strona 1011 (wordpress/pages/frezowanie/publikacja_frezowania.py),
+    # po uwagach Kariny; kolejne zmiany idą na 1011, nie do szkicu
     "frezowanie": {"slug": "frezowanie-cnc-szkic",
-                   "tytul": "Frezowanie CNC (szkic do akceptacji)"},
+                   "tytul": "Frezowanie CNC (szkic do akceptacji)", "opublikowany": 1011},
     # nowa strona branzowa, wiec slug od razu docelowy; przy publikacji
     # trzeba tylko skrocic tytul
     "marketing": {"slug": "uslugi-dla-marketingu",

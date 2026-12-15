@@ -37,13 +37,13 @@ Repozytorium do obsługi serwisu pracowni Padir (WordPress) i materiałów marke
 |---|---|---|
 | 1019 | /wycinanie-laserowe/ | wzorzec nowego układu (`.pdw`), formularz w nowym stylu |
 | 456 | /grawerowanie-laserowe/ | nowy układ od 05.11.2026, treść ze szkicu 2584, szablon `page-no-title` |
-| 1011 | /frezowanie-cnc/ | stary układ; nowy czeka w szkicu 2585 |
+| 1011 | /frezowanie-cnc/ | nowy układ od 15.12.2026 (treść szkicu 2585 z uwagami Kariny), szablon `page-no-title`, skrypt `pages/frezowanie/publikacja_frezowania.py` |
 | 20 | /kontakt/ | używa tego samego formularza 480 co strony `.pdw`, więc szablonu formularza nie zmieniamy |
 | 1397 | /przykladkowe-realizacje/ | galeria `.pdr-card`, 45 kart; liczby przy filtrach (`.pdr-n`) i licznik są wpisane na sztywno, skrypty `pages/realizacje/realizacja_dodaj.py` i `realizacja_usun.py` |
 | 2283 | /uslugi-dla-horeca/ | strona branżowa, szablon `.pdl` |
-| 2264 | /uslugi-dla-przemyslu/ | strona branżowa, szablon `.pdl` |
+| 2264 | /uslugi-dla-przemyslu/ | strona branżowa, szablon `.pdl`; od 15.12 frezowanie „3-osiowa” (Karina: 5 osi nie ma). Ma 7 starszych błędów sprawdzarki (zdjęcia w hero bez `loading="eager"`, kotwica `#uslugi` bez celu), do poprawy na prośbę |
 | 2602 | /uslugi-dla-marketingu/ | **szkic**, strona branżowa `.pdl`, czeka na akceptację |
-| 2585 | frezowanie-cnc-szkic | **szkic** nowej strony Frezowanie CNC |
+| 2585 | frezowanie-cnc-szkic | szkic Frezowania CNC, opublikowany 15.12 jako 1011 (zmiany idą na 1011) |
 | 2530 | wycinanie-laserowe-szkic | dawny szkic wycinania, wzór konwencji szkicu |
 | 2487 | /case-study/ | lista case study (szablon `.pdl`); 2470 Zamek Sułkowskich i 12 WOŚP to opublikowane historie |
 | 2644 | /blog/grawer-dzbanek-do-mleka-szklanka-do-latte/ | **szkic wpisu** o graweru na sprzęcie do kawy (25.11.2026), źródło `wordpress/wpisy/grawer-sprzet-do-kawy/` |
@@ -148,7 +148,8 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
   - Parametry tylko zgodne z producentem albo z serwisem; sporne (SP500 moc i wysokość, Speedy 300 moc, Speedy 360 prędkość, konfiguracja Kimli) pominięte. Na 1019 i 456 Speedy 360 ma „3,55 m/s”, co według Trotec jest wartością Speedy 300. Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja Park maszyn.
   - Przy publikacji: menu (pytanie 14), pola Yoast z `tresc.json` wpisać ręcznie.
 - **Wpis 2644** „Logo na dzbanku do mleka i szklance do latte” (szkic z 25.11; luka na blogu: nic o sprzęcie do kawy). Na zdjęciach logo LOT; zgoda na pokazywanie zdjęć jest (25.11), zestaw jest też pierwszą kartą w galerii 1397. W tekście nadal „logo klienta”. Czeka na decyzję o publikacji.
-- **Szkice** 2585 (frezowanie) i 2602 (marketing) czekają na akceptację. Przy publikacji 2602 trzeba:
+- **Frezowanie CNC (1011)**: opublikowane 15.12 po uwagach Kariny (mail do Michała). Frezujemy tylko w 3 osiach: poprawione na 1011 i 2264. Ciemne bloki w granacie #16264D. Otwarte pytania o frezowanie: `PYTANIA-DO-KLIENTA.md`, sekcja Frezowanie CNC.
+- **Szkic** 2602 (marketing) czeka na akceptację. Przy publikacji 2602 trzeba:
   1. Skrócić tytuł, czyli usunąć „(szkic do akceptacji)”.
   2. Po zgodzie klienta dodać linki przychodzące według `szkice/marketing/linki.md` (punkt 4, pytanie L02).
   3. Na 456 przywrócić trzy rzeczy: link „Grawer dla marketingu” w karcie Marketing, zdanie nad kartami branż („Każda z trzech branż ma u nas osobną stronę...”) i margines 14px akapitu.
