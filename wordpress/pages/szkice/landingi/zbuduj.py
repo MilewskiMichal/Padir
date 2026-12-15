@@ -315,7 +315,7 @@ def sekcja_kontakt(d):
       <div class="pdw-form">[contact-form-7 id="480"]</div>
     </div>
     <div style="padding-top:6px">
-      <img src="https://grawerowanie-laserowe.pl/wp-content/uploads/2024/02/padir-logo.png" alt="Padir" style="height:66px;display:block;margin-bottom:36px" loading="lazy" decoding="async">
+      <img src="https://grawerowanie-laserowe.pl/wp-content/uploads/2024/02/padir-logo.png" alt="Padir" style="height:66px;width:auto;max-width:100%;display:block;margin-bottom:36px" loading="lazy" decoding="async">
       <div style="display:flex;flex-direction:column;gap:22px;margin-bottom:36px">
         <div><div style="font:600 11px/1 Poppins;letter-spacing:.1em;text-transform:uppercase;color:{GRANAT};margin-bottom:6px">Telefon</div><a href="tel:+48227413655" style="font:700 18px/1 Poppins;color:{TEKST};text-decoration:none">+48 22 741 36 55</a></div>
         <div><div style="font:600 11px/1 Poppins;letter-spacing:.1em;text-transform:uppercase;color:{GRANAT};margin-bottom:6px">E-mail</div><a href="mailto:laser@padir.pl" style="font:700 18px/1 Poppins;color:{TEKST};text-decoration:none">laser@padir.pl</a></div>

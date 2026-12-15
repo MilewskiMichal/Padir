@@ -25,7 +25,7 @@
    {"h3": "Upominki i ozdoby", "p": "Choinki i inne ozdoby na święta, pokrywki świec z logo firmy. Takie drobiazgi robiliśmy też jako własne upominki świąteczne."},
    {"h3": "Ramki i tabliczki", "p": "Dedykacje na ramkach do zdjęć i drewniane tabliczki z napisem, na przykład oznaczenia stolików albo tabliczki rezerwacyjne."},
    {"h3": "Deski i podkładki", "p": "Deski do serwisu i podkładki z logo lokalu albo z dedykacją na prezent."},
-   {"h3": "Napisy i oznaczenia", "p": "Litery i napisy wycinane ze sklejki, na przykład oznakowanie „Tylko dla personelu”."}
+   {"h3": "Napisy i oznaczenia", "p": "Litery i napisy wycinane ze sklejki, od pojedynczej dekoracyjnej litery po cały napis."}
   ]
  },
  "zdjecia": {
@@ -34,7 +34,7 @@
   "wstep": "Kliknij zdjęcie, żeby je powiększyć.",
   "lista": [
    {"id": 2336, "alt": "Świąteczne choinki 3D ze sklejki wycięte i wygrawerowane laserem", "podpis": "Choinki 3D ze sklejki, wycięte i wygrawerowane laserem."},
-   {"id": 2352, "alt": "Napis „Tylko dla personelu” z liter ze sklejki", "podpis": "Litery „Tylko dla personelu” wycięte laserem ze sklejki.", "pozycja": "50% 25%"},
+   {"id": 2321, "alt": "Personalizowany aniołek z lakierowanej płyty MDF z imieniem Maja", "podpis": "Aniołek z lakierowanej płyty MDF z wygrawerowanym imieniem „Maja”."},
    {"id": 2356, "alt": "Dekoracyjna litera z drewna wycięta laserem", "podpis": "Litera dekoracyjna z drewna, wycięta laserem na kształt."}
   ]
  },
