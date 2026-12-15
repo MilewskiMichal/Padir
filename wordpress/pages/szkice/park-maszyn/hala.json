@@ -1,0 +1,50 @@
+{
+ "sp2000-hero": {
+  "id": 2740,
+  "plik": "5.jpg",
+  "maszyna": "Trotec SP2000",
+  "alt": "Laser Trotec SP2000 w hali Padiru, belka z głowicą nad stołem roboczym"
+ },
+ "sp2000": {
+  "id": 2741,
+  "plik": "6.jpg",
+  "maszyna": "Trotec SP2000",
+  "alt": "Belka lasera Trotec SP2000 z głowicą tnącą nad dużym stołem w hali Padiru"
+ },
+ "sp500": {
+  "id": 2742,
+  "plik": "16.jpg",
+  "maszyna": "Trotec SP500",
+  "alt": "Laser Trotec SP500 w hali Padiru, przeszklona pokrywa nad stołem roboczym"
+ },
+ "q500": {
+  "id": 2743,
+  "plik": "12.jpg",
+  "maszyna": "Trotec Q500",
+  "alt": "Laser Trotec Q500 w hali Padiru z otwartą pokrywą"
+ },
+ "q500-glowica": {
+  "id": 2744,
+  "plik": "15.jpg",
+  "maszyna": "Trotec Q500",
+  "alt": "Głowica lasera Trotec Q500 nad stołem roboczym"
+ },
+ "kimla": {
+  "id": 2745,
+  "plik": "17.jpg",
+  "maszyna": "Kimla BPF 2131",
+  "alt": "Frezarka CNC Kimla w hali Padiru, głowica nad płytą z wyfrezowanymi otworami"
+ },
+ "kimla-narzedzia": {
+  "id": 2746,
+  "plik": "21.jpg",
+  "maszyna": "Kimla BPF 2131",
+  "alt": "Głowica frezarki Kimla nad płytą, w tle stojak z oprawkami narzędzi"
+ },
+ "pgcnc": {
+  "id": 2747,
+  "plik": "22.jpg",
+  "maszyna": "PG CNC 1525 ATC",
+  "alt": "Głowica frezarki PG CNC 1525 ATC w hali Padiru"
+ }
+}

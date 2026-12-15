@@ -49,7 +49,7 @@ Repozytorium do obsługi serwisu pracowni Padir (WordPress) i materiałów marke
 | 2644 | /blog/grawer-dzbanek-do-mleka-szklanka-do-latte/ | **szkic wpisu** o graweru na sprzęcie do kawy (25.11.2026), źródło `wordpress/wpisy/grawer-sprzet-do-kawy/` |
 | 2626 | /case-study/sruba-zablokowana-klejem/ | **szkic** case study w układzie `.pdz`, z szarymi miejscami na zdjęcia |
 | 1212 | /materialy-do-grawerowania/ | hub materiałów w układzie `.pdw` od 07.12.2026 (11 kart do landingów); źródło `landingi/tresci/materialy.json`, zapis `pages/materialy/materialy_publikacja.py` |
-| 2713 | /park-maszyn/ | **szkic** strony Park maszyn (03.12.2026): lasery Trotec, fiber, frezarki; szare pola na zdjęcia producentów (czekają na zgodę) i z hali; źródło `szkice/park-maszyn/` |
+| 2713 | /park-maszyn/ | **szkic** strony Park maszyn (03.12.2026): lasery Trotec, fiber, frezarki; od 15.12 zdjęcia z hali (media 2740-2747), szare pola na zdjęcia producentów (czekają na zgodę) i na Speedy 360, Speedy 300, fiber; źródło `szkice/park-maszyn/` |
 | 2652 | /grawerowanie-laserowe/przedmioty/ | hub przedmiotów, opublikowany 02.12.2026 razem z 6 landingami (2654, 2655, 2656, 2659, 2660, 2664) |
 | landingi | …/przedmioty/<slug>/, /materialy-do-grawerowania/<slug>/ | wszystkie opublikowane: 6 przedmiotów pod 2652 (02.12) i 11 materiałów pod 1212 (07.12: 2653, 2657, 2658, 2661-2663, 2682, 2683, 2690, 2691, ceramika 2716); zmiany przez `landingi_publikuj.py`, lista w `pages/szkice/landingi/README.md` |
 | 8 | /produkty/ | |
@@ -144,7 +144,7 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
   - Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja o landingach. Kamień i ceramika są opublikowane na polecenie Michała, ale klient nie potwierdził szczegółów (rodzaje kamienia, wygląd graweru na szkliwie, laser); zdjęcia do szarych pól nadal potrzebne.
 - **Park maszyn (szkic 2713, 03.12)**: nowa strona /park-maszyn/ w układzie `.pdw`, językiem korzyści. `szkice/park-maszyn/zbuduj.py` składa ją z `tresc.json` na częściach z `landingi/zbuduj.py`, zapis przez `szkic_wdroz.py park-maszyn`.
   - Zdjęcia producentów (Trotec, Kimla, Polska Grupa CNC) wybrane w `producenci.json`, ale **nie wgrane**: wszyscy trzej zastrzegają w regulaminach zgodę na użycie. Gotowe maile w `zgody-producentow.md`; `media_wgraj.py` wgrywa tylko wpisy z `"zgoda": true`.
-  - SP2000 ma zdjęcia z hali (media 2506, 2535, zlecenie Zamku Sułkowskich). Pozostałe maszyny mają szare pola na zdjęcia z hali.
+  - Zdjęcia z hali od Michała (15.12, 20 sztuk): 8 wybranych wgrał `zdjecia_hali.py` (media 2740-2747, id w `hala.json`). Są w nagłówku (SP2000) i przy SP2000 (plus 2535 z Zamku Sułkowskich), SP500, Q500, Kimli i PG CNC; przy maszynie może stać lista zdjęć. Speedy 360, Speedy 300 i fiber nadal mają szare pola. SP500 rozpoznany tylko po napisie „…500”, do potwierdzenia.
   - Parametry tylko zgodne z producentem albo z serwisem; sporne (SP500 moc i wysokość, Speedy 300 moc, Speedy 360 prędkość, konfiguracja Kimli) pominięte. Na 1019 i 456 Speedy 360 ma „3,55 m/s”, co według Trotec jest wartością Speedy 300. Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja Park maszyn.
   - Przy publikacji: menu (pytanie 14), pola Yoast z `tresc.json` wpisać ręcznie.
 - **Wpis 2644** „Logo na dzbanku do mleka i szklance do latte” (szkic z 25.11; luka na blogu: nic o sprzęcie do kawy). Na zdjęciach logo LOT; zgoda na pokazywanie zdjęć jest (25.11), zestaw jest też pierwszą kartą w galerii 1397. W tekście nadal „logo klienta”. Czeka na decyzję o publikacji.

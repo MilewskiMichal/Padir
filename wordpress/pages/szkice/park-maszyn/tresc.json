@@ -14,8 +14,8 @@
   "cta": "Wyceń projekt",
   "cta2": "Zobacz maszyny",
   "zdjecie": {
-   "id": 2506,
-   "alt": "Laser Trotec SP2000 w hali Padiru podczas cięcia tkaniny na elewację Zamku Sułkowskich",
+   "id": 2740,
+   "alt": "Laser Trotec SP2000 w hali Padiru, belka z głowicą nad stołem roboczym",
    "proporcje": "4 / 5"
   },
   "liczby": [
@@ -97,11 +97,18 @@
      "Na tym laserze przez trzy tygodnie cięliśmy tkaninę na elewację Zamku Sułkowskich. <a href=\"/case-study/zamek-sulkowskich/\">Zobacz, jak powstawała</a>."
     ],
     "producent": "trotec-sp2000",
-    "u_nas": {
-     "id": 2535,
-     "alt": "Operator Padiru przy laserze Trotec SP2000, na stole złota tkanina w trakcie cięcia",
-     "podpis": "SP2000 u nas, przy zleceniu dla Zamku Sułkowskich."
-    }
+    "u_nas": [
+     {
+      "id": 2741,
+      "alt": "Belka lasera Trotec SP2000 z głowicą tnącą nad dużym stołem w hali Padiru",
+      "podpis": "SP2000 w naszej hali."
+     },
+     {
+      "id": 2535,
+      "alt": "Operator Padiru przy laserze Trotec SP2000, na stole złota tkanina w trakcie cięcia",
+      "podpis": "SP2000 przy zleceniu dla Zamku Sułkowskich."
+     }
+    ]
    },
    {
     "znacznik": "Duże arkusze i długie elementy",
@@ -123,8 +130,9 @@
     ],
     "producent": "trotec-sp500",
     "u_nas": {
-     "miejsce": "Trotec SP500 w naszej hali",
-     "podpis": "SP500 u nas."
+     "id": 2742,
+     "alt": "Laser Trotec SP500 w hali Padiru, przeszklona pokrywa nad stołem roboczym",
+     "podpis": "SP500 w naszej hali."
     }
    },
    {
@@ -146,10 +154,18 @@
      "Tekst wielkości 4 punktów nadal da się przeczytać, co przydaje się przy opisach paneli, skalach i drobnych oznaczeniach."
     ],
     "producent": "trotec-q500",
-    "u_nas": {
-     "miejsce": "Trotec Q500 w naszej hali",
-     "podpis": "Q500 u nas."
-    }
+    "u_nas": [
+     {
+      "id": 2743,
+      "alt": "Laser Trotec Q500 w hali Padiru z otwartą pokrywą",
+      "podpis": "Q500 w naszej hali."
+     },
+     {
+      "id": 2744,
+      "alt": "Głowica lasera Trotec Q500 nad stołem roboczym",
+      "podpis": "Głowica Q500 nad stołem."
+     }
+    ]
    },
    {
     "znacznik": "Szybki grawer",
@@ -171,7 +187,7 @@
     "producent": "trotec-speedy-360",
     "u_nas": {
      "miejsce": "Trotec Speedy 360 w naszej hali",
-     "podpis": "Speedy 360 u nas."
+     "podpis": "Speedy 360 w naszej hali."
     }
    },
    {
@@ -195,7 +211,7 @@
     "producent": "trotec-speedy-300",
     "u_nas": {
      "miejsce": "Trotec Speedy 300 w naszej hali",
-     "podpis": "Speedy 300 u nas."
+     "podpis": "Speedy 300 w naszej hali."
     }
    }
   ]
@@ -224,7 +240,7 @@
    ],
    "u_nas": {
     "miejsce": "laser fiber w naszej hali",
-    "podpis": "Laser fiber u nas."
+    "podpis": "Laser fiber w naszej hali."
    }
   }
  },
@@ -252,10 +268,18 @@
      "Rowki, fazy i wybrania, których laser nie zrobi, frezujemy także w grubych płytach."
     ],
     "producent": "kimla-bpf-2131",
-    "u_nas": {
-     "miejsce": "Kimla BPF 2131 w naszej hali",
-     "podpis": "Kimla u nas."
-    }
+    "u_nas": [
+     {
+      "id": 2745,
+      "alt": "Frezarka CNC Kimla w hali Padiru, głowica nad płytą z wyfrezowanymi otworami",
+      "podpis": "Kimla w naszej hali, przy frezowaniu otworów w płycie."
+     },
+     {
+      "id": 2746,
+      "alt": "Głowica frezarki Kimla nad płytą, w tle stojak z oprawkami narzędzi",
+      "podpis": "Głowica Kimli, w tle stojak z oprawkami narzędzi."
+     }
+    ]
    },
    {
     "znacznik": "Automatyczna wymiana narzędzi",
@@ -285,8 +309,9 @@
     ],
     "producent": "pgcnc-1525-atc",
     "u_nas": {
-     "miejsce": "PG CNC 1525 ATC w naszej hali",
-     "podpis": "PG CNC u nas."
+     "id": 2747,
+     "alt": "Głowica frezarki PG CNC 1525 ATC w hali Padiru",
+     "podpis": "PG CNC 1525 ATC w naszej hali."
     }
    }
   ]

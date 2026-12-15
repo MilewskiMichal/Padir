@@ -12,8 +12,9 @@ Zdjęcia:
   - "producent": klucz z producenci.json, czyli zdjęcie maszyny od producenta wgrane do
     biblioteki mediów (media_wgraj.py). Pod zdjęciem zawsze stoi podpis „zdjęcie producenta”,
     żeby nie udawało zdjęcia z pracowni.
-  - "u_nas": zdjęcie z naszej hali ({"id": ...}) albo szare pole ({"miejsce": ...}) do czasu,
-    aż Padir dośle zdjęcie. Szare pola przechodzą sprawdzarkę tylko z --szkic.
+  - "u_nas": zdjęcie z naszej hali ({"id": ...}), lista takich zdjęć albo szare pole
+    ({"miejsce": ...}) do czasu, aż Padir dośle zdjęcie. Szare pola przechodzą sprawdzarkę tylko
+    z --szkic. Zdjęcia z hali z 15.12.2026 wgrywa zdjecia_hali.py (id w hala.json).
 """
 import json
 import os
@@ -51,7 +52,9 @@ def kafel(z, podpis, tlo="#EEF1F7", dopasuj="cover", zoom=True):
 
 
 def zdjecia_maszyny(m):
-    kafle = []
+    # najpierw zdjęcia z naszej hali (jedno albo lista), potem zdjęcie producenta
+    u_nas = m["u_nas"] if isinstance(m["u_nas"], list) else [m["u_nas"]]
+    kafle = [kafel(z, z["podpis"]) for z in u_nas]
     prod = producenci().get(m.get("producent") or "")
     if m.get("producent"):
         if prod and prod.get("id"):
@@ -63,7 +66,9 @@ def zdjecia_maszyny(m):
             kto = prod["producent"] if prod else "producenta"
             kafle.append(kafel({"miejsce": f'{m["model"]} od producenta (czeka na zgodę: {kto})'},
                                f'{m["model"]}, zdjęcie producenta.'))
-    kafle.append(kafel(m["u_nas"], m["u_nas"]["podpis"]))
+    # przy nieparzystej liczbie kafli pierwsze zdjęcie zajmuje cały rząd, żeby żaden kafel nie wisiał sam
+    if len(kafle) > 1 and len(kafle) % 2:
+        kafle[0] = kafle[0].replace('<figure style="', '<figure style="grid-column:1/-1;', 1)
     # dwa kafle obok siebie, a na wąskim ekranie jeden pod drugim, żeby zdjęcia nie były za małe
     return (f'<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;'
             f'align-content:start">{"".join(kafle)}</div>')

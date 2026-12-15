@@ -30,5 +30,133 @@
    "w": 819,
    "h": 1024
   }
+ },
+ "2740": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp2000-hero.jpg",
+  "w": 1280,
+  "h": 1600,
+  "alt": "Laser Trotec SP2000 w hali Padiru, belka z głowicą nad stołem roboczym",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp2000-hero-768x960.jpg",
+   "w": 768,
+   "h": 960
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp2000-hero-819x1024.jpg",
+   "w": 819,
+   "h": 1024
+  }
+ },
+ "2741": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp2000.jpg",
+  "w": 1600,
+  "h": 1200,
+  "alt": "Belka lasera Trotec SP2000 z głowicą tnącą nad dużym stołem w hali Padiru",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp2000-768x576.jpg",
+   "w": 768,
+   "h": 576
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp2000-1024x768.jpg",
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "2742": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp500.jpg",
+  "w": 1333,
+  "h": 1000,
+  "alt": "Laser Trotec SP500 w hali Padiru, przeszklona pokrywa nad stołem roboczym",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp500-768x576.jpg",
+   "w": 768,
+   "h": 576
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-sp500-1024x768.jpg",
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "2743": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-q500.jpg",
+  "w": 1600,
+  "h": 1200,
+  "alt": "Laser Trotec Q500 w hali Padiru z otwartą pokrywą",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-q500-768x576.jpg",
+   "w": 768,
+   "h": 576
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-q500-1024x768.jpg",
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "2744": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-q500-glowica.jpg",
+  "w": 1600,
+  "h": 1200,
+  "alt": "Głowica lasera Trotec Q500 nad stołem roboczym",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-q500-glowica-768x576.jpg",
+   "w": 768,
+   "h": 576
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-q500-glowica-1024x768.jpg",
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "2745": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-kimla.jpg",
+  "w": 1600,
+  "h": 1200,
+  "alt": "Frezarka CNC Kimla w hali Padiru, głowica nad płytą z wyfrezowanymi otworami",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-kimla-768x576.jpg",
+   "w": 768,
+   "h": 576
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-kimla-1024x768.jpg",
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "2746": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-kimla-narzedzia.jpg",
+  "w": 1600,
+  "h": 1200,
+  "alt": "Głowica frezarki Kimla nad płytą, w tle stojak z oprawkami narzędzi",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-kimla-narzedzia-768x576.jpg",
+   "w": 768,
+   "h": 576
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-kimla-narzedzia-1024x768.jpg",
+   "w": 1024,
+   "h": 768
+  }
+ },
+ "2747": {
+  "plik": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-pgcnc.jpg",
+  "w": 1600,
+  "h": 1200,
+  "alt": "Głowica frezarki PG CNC 1525 ATC w hali Padiru",
+  "srednie": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-pgcnc-768x576.jpg",
+   "w": 768,
+   "h": 576
+  },
+  "duze": {
+   "url": "https://grawerowanie-laserowe.pl/wp-content/uploads/2026/12/padir-park-maszyn-pgcnc-1024x768.jpg",
+   "w": 1024,
+   "h": 768
+  }
  }
 }
