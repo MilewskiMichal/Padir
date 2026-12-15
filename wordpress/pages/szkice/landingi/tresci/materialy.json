@@ -155,11 +155,11 @@
  },
  "tekst": {
   "nad": "Materiał i laser",
-  "h2": "Materiał decyduje, jak wygląda grawer",
+  "h2": "Materiał decyduje o tym, jak wygląda grawer",
   "akapity": [
-   "Grawer laserowy nie nakłada na przedmiot farby ani folii. Wiązka zmienia samą powierzchnię, więc wygląd znaku zależy od materiału. Szkło matowieje, drewno i skóra ciemnieją. Z laminatu i kubków z powłoką laser zdejmuje cienką warstwę wierzchnią, a spod niej wychodzi drugi kolor.",
-   "Od materiału zależy też wybór lasera. Szkło, drewno, skórę, plexi, papier i filc obrabiamy laserami CO₂. Te materiały dobrze pochłaniają wiązkę lasera CO₂, a metal w dużej części ją odbija, dlatego do metalu używamy lasera fiber. Różnice opisujemy w poradniku <a href=\"/blog/jak-dziala-grawerowanie-laserowe/\">o tym, jak działa grawerowanie laserowe</a>.",
-   "Różnice widać nawet w obrębie jednego materiału: orzech ciemnieje inaczej niż bambus, a dwa tworzywa w tym samym kolorze potrafią dać całkiem inny efekt. Dlatego nowy materiał i każdą serię zaczynamy od jednej sztuki na próbę, a resztę grawerujemy po Twojej akceptacji."
+   "Grawer laserowy nie nakłada na przedmiot farby ani folii. Wiązka zmienia samą powierzchnię, dlatego wygląd znaku zależy bezpośrednio od podłoża. Szkło matowieje, a drewno i skóra ciemnieją. Z laminatów oraz malowanych czy anodowanych metali laser zdejmuje cienką warstwę wierzchnią, odsłaniając kolor ukryty pod spodem.",
+   "Od materiału zależy również wybór technologii. Szkło, drewno, skórę, plexi, papier i filc obrabiamy laserami CO₂, bo te surowce dobrze pochłaniają ich wiązkę. Metale w dużej części ją odbijają, dlatego do ich trwałego znakowania używamy laserów światłowodowych (fiber). Różnice między tymi metodami opisujemy w poradniku <a href=\"/blog/jak-dziala-grawerowanie-laserowe/\">o tym, jak działa grawerowanie laserowe</a>.",
+   "Różnice widać nawet w obrębie jednej grupy materiałów: orzech ciemnieje inaczej niż bambus, a dwa tworzywa w tym samym kolorze potrafią dać zupełnie inny kontrast. Dlatego przy nowym materiale oraz przed każdą serią wykonujemy pierwszą sztukę na próbę, a resztę produkujemy dopiero po Twojej akceptacji."
   ]
  },
  "faq_o": "materiały do grawerowania",
@@ -170,7 +170,7 @@
   },
   {
    "q": "Czy grawer może mieć kolor?",
-   "a": "Laser nie dodaje barwnika, więc znak ma kolor samego materiału: biały mat na szkle, brąz na drewnie, jasny metal na kubku z powłoką. Jeśli napis ma być kolorowy, wybierz <a href=\"/materialy-do-grawerowania/grawerowanie-laminatu/\">laminat grawerski</a>."
+   "a": "Sam laser nie nakłada farby. Grawer przyjmuje barwę wynikającą z reakcji materiału (np. biały mat na szkle, brąz na drewnie, kolor bazowego metalu po usunięciu lakieru). Jeśli zależy Ci na konkretnym kolorze na innych materiałach, polecamy <a href=\"/materialy-do-grawerowania/grawerowanie-laminatu/\">laminaty grawerskie</a> lub ręczne wypełnianie graweru farbą (awers lub rewers)."
   },
   {
    "q": "Czy możecie zamówić materiał za mnie?",
@@ -179,6 +179,6 @@
  ],
  "kontakt": {
   "h2": "Wiesz już, na czym ma być grawer?",
-  "p": "Opisz przedmiot i napisz, jaki znak ma się na nim pojawić. Dołącz zdjęcie, a w ciągu 24 godzin odpowiemy, ile to kosztuje i kiedy będzie gotowe."
+  "p": "Opisz przedmiot i napisz, jaki znak ma się na nim pojawić. Dołącz w formularzu zdjęcie albo plik z projektem, a w ciągu 24 godzin odpowiemy, ile to kosztuje i kiedy będzie gotowe."
  }
 }

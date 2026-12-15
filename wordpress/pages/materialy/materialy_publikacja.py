@@ -18,6 +18,7 @@ import json
 import os
 import subprocess
 import sys
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 WORDPRESS = os.path.dirname(os.path.dirname(HERE))
@@ -27,7 +28,8 @@ from wp import call  # noqa: E402
 STRONA = 1212
 PLIK = os.path.join(WORDPRESS, "pages", "szkice", "landingi", "materialy", "strona.html")
 SPRAWDZARKA = os.path.join(WORDPRESS, "narzedzia", "sprawdz_szkic.py")
-KOPIA = os.path.join(HERE, "backup-1212-przed-nowa-strona.json")
+# pierwsza kopia (sprzed nowej treści z 07.12) zostaje; każdy kolejny zapis ma własną kopię z datą
+KOPIA_PIERWSZA = os.path.join(HERE, "backup-1212-przed-nowa-strona.json")
 SZABLON = "page-no-title"
 
 
@@ -50,9 +52,11 @@ def main(na_sucho=True):
     if na_sucho:
         print("\n(PRÓBA NA SUCHO, nic nie zapisano)")
         return
+    kopia = KOPIA_PIERWSZA if not os.path.exists(KOPIA_PIERWSZA) else os.path.join(
+        HERE, time.strftime("backup-1212-przed-zapisem-%Y%m%d-%H%M.json"))
     json.dump({"id": STRONA, "template": p["template"], "content": p["content"]["raw"]},
-              open(KOPIA, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    print(f"  kopia: {os.path.basename(KOPIA)}")
+              open(kopia, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(f"  kopia: {os.path.basename(kopia)}")
     st2, r = call("POST", f"/wp/v2/pages/{STRONA}", body={"content": tresc, "template": SZABLON})
     print(f"zapis: HTTP {st2}")
     if st2 != 200:
