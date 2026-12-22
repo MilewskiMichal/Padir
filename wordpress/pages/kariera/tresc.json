@@ -3,7 +3,7 @@
  "slug": "kariera",
  "yoast": {
   "title": "Kariera w Padir - praca przy laserach i frezarkach CNC, Warszawa",
-  "metadesc": "Szukamy osoby do obsługi ploterów laserowych i frezarek CNC. Praca na jedną zmianę na warszawskim Targówku. Zobacz ogłoszenie i wyślij CV."
+  "metadesc": "Zobacz aktywne oferty pracy w Padir. Tniemy laserem, grawerujemy i frezujemy CNC na warszawskim Targówku. Nie widzisz oferty dla siebie? Napisz do nas."
  },
  "telefon": "+48 600 169 334",
  "email": "laser@padir.pl",
@@ -15,14 +15,49 @@
    "W Padir zajmujemy się precyzyjną obróbką różnych materiałów: tniemy laserem, grawerujemy i frezujemy CNC. Współpracujemy z klientami z wielu branż, realizując zarówno pojedyncze prototypy, jak i większe serie produkcyjne.",
    "Stawiamy na jakość, partnerskie relacje i zdrową organizację pracy."
   ],
-  "zdjecie": {"id": 2506, "alt": "Operator w hali Padiru przy wielkoformatowym laserze Trotec"}
+  "zdjecie": {
+   "id": 2506,
+   "alt": "Operator w hali Padiru przy wielkoformatowym laserze Trotec"
+  },
+  "cta2": "Napisz do nas"
+ },
+ "oferty": {
+  "nad": "Aktualnie szukamy",
+  "h2_jedna": "Aktywna oferta pracy",
+  "h2_wiele": "Aktywne oferty pracy",
+  "link": "Zobacz ofertę"
  },
  "ogloszenia": [
   {
-   "id": "operator-lasera-i-frezarki",
-   "stanowisko": "Operator plotera laserowego / frezarki CNC (k/m)",
-   "temat_maila": "Operator plotera laserowego / frezarki CNC",
-   "miejsce": "Warszawa (Targówek), ul. Matuszewska 14, Hala D",
+   "slug": "operator-operatorka-plotera-laserowego-i-frezarki-cnc",
+   "stanowisko": "Operator / operatorka plotera laserowego i frezarki CNC",
+   "temat_maila": "Operator / operatorka plotera laserowego i frezarki CNC",
+   "yoast": {
+    "title": "Operator / operatorka lasera i frezarki CNC - praca, Warszawa",
+    "metadesc": "Oferta pracy w Padir: obsługa ploterów laserowych i frezarek CNC, jedna zmiana, od poniedziałku do piątku, Warszawa Targówek. Sprawdź wymagania i wyślij CV."
+   },
+   "w_skrocie": [
+    [
+     "Miejsce pracy",
+     "Warszawa (Targówek), ul. Matuszewska 14, Hala D"
+    ],
+    [
+     "Czas pracy",
+     "jedna zmiana, od poniedziałku do piątku"
+    ],
+    [
+     "Doświadczenie",
+     "mile widziane, chętnie Cię przeszkolimy"
+    ]
+   ],
+   "zdjecie_karty": {
+    "id": 2741,
+    "alt": "Belka lasera Trotec SP2000 z głowicą tnącą nad stołem roboczym w hali Padiru"
+   },
+   "zdjecie_hero": {
+    "id": 2740,
+    "alt": "Laser Trotec SP2000 w hali Padiru, belka z głowicą nad stołem roboczym"
+   },
    "zajecia": {
     "h3": "Czym będziesz się zajmować?",
     "lista": [
@@ -31,7 +66,10 @@
      "pracą z rysunkami technicznymi i plikami wektorowymi,",
      "dbaniem o porządek na stanowisku pracy i bieżącą konserwacją maszyn."
     ],
-    "zdjecie": {"id": 2744, "alt": "Głowica lasera Trotec Q500 nad stołem roboczym w hali Padiru"}
+    "zdjecie": {
+     "id": 2744,
+     "alt": "Głowica lasera Trotec Q500 nad stołem roboczym w hali Padiru"
+    }
    },
    "oczekiwania": {
     "h3": "Czego oczekujemy?",
@@ -41,7 +79,10 @@
      "doświadczenia w obsłudze maszyn CNC/laserowych lub znajomości CorelDRAW (mile widziane; jeśli jeszcze nie znasz naszych maszyn, chętnie Cię przeszkolimy),",
      "dobrej organizacji pracy i chęci do nauki."
     ],
-    "zdjecie": {"id": 2745, "alt": "Frezarka CNC Kimla w hali Padiru, głowica nad płytą z wyfrezowanymi otworami"}
+    "zdjecie": {
+     "id": 2745,
+     "alt": "Frezarka CNC Kimla w hali Padiru, głowica nad płytą z wyfrezowanymi otworami"
+    }
    },
    "oferta": {
     "h3": "Co oferujemy?",

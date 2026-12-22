@@ -8,9 +8,10 @@
 - „Nie zapomnij o dopisanie poniższej klauzuli” na „Nie zapomnij dopisać poniższej klauzuli”.
 - W kaflach „Co oferujemy?” bez przecinków i kropki na końcu punktów.
 - Dopisany brakujący przecinek po „plikami wektorowymi”.
-- Przy nazwie stanowiska „(k/m)”: art. 18(3ca) par. 3 Kodeksu pracy (od 24.12.2025) wymaga neutralnych płciowo ogłoszeń.
+- Nazwa stanowiska: „Operator / operatorka plotera laserowego i frezarki CNC” zamiast „Operator plotera laserowego / frezarki CNC” (Michał, 22.12: oba określenia, bez „k/m”; neutralności wymaga art. 18(3ca) par. 3 Kodeksu pracy, od 24.12.2025).
 - Zdanie o CV i telefonie rozbite na dwa pola: e-mail i telefon. Temat maila z nazwą stanowiska wpisuje się sam.
-- Dodane przez nas: nadtytuły „Dołącz do nas” i „Aplikowanie”, przyciski „Zobacz ogłoszenie”, „Jak aplikować” i „Napisz do nas”.
+- Ogłoszenie ma osobny adres pod /kariera/ (Michał, 22.12), a na /kariera/ stoi klikalna karta „Aktywna oferta pracy”. Klauzula do CV jest na obu stronach.
+- Dodane przez nas: nadtytuły, przyciski, oznaczenie „Aktywna oferta pracy” i trzy wiersze „w skrócie” (miejsce, czas pracy, doświadczenie) ułożone ze zdań ogłoszenia.
 
 ## Tekst z dokumentu
 

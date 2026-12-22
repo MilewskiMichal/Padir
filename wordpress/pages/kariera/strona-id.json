@@ -1,4 +1,9 @@
 {
- "id": 2778,
- "slug": "kariera"
+ "lista": {
+  "id": 2778,
+  "slug": "kariera"
+ },
+ "oferty": {
+  "operator-operatorka-plotera-laserowego-i-frezarki-cnc": 2782
+ }
 }
