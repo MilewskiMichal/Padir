@@ -162,3 +162,9 @@ Materiały (nowa treść 1212 i 11 landingów, w tym ceramika) są opublikowane 
 Przedmioty (hub 2652 i 6 landingów) są opublikowane od 02.12 za zgodą Michała. Pytania 5-9, 11, 12, 14 i 18 nadal ich dotyczą: odpowiedzi mogą dodać treść albo zdjęcia (szare pola przy kubkach, pendrive'ach i kodach QR nie poszły na żywą stronę).
 
 Do Michała (nie do klienta): czy w Senuto fraza „grawerowane przedmioty” ma wolumen, czy hub 2652 lepiej ustawić na „grawerowanie przedmiotów” albo „przedmioty z grawerem”?
+
+## Kariera (/kariera/, opublikowana 22.12.2026)
+
+1. **Dane kandydatów.** Polityka prywatności opisuje tylko formularz kontaktowy i newsletter. Kto i jak długo przechowuje CV? Potrzebna jest klauzula informacyjna dla kandydatów (art. 13 RODO) na stronie Kariera albo w polityce prywatności.
+2. **Wynagrodzenie.** Od 24.12.2025 pracodawca musi podać kandydatowi kwotę albo widełki: w ogłoszeniu, przed rozmową albo najpóźniej przed podpisaniem umowy. W ogłoszeniu ich nie ma; dopisać czy podajecie na rozmowie?
+3. **Do kiedy trwa rekrutacja?** Po jej zakończeniu ogłoszenie trzeba zdjąć.

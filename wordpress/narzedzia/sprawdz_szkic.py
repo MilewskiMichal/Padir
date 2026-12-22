@@ -5,7 +5,7 @@ Kazda regula tutaj to blad, ktory juz raz poszedl na produkcje albo prawie
 poszedl. Skrypt nie ocenia jakosci tekstu ani wygladu, tylko rzeczy,
 ktore da sie sprawdzic maszynowo i ktorych czlowiek nie zauwazy w podgladzie.
 
-    python3 -I sprawdz_szkic.py plik.html [--szkic] [--pdl | --pdz | --wpis] [--json]
+    python3 -I sprawdz_szkic.py plik.html [--szkic] [--pdl | --pdz | --wpis | --bez-formularza] [--json]
 
   --szkic   tryb wersji do akceptacji: zolte ramki `pdw-uwaga` sa dozwolone
             (i liczone), bo tak oznaczamy rzeczy do potwierdzenia z klientem.
@@ -21,6 +21,8 @@ ktore da sie sprawdzic maszynowo i ktorych czlowiek nie zauwazy w podgladzie.
             (miejsca na zdjecia) wolno zostawic tylko w szkicu.
   --wpis    wpis na blogu w stylu .padir-art (jak wpis 2550): kontener
             <div class="padir-art">, zero <h1> (tytul dodaje motyw), bez formularza.
+  --bez-formularza  strona .pdw celowo bez formularza 480 (Kariera): zamiast niego
+            musi miec link mailto:laser@padir.pl.
   --json    wynik jako JSON (dla agentow).
   --publikowane=/a/,/b/  strony publikowane w tej samej partii (hub i landingi linkujace
             do siebie nawzajem); linki do nich nie sa bledem w trybie produkcyjnym.
@@ -72,6 +74,7 @@ def main():
     pdl = "--pdl" in sys.argv
     pdz = "--pdz" in sys.argv
     wpis = "--wpis" in sys.argv
+    bez_formularza = "--bez-formularza" in sys.argv
     jako_json = "--json" in sys.argv
     if not argv:
         print(__doc__)
@@ -257,7 +260,10 @@ def main():
     else:
         if not re.search(r'<div class="pdw"', t):
             blad("kontener", "brak kontenera <div class=\"pdw\">, arkusz jest zawężony do .pdw")
-        if '[contact-form-7 id="480"]' not in t:
+        if bez_formularza:
+            if 'href="mailto:laser@padir.pl' not in t:
+                blad("kontakt", "strona bez formularza musi mieć link mailto:laser@padir.pl")
+        elif '[contact-form-7 id="480"]' not in t:
             blad("formularz", 'brak formularza [contact-form-7 id="480"]')
 
     # 10. Kotwice: kazde href="#x" musi miec id="x" na stronie.

@@ -41,6 +41,7 @@ Repozytorium do obsługi serwisu pracowni Padir (WordPress) i materiałów marke
 | 20 | /kontakt/ | używa tego samego formularza 480 co strony `.pdw`, prezenty 1812 i strona główna; od 15.12 formularz ma nieobowiązkowe pole pliku (`formularz-cf7/zalacznik.py`), poza tym szablonu formularza nie zmieniamy |
 | 1397 | /przykladkowe-realizacje/ | galeria `.pdr-card`, 45 kart; liczby przy filtrach (`.pdr-n`) i licznik są wpisane na sztywno, skrypty `pages/realizacje/realizacja_dodaj.py` i `realizacja_usun.py` |
 | 2283 | /uslugi-dla-horeca/ | strona branżowa, szablon `.pdl` |
+| 2778 | /kariera/ | Kariera z ogłoszeniami o pracę, opublikowana 22.12.2026, w menu po „Blog”; układ `.pdw` bez formularza 480 (CV idzie mailem albo telefonem +48 600 169 334), źródło `pages/kariera/` |
 | 2264 | /uslugi-dla-przemyslu/ | strona branżowa, szablon `.pdl`; od 15.12 frezowanie „3-osiowa” (Karina: 5 osi nie ma). Ma 7 starszych błędów sprawdzarki (zdjęcia w hero bez `loading="eager"`, kotwica `#uslugi` bez celu), do poprawy na prośbę |
 | 2602 | /uslugi-dla-marketingu/ | **szkic**, strona branżowa `.pdl`, czeka na akceptację |
 | 2585 | frezowanie-cnc-szkic | szkic Frezowania CNC, opublikowany 15.12 jako 1011 (zmiany idą na 1011) |
@@ -64,7 +65,7 @@ Podgląd szkicu po zalogowaniu: `https://grawerowanie-laserowe.pl/?page_id=<id>&
 
 - `wordpress/wp.py`: klient REST API. Poświadczenia bierze ze zmiennych `PADIR_WP_USER` i `PADIR_WP_APP_PASSWORD` albo z pliku `wordpress/wp.creds.json` (chmod 600, w .gitignore).
 - `wordpress/narzedzia/`:
-  - `sprawdz_szkic.py`: kontrola treści przed zapisem. Flaga `--szkic` dla szkiców do akceptacji, `--pdl` dla stron branżowych, `--pdz` dla case study, `--wpis` dla wpisów na blogu, `--json` dla agentów.
+  - `sprawdz_szkic.py`: kontrola treści przed zapisem. Flaga `--szkic` dla szkiców do akceptacji, `--pdl` dla stron branżowych, `--pdz` dla case study, `--wpis` dla wpisów na blogu, `--bez-formularza` dla strony Kariera, `--json` dla agentów.
   - `odswiez_zrodla.py`: zapisuje do `narzedzia/zrodla/` spis stron i wpisów (`SPIS.json`) oraz bibliotekę mediów (`media.json`). Tylko te dwa pliki. Bez nich sprawdzarka pomija kontrolę linków i zdjęć, zgłaszając tylko ostrzeżenie.
   - `podglad_szkicu.py` i `zywa_strona.py`: wierny podgląd strony z motywem.
   - `kontaktowka.py`: miniatury zdjęć. Nie zgaduj treści zdjęcia z nazwy pliku.
@@ -74,6 +75,7 @@ Podgląd szkicu po zalogowaniu: `https://grawerowanie-laserowe.pl/?page_id=<id>&
 - **Czego nie ma w repo:** briefy (`BRIEF*.md`), `wzorzec.md` i `fakty.md` odwołują się do starego katalogu roboczego sesji w chmurze (`S/`, `praca/`, `zrodla/pages-*.txt`, `zrodla/1019-sekcje/`). Tych plików już nie ma. Cytaty z `fakty.md` sprawdzaj na serwowanej stronie.
 - `wordpress/wpisy/`: wpisy na blogu w stylu `.padir-art` (arkusz `styl-padir-art.css` z wpisu 2550). Każdy wpis: `<klucz>/wpis.json` (slug, tytuł, zajawka, kategorie, obrazek, Yoast) i `tresc-body.html`; `wpis_wdroz.py <klucz> [--wdroz]` skleja treść, sprawdza ją z `--wpis` i zapisuje wyłącznie jako szkic.
 - `wordpress/pages/szkice/landingi/`: landingi przedmiotów i materiałów. Treść w `tresci/<klucz>.json`, `zbuduj.py` składa strony, `landingi_wdroz.py` zapisuje szkice. Kroki publikacji w `README.md` tego katalogu.
+- `wordpress/pages/kariera/`: strona Kariera. Ogłoszenia są w `tresc.json` (lista `ogloszenia`: nowe dopisujesz, nieaktualne usuwasz), potem `zbuduj.py` i `publikacja.py --wdroz`. `menu_kariera.py` pokazuje, jak zmienić menu (wp_navigation 4) i jednym zapisem bez zmian kategorii wyczyścić cały cache LiteSpeed.
 - `wordpress/pages/<strona>/`: jednorazowe skrypty zmian na żywych stronach, z kopiami `backup-*.json` sprzed zmiany. To zapis historii, nie uruchamiaj ich ponownie bez potrzeby.
 - `wordpress/formularz-cf7/`: autoresponder formularza, pole pliku (`zalacznik.py`), `odswiez_cache_formularza.py` (po zmianie samego formularza: zapis bez zmian stron z formularzem, żeby LiteSpeed wyczyścił cache, bo trzyma strony 7 dni) i `zgloszenia_z_mbox.py` (zgłoszenia z eksportu Gmaila do CSV). Ustawienia maila formularza zawierają prywatny adres: w kopiach `backup-cf7-*.json` zastępuj go znacznikiem. Eksport `.mbox` i wynikowe CSV zawierają dane klientów, więc są w .gitignore.
 - `wordpress/adres/`, `wordpress/popup/`: przeprowadzka i popup o zmianie hali.
@@ -150,6 +152,7 @@ Przeglądarka ma zalogowane konta Michała: WhitePress, Webpozycja, Senuto, pane
   - Zdjęcia z hali od Michała (15.12, 20 sztuk): 8 wybranych wgrał `zdjecia_hali.py` (media 2740-2747, id w `hala.json`). Są w nagłówku (SP2000) i przy SP2000 (plus 2535 z Zamku Sułkowskich), SP500, Q500, Kimli i PG CNC; przy maszynie może stać lista zdjęć. Speedy 360, Speedy 300 i fiber nadal mają szare pola. SP500 rozpoznany tylko po napisie „…500”, do potwierdzenia.
   - Parametry tylko zgodne z producentem albo z serwisem; sporne (SP500 moc i wysokość, Speedy 300 moc, Speedy 360 prędkość, konfiguracja Kimli) pominięte. Na 1019 i 456 Speedy 360 ma „3,55 m/s”, co według Trotec jest wartością Speedy 300. Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja Park maszyn.
   - Przy publikacji: menu (pytanie 14), pola Yoast z `tresc.json` wpisać ręcznie.
+- **Kariera (2778)**: opublikowana 22.12 na prośbę Michała, jedno ogłoszenie: operator plotera laserowego / frezarki CNC. Tekst z dokumentu Word, lista zmian w `pages/kariera/zrodlo.md` („(k/m)” dopisane przez Kodeks pracy, art. 18(3ca)). Gdy rekrutacja się skończy, zdjąć ogłoszenie. Yoast do wpisania w panelu (`tresc.json`, pole `yoast`). Pytania: `PYTANIA-DO-KLIENTA.md`, sekcja Kariera.
 - **Wpis 2644** „Logo na dzbanku do mleka i szklance do latte” (szkic z 25.11; luka na blogu: nic o sprzęcie do kawy). Na zdjęciach logo LOT; zgoda na pokazywanie zdjęć jest (25.11), zestaw jest też pierwszą kartą w galerii 1397. W tekście nadal „logo klienta”. Czeka na decyzję o publikacji.
 - **Frezowanie CNC (1011)**: opublikowane 15.12 po uwagach Kariny (mail do Michała). Frezujemy tylko w 3 osiach: poprawione na 1011 i 2264. Ciemne bloki w granacie #16264D. Otwarte pytania o frezowanie: `PYTANIA-DO-KLIENTA.md`, sekcja Frezowanie CNC.
 - **Szkic** 2602 (marketing) czeka na akceptację. Przy publikacji 2602 trzeba:
