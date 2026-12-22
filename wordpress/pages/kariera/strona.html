@@ -106,6 +106,8 @@
 @media (prefers-reduced-motion:reduce){.pdw *{animation:none!important;transition:none!important}.pdw .pdw-karta:hover,.pdw .pdw-karta:hover img{transform:none}}
 </style>
 <style data-no-optimize="1" data-no-minify="1" data-no-ucss="1">
+/* kariera: poziome zdjęcie w nagłówku, cały napis musi być widoczny */
+.pdw .pdk-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:center}
 /* kariera: karty ofert (cała karta to jeden link) */
 .pdw .pdk-karta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
 .pdw .pdk-karta-zdjecie{min-height:340px}
@@ -123,7 +125,7 @@
 .pdw .pdk-oferta li{grid-column:span 2}
 .pdw .pdk-oferta li:nth-child(5n+4),.pdw .pdk-oferta li:nth-child(5n){grid-column:span 3}
 @media (max-width:781px){
-.pdw .pdk-karta{grid-template-columns:minmax(0,1fr)}
+.pdw .pdk-karta,.pdw .pdk-hero{grid-template-columns:minmax(0,1fr)}
 .pdw .pdk-karta-zdjecie{min-height:0;aspect-ratio:16 / 10}
 .pdw .pdk-rzad,.pdw .pdk-rzad:has(.pdk-lewe){grid-template-columns:minmax(0,1fr)}
 .pdw .pdk-lewe{order:0}
@@ -135,7 +137,7 @@
 </style>
 
 <header style="padding:48px 0 72px;overflow:hidden">
-  <div style="max-width:1220px;margin:0 auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px;align-items:center">
+  <div class="pdk-hero" style="max-width:1220px;margin:0 auto;padding:0 24px">
     <div>
       <span style="display:inline-block;font:600 13px/1 Poppins,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#12388C;margin:0 0 14px">Dołącz do nas</span>
       <h1 style="font:800 clamp(34px,5vw,56px)/1.05 Poppins,sans-serif;letter-spacing:-.025em;margin:0 0 22px;color:#111">Kariera w Padir</h1>
@@ -146,7 +148,7 @@
         <a href="#napisz" style="position:relative;display:inline-block;padding:17px 22px 19px 44px;font:800 17px/1 Poppins,sans-serif;color:#12388C;text-decoration:none;border-right:7px solid #12388C;border-bottom:7px solid #12388C;border-bottom-right-radius:24px">Napisz do nas</a>
       </div>
     </div>
-    <div><div style="position:relative;border-radius:28px 28px 28px 120px;overflow:hidden;aspect-ratio:4 / 5;background:#EEF1F7"><img src="https://grawerowanie-laserowe.pl/wp-content/uploads/2026/08/zamek-maszyna-819x1024.jpg" alt="Operator w hali Padiru przy wielkoformatowym laserze Trotec" style="width:100%;height:100%;object-fit:cover;display:block" loading="eager" fetchpriority="high" data-no-lazy="1" decoding="async" data-pdw-zoom></div></div>
+    <div><div style="position:relative;border-radius:28px 28px 28px clamp(64px,9vw,120px);overflow:hidden;aspect-ratio:3 / 2;background:#EEF1F7"><img src="https://grawerowanie-laserowe.pl/wp-content/uploads/2024/04/IMG_1976-1536x1024.webp" alt="Napis przestrzenny „Team” z lustrzanej plexi wykonany w Padirze" style="width:100%;height:100%;object-fit:cover;display:block" loading="eager" fetchpriority="high" data-no-lazy="1" decoding="async" data-pdw-zoom></div></div>
   </div>
 </header>
 

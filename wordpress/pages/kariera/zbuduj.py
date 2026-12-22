@@ -36,9 +36,10 @@ DOTYK = "display:inline-block;padding:10px 0;margin:-10px 0"  # większe pole do
 
 
 def media():
-    """Zdjęcia z landingów i z parku maszyn (hala)."""
+    """Zdjęcia z landingów, z parku maszyn (hala) i własne tej strony (media.json obok)."""
     m = zb.media()
-    m.update(json.load(open(os.path.join(SZKICE, "park-maszyn", "media.json"), encoding="utf-8")))
+    for katalog in (os.path.join(SZKICE, "park-maszyn"), HERE):
+        m.update(json.load(open(os.path.join(katalog, "media.json"), encoding="utf-8")))
 
 
 def hero(d):
@@ -46,7 +47,7 @@ def hero(d):
     akapity = "".join(f'<p style="font:300 16.5px/1.7 Poppins,sans-serif;color:#5F5F5F;max-width:520px;margin:0 0 {o}px">{a}</p>'
                       for a, o in zip(h["akapity"], [14] * (len(h["akapity"]) - 1) + [32]))
     return f'''<header style="padding:48px 0 72px;overflow:hidden">
-  <div style="{KONT};display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:56px;align-items:center">
+  <div class="pdk-hero" style="{KONT}">
     <div>
       <span style="{NADTYTUL}">{h["nadtytul"]}</span>
       <h1 style="font:800 clamp(34px,5vw,56px)/1.05 Poppins,sans-serif;letter-spacing:-.025em;margin:0 0 22px;color:#111">{h["h1"]}</h1>
@@ -57,7 +58,7 @@ def hero(d):
         <a href="#napisz" style="position:relative;display:inline-block;padding:17px 22px 19px 44px;font:800 17px/1 Poppins,sans-serif;color:{GRANAT};text-decoration:none;border-right:7px solid {GRANAT};border-bottom:7px solid {GRANAT};border-bottom-right-radius:24px">{h["cta2"]}</a>
       </div>
     </div>
-    <div><div style="position:relative;border-radius:28px 28px 28px 120px;overflow:hidden;aspect-ratio:4 / 5;background:#EEF1F7">{obraz(h["zdjecie"], "duze", True)}</div></div>
+    <div><div style="position:relative;border-radius:28px 28px 28px clamp(64px,9vw,120px);overflow:hidden;aspect-ratio:3 / 2;background:#EEF1F7">{obraz(h["zdjecie"], "duze", True)}</div></div>
   </div>
 </header>'''
 
@@ -199,6 +200,8 @@ def sekcja_inne(d):
 
 
 ARKUSZ = '''<style data-no-optimize="1" data-no-minify="1" data-no-ucss="1">
+/* kariera: poziome zdjęcie w nagłówku, cały napis musi być widoczny */
+.pdw .pdk-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:56px;align-items:center}
 /* kariera: karty ofert (cała karta to jeden link) */
 .pdw .pdk-karta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)}
 .pdw .pdk-karta-zdjecie{min-height:340px}
@@ -216,7 +219,7 @@ ARKUSZ = '''<style data-no-optimize="1" data-no-minify="1" data-no-ucss="1">
 .pdw .pdk-oferta li{grid-column:span 2}
 .pdw .pdk-oferta li:nth-child(5n+4),.pdw .pdk-oferta li:nth-child(5n){grid-column:span 3}
 @media (max-width:781px){
-.pdw .pdk-karta{grid-template-columns:minmax(0,1fr)}
+.pdw .pdk-karta,.pdw .pdk-hero{grid-template-columns:minmax(0,1fr)}
 .pdw .pdk-karta-zdjecie{min-height:0;aspect-ratio:16 / 10}
 .pdw .pdk-rzad,.pdw .pdk-rzad:has(.pdk-lewe){grid-template-columns:minmax(0,1fr)}
 .pdw .pdk-lewe{order:0}
