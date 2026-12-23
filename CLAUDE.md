@@ -84,6 +84,7 @@ Podgląd szkicu po zalogowaniu: `https://grawerowanie-laserowe.pl/?page_id=<id>&
   2. `zrodla/zbuduj.py` składa podgląd, `DO-WKLEJENIA.md`, `artykul.docx`, `INSTRUKCJA-CLAUDE-W-CHROME.md` i paczkę zip.
 
   Wspólny kod leży w `wspolne/`. Po pierwszym lokalnym renderze git pokaże zmienione PNG, bo lokalny Chromium renderuje trochę inaczej niż chmurowy. To normalne.
+- `seo/linkedin/<temat>/`: posty na LinkedIn: `post.txt` do wklejenia, `grafika.png` (1080 x 1350) i `zrodla/grafika.py`, który ją renderuje. Publikuje Michał albo Padir.
 
 ## Zasady pracy z WordPressem
 
